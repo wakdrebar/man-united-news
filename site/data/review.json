@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-28T16:45:45.900191+00:00",
+ "generated": "2026-11-28T16:59:49.329695+00:00",
  "window_days": 7,
- "runs": 829,
+ "runs": 830,
  "since": "2026-11-21T17:00:56.121647+00:00",
- "last_run": "2026-11-28T16:45:45.720902+00:00",
+ "last_run": "2026-11-28T16:59:49.209658+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
@@ -14,38 +14,38 @@
  "sources": [
   {
    "name": "BBC Sport",
-   "runs": 829,
+   "runs": 830,
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 1.7,
+   "newest_article_hours": 0.1,
    "status": "ok"
   },
   {
    "name": "Manchester Evening News",
-   "runs": 829,
+   "runs": 830,
    "ok_pct": 99.6,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 1.2,
+   "newest_article_hours": 0.0,
    "status": "ok"
   },
   {
    "name": "Sky Sports",
-   "runs": 829,
+   "runs": 830,
    "ok_pct": 100.0,
    "avg_items": 1.9,
    "consecutive_failures": 0,
-   "newest_article_hours": 1.1,
+   "newest_article_hours": 1.4,
    "status": "ok"
   },
   {
    "name": "The Guardian",
-   "runs": 829,
+   "runs": 830,
    "ok_pct": 29.8,
    "avg_items": 19,
-   "consecutive_failures": 582,
-   "newest_article_hours": 121.0,
+   "consecutive_failures": 583,
+   "newest_article_hours": 121.2,
    "status": "warn"
   }
  ],
@@ -57,28 +57,28 @@
   "2026-11-25": 30,
   "2026-11-26": 26,
   "2026-11-27": 14,
-  "2026-11-28": 11
+  "2026-11-28": 15
  },
  "articles": {
   "total": 500,
   "by_kind": {
-   "video": 71,
-   "live": 26,
+   "poll": 6,
    "news": 397,
-   "poll": 5,
+   "live": 25,
+   "video": 71,
    "gallery": 1
   },
   "by_source": {
-   "Sky Sports": 84,
-   "Manchester Evening News": 291,
-   "BBC Sport": 88,
+   "Manchester Evening News": 293,
+   "BBC Sport": 87,
+   "Sky Sports": 83,
    "The Guardian": 37
   }
  },
  "issues": [
   {
    "level": "warn",
-   "msg": "The Guardian: failing for the last 582 runs."
+   "msg": "The Guardian: failing for the last 583 runs."
   },
   {
    "level": "warn",
