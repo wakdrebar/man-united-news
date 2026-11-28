@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-28T22:30:57.999670+00:00",
+ "generated": "2026-11-28T22:45:50.016664+00:00",
  "window_days": 7,
  "runs": 825,
- "since": "2026-11-21T22:45:35.102600+00:00",
- "last_run": "2026-11-28T22:30:57.829710+00:00",
+ "since": "2026-11-21T23:00:30.335983+00:00",
+ "last_run": "2026-11-28T22:45:49.807234+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
@@ -18,7 +18,7 @@
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 2.5,
+   "newest_article_hours": 2.7,
    "status": "ok"
   },
   {
@@ -27,7 +27,7 @@
    "ok_pct": 99.8,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 4.1,
+   "newest_article_hours": 4.4,
    "status": "ok"
   },
   {
@@ -36,16 +36,16 @@
    "ok_pct": 100.0,
    "avg_items": 2.0,
    "consecutive_failures": 0,
-   "newest_article_hours": 3.5,
+   "newest_article_hours": 0.3,
    "status": "ok"
   },
   {
    "name": "The Guardian",
    "runs": 825,
-   "ok_pct": 26.2,
+   "ok_pct": 26.1,
    "avg_items": 19,
-   "consecutive_failures": 609,
-   "newest_article_hours": 126.8,
+   "consecutive_failures": 610,
+   "newest_article_hours": 127.0,
    "status": "warn"
   }
  ],
@@ -57,32 +57,32 @@
   "2026-11-25": 30,
   "2026-11-26": 26,
   "2026-11-27": 14,
-  "2026-11-28": 29
+  "2026-11-28": 30
  },
  "articles": {
   "total": 500,
   "by_kind": {
-   "video": 75,
    "news": 393,
+   "video": 75,
    "live": 25,
    "poll": 6,
    "gallery": 1
   },
   "by_source": {
+   "Sky Sports": 87,
    "BBC Sport": 90,
-   "Sky Sports": 86,
-   "Manchester Evening News": 289,
+   "Manchester Evening News": 288,
    "The Guardian": 35
   }
  },
  "issues": [
   {
    "level": "warn",
-   "msg": "The Guardian: failing for the last 609 runs."
+   "msg": "The Guardian: failing for the last 610 runs."
   },
   {
    "level": "warn",
-   "msg": "The Guardian: only 26.2% of runs succeeded."
+   "msg": "The Guardian: only 26.1% of runs succeeded."
   },
   {
    "level": "warn",
