@@ -1,18 +1,26 @@
 {
- "generated": "2026-11-29T11:01:06.729446+00:00",
+ "generated": "2026-11-29T11:15:49.827803+00:00",
  "min_sources": 3,
  "clusters": [
   {
-   "id": "d9bda59e32",
+   "id": "2402bdcc2e",
    "sources": [
     "BBC Sport",
     "Manchester Evening News",
     "Sky Sports"
    ],
-   "size": 3,
-   "first": "2026-11-27T14:10:00+00:00",
+   "size": 4,
+   "first": "2026-11-24T20:48:13+00:00",
    "last": "2026-11-28T10:28:36+00:00",
    "articles": [
+    {
+     "title": "Bruno Fernandes opens up on Man United contract decision and reveals Champions League aim",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/bruno-fernandes-man-united-contract-34960888",
+     "source": "Manchester Evening News",
+     "published": "2026-11-24T20:48:13+00:00",
+     "summary": "Bruno Fernandes is out of contract at Man United in the summer, and as he approaches seven years at the club, he has reflected on a poor Champions League record.",
+     "kind": "news"
+    },
     {
      "title": "Man Utd activate Fernandes contract extension clause",
      "url": "https://www.skysports.com/football/news/12040/13617215/bruno-fernandes-man-utd-activate-captains-12-month-option-to-extend-contract-which-now-ends-in-2028",
