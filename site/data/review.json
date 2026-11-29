@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-29T02:39:35.974570+00:00",
+ "generated": "2026-11-29T02:45:44.639581+00:00",
  "window_days": 7,
  "runs": 825,
- "since": "2026-11-22T02:45:31.799736+00:00",
- "last_run": "2026-11-29T02:39:35.786154+00:00",
+ "since": "2026-11-22T03:00:49.570318+00:00",
+ "last_run": "2026-11-29T02:45:44.458073+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
   "median": 14.7,
   "max": 60.0,
-  "runs_per_day": 117.9
+  "runs_per_day": 118.0
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 2.6,
+   "newest_article_hours": 2.7,
    "status": "ok"
   },
   {
@@ -27,7 +27,7 @@
    "ok_pct": 99.8,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 8.3,
+   "newest_article_hours": 8.4,
    "status": "ok"
   },
   {
@@ -36,16 +36,16 @@
    "ok_pct": 100.0,
    "avg_items": 2.0,
    "consecutive_failures": 0,
-   "newest_article_hours": 4.2,
+   "newest_article_hours": 4.3,
    "status": "ok"
   },
   {
    "name": "The Guardian",
    "runs": 825,
-   "ok_pct": 23.6,
+   "ok_pct": 23.5,
    "avg_items": 19,
-   "consecutive_failures": 630,
-   "newest_article_hours": 130.9,
+   "consecutive_failures": 631,
+   "newest_article_hours": 131.0,
    "status": "warn"
   }
  ],
@@ -78,11 +78,11 @@
  "issues": [
   {
    "level": "warn",
-   "msg": "The Guardian: failing for the last 630 runs."
+   "msg": "The Guardian: failing for the last 631 runs."
   },
   {
    "level": "warn",
-   "msg": "The Guardian: only 23.6% of runs succeeded."
+   "msg": "The Guardian: only 23.5% of runs succeeded."
   },
   {
    "level": "warn",
