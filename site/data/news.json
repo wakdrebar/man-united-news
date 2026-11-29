@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-29T14:45:45.794838+00:00",
+ "updated": "2026-11-29T15:01:02.445290+00:00",
  "articles": [
+  {
+   "title": "Police at Man Utd training ground over fan protest",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T14:59:24+00:00",
+   "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c7d/live/400cefd0-ec04-11f1-869f-09f725991889.png",
+   "kind": "news"
+  },
   {
    "title": "Manchester United incident LIVE as police at Carrington training centre after fans 'in balaclavas' protest - updates",
    "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-incident-live-carrington-34982785",
@@ -4490,15 +4499,6 @@
    "published": "2026-11-12T09:35:00+00:00",
    "summary": "Manchester United still haven't confirmed a change of manager though Mauricio Pochettino's arrival looks imminent",
    "image": "https://i2-prod.birminghammail.co.uk/incoming/article34899861.ece/ALTERNATES/s98/0_US-Soccer-26315604433581.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Manchester United bosses arrive at Carrington for showdown talks with Michael Carrick",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-bosses-arrive-carrington-34899628",
-   "source": "Manchester Evening News",
-   "published": "2026-11-12T09:10:45+00:00",
-   "summary": "Man Utd chief executive Omar Berrada and director of football Jason Wilcox have arrived at the training ground for talks with Michael Carrick.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34899629.ece/ALTERNATES/s98/1_ECE_07_CARRICK_THURS-1.jpg",
    "kind": "news"
   }
  ]
