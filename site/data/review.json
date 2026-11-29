@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-29T00:01:09.800059+00:00",
+ "generated": "2026-11-29T00:15:48.160295+00:00",
  "window_days": 7,
  "runs": 825,
- "since": "2026-11-22T00:15:34.528884+00:00",
- "last_run": "2026-11-29T00:01:09.632605+00:00",
+ "since": "2026-11-22T00:19:19.834616+00:00",
+ "last_run": "2026-11-29T00:15:47.987244+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
   "median": 14.7,
   "max": 60.0,
-  "runs_per_day": 118.0
+  "runs_per_day": 117.9
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 4.0,
+   "newest_article_hours": 0.2,
    "status": "ok"
   },
   {
@@ -27,7 +27,7 @@
    "ok_pct": 99.8,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 5.6,
+   "newest_article_hours": 5.9,
    "status": "ok"
   },
   {
@@ -36,16 +36,16 @@
    "ok_pct": 100.0,
    "avg_items": 2.0,
    "consecutive_failures": 0,
-   "newest_article_hours": 1.5,
+   "newest_article_hours": 1.8,
    "status": "ok"
   },
   {
    "name": "The Guardian",
    "runs": 825,
-   "ok_pct": 25.2,
+   "ok_pct": 25.1,
    "avg_items": 19,
-   "consecutive_failures": 617,
-   "newest_article_hours": 128.3,
+   "consecutive_failures": 618,
+   "newest_article_hours": 128.5,
    "status": "warn"
   }
  ],
@@ -57,32 +57,32 @@
   "2026-11-26": 26,
   "2026-11-27": 14,
   "2026-11-28": 30,
-  "2026-11-29": 0
+  "2026-11-29": 1
  },
  "articles": {
   "total": 500,
   "by_kind": {
-   "news": 393,
-   "video": 75,
+   "video": 76,
+   "news": 392,
    "live": 25,
    "poll": 6,
    "gallery": 1
   },
   "by_source": {
+   "BBC Sport": 91,
    "Sky Sports": 87,
-   "BBC Sport": 90,
-   "Manchester Evening News": 288,
+   "Manchester Evening News": 287,
    "The Guardian": 35
   }
  },
  "issues": [
   {
    "level": "warn",
-   "msg": "The Guardian: failing for the last 617 runs."
+   "msg": "The Guardian: failing for the last 618 runs."
   },
   {
    "level": "warn",
-   "msg": "The Guardian: only 25.2% of runs succeeded."
+   "msg": "The Guardian: only 25.1% of runs succeeded."
   },
   {
    "level": "warn",
