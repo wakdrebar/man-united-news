@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-30T13:45:49.736372+00:00",
+ "updated": "2026-11-30T13:54:08.635012+00:00",
  "articles": [
+  {
+   "title": "Manchester United fan removed from Old Trafford for banner",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fan-removed-old-34984537",
+   "source": "Manchester Evening News",
+   "published": "2026-11-30T13:48:44+00:00",
+   "summary": "Man Utd fans continue to protest against the club's board as their team sits in the Premier League relegation zone.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34984663.ece/ALTERNATES/s98/2_Screenshot-2026-11-30-091344.png",
+   "kind": "news"
+  },
   {
    "title": "Man Utd to boost transfer funds in January to avoid relegation fight",
    "url": "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season",
@@ -4490,15 +4499,6 @@
    "published": "2026-11-12T10:59:00+00:00",
    "summary": "Mauricio Pochettino has been named Manchester United's new manager following the sacking of Michael Carrick, so what can supporters actually expect on the pitch?",
    "image": "https://e2.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7405659.jpg?20261113093243",
-   "kind": "news"
-  },
-  {
-   "title": "How Carrick's reign unravelled",
-   "url": "https://www.skysports.com/football/news/12040/13602738/michael-carrick-sacked-by-man-utd-how-his-old-trafford-reign-unravelled-in-worst-start-to-a-season-in-40-years",
-   "source": "Sky Sports",
-   "published": "2026-11-12T10:50:00+00:00",
-   "summary": "Michael Carrick has been sacked as Manchester United head coach , so how did his Old Trafford reign go so wrong, so quickly?",
-   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-michael-carrick_7384428.jpg?20261023101320",
    "kind": "news"
   }
  ]
