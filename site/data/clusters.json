@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:15:50.151149+00:00",
+ "generated": "2026-11-30T13:31:00.018212+00:00",
  "min_sources": 3,
  "clusters": [
   {
@@ -48,25 +48,16 @@
    ]
   },
   {
-   "id": "2fda23c17f",
+   "id": "2ec56863e8",
    "sources": [
     "BBC Sport",
     "Manchester Evening News",
-    "Sky Sports",
-    "The Guardian"
+    "Sky Sports"
    ],
-   "size": 7,
-   "first": "2026-11-23T13:30:01+00:00",
+   "size": 6,
+   "first": "2026-11-24T15:20:53+00:00",
    "last": "2026-11-26T12:09:00+00:00",
    "articles": [
-    {
-     "title": "Manchester United to appeal against Leny Yoro red card in defeat by Liverpool",
-     "url": "https://www.theguardian.com/football/2026/nov/23/manchester-united-appeal-leny-yoro-red-card-liverpool",
-     "source": "The Guardian",
-     "published": "2026-11-23T13:30:01+00:00",
-     "summary": "Mauricio Pochettino said after game it was ‘never a foul’ ‘No one’s coming to save us,’ admits Kobbie Mainoo Manchester United intend to appeal against the red card Leny Yoro received in the eighth minute of the 4-0 defeat at Liverpool on Sunday. The defender was dismissed after fouling Alexander Isak outside the penalty area but Mauricio Pochettino believes the striker would not have reached the ",
-     "kind": "news"
-    },
     {
      "title": "Manchester United win Leny Yoro red card appeal after controversial sending off",
      "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/breaking-manchester-united-win-leny-34959927",
