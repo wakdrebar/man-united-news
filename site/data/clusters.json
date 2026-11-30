@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:15:48.317335+00:00",
+ "generated": "2026-11-30T11:30:57.140464+00:00",
  "min_sources": 3,
  "clusters": [
   {
@@ -48,25 +48,17 @@
    ]
   },
   {
-   "id": "2a16a99f19",
+   "id": "ab85af2f5b",
    "sources": [
     "BBC Sport",
     "Manchester Evening News",
     "Sky Sports",
     "The Guardian"
    ],
-   "size": 10,
-   "first": "2026-11-23T11:19:43+00:00",
+   "size": 9,
+   "first": "2026-11-23T12:30:00+00:00",
    "last": "2026-11-26T12:09:00+00:00",
    "articles": [
-    {
-     "title": "Man United get unanimous Leny Yoro red card verdict after controversial VAR check",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-liverpool-yoro-red-34953023",
-     "source": "Manchester Evening News",
-     "published": "2026-11-23T11:19:43+00:00",
-     "summary": "Manchester United defender Leny Yoro was sent off after just eight minutes during his side's 4-0 defeat to Liverpool on Sunday in the Premier League",
-     "kind": "news"
-    },
     {
      "title": "Man Utd to appeal Yoro red card",
      "url": "https://www.skysports.com/football/news/12040/13615539/manchester-united-to-appeal-leny-yoros-red-card-as-ex-pl-referee-dermot-gallagehr-casts-his-verdict",
