@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:45:47.466953+00:00",
+ "generated": "2026-11-30T13:01:12.650254+00:00",
  "min_sources": 3,
  "clusters": [
   {
@@ -48,25 +48,17 @@
    ]
   },
   {
-   "id": "4cd1dc514b",
+   "id": "2fda23c17f",
    "sources": [
     "BBC Sport",
     "Manchester Evening News",
     "Sky Sports",
     "The Guardian"
    ],
-   "size": 8,
-   "first": "2026-11-23T12:52:31+00:00",
+   "size": 7,
+   "first": "2026-11-23T13:30:01+00:00",
    "last": "2026-11-26T12:09:00+00:00",
    "articles": [
-    {
-     "title": "Man United to launch Leny Yoro red card appeal with Mauricio Pochettino furious",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/yoro-red-card-liverpool-united-34953843",
-     "source": "Manchester Evening News",
-     "published": "2026-11-23T12:52:31+00:00",
-     "summary": "Leny Yoro was sent off just eight minutes into Manchester United's 4-0 loss to Liverpool on Sunday evening for bringing down Alexander Isak as the last man back",
-     "kind": "news"
-    },
     {
      "title": "Manchester United to appeal against Leny Yoro red card in defeat by Liverpool",
      "url": "https://www.theguardian.com/football/2026/nov/23/manchester-united-appeal-leny-yoro-red-card-liverpool",
