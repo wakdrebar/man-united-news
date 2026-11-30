@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:45:51.366472+00:00",
+ "generated": "2026-11-30T12:01:11.254919+00:00",
  "min_sources": 3,
  "clusters": [
   {
@@ -55,7 +55,7 @@
     "Sky Sports",
     "The Guardian"
    ],
-   "size": 9,
+   "size": 10,
    "first": "2026-11-23T12:30:00+00:00",
    "last": "2026-11-26T12:09:00+00:00",
    "articles": [
@@ -113,6 +113,14 @@
      "source": "BBC Sport",
      "published": "2026-11-24T17:00:32+00:00",
      "summary": "Manchester United defender Leny Yoro is clear to face Brentford on Saturday as his red card at Anfield is overturned.",
+     "kind": "news"
+    },
+    {
+     "title": "Manchester United criticise ProRef over Leny Yoro comments as Pochettino claims new Liverpool error",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-yoro-var-34960882",
+     "source": "Manchester Evening News",
+     "published": "2026-11-24T20:35:00+00:00",
+     "summary": "Man Utd have won an appeal against Leny Yoro's red card at Anfield but the head of the referees' body has stood by the decision.",
      "kind": "news"
     },
     {
