@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-30T15:31:01.699622+00:00",
+ "updated": "2026-11-30T15:45:52.628507+00:00",
  "articles": [
+  {
+   "title": "A message of optimism from Pochettino...",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1l9k4k74o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-30T15:40:59+00:00",
+   "summary": "Mauricio Pochettino gives a message of optimism...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5bf/live/767f6850-ecd0-11f1-99b6-a35a62fa4264.jpg",
+   "kind": "video"
+  },
+  {
+   "title": "Mauricio Pochettino is adamant about one thing at Manchester United",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-adamant-one-thing-34986504",
+   "source": "Manchester Evening News",
+   "published": "2026-11-30T15:30:00+00:00",
+   "summary": "Mauricio Pochettino has had a nightmare start to life as Man Utd head coach but remains totally convinced he will be a success at the club.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34987275.ece/ALTERNATES/s98/0_GettyImages-2307296097.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man United news LIVE: Dressing room stance emerges as 'sack decision made' on club chiefs",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-news-live-updates-34982502",
@@ -26,6 +44,15 @@
    "published": "2026-11-30T15:00:00+00:00",
    "summary": "Man Utd are making plans for the January transfer window with the team in the relegation zone having won just once in 12 Premier League games.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34987104.ece/ALTERNATES/s98/1_GettyImages-2307520186.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Man Utd are in a relegation battle but can they adjust to that reality?",
+   "url": "https://www.skysports.com/football/news/12040/13618326/man-utd-are-in-a-relegation-battle-under-mauricio-pochettino-but-are-not-playing-like-a-team-who-realise-it-time-to-adapt",
+   "source": "Sky Sports",
+   "published": "2026-11-30T15:00:00+00:00",
+   "summary": "Manchester United are not too good to go down. But they are playing the football of a team who believe they are. That could be a problem if they are unable to adjust their approach because the other teams down the bottom know their limitations.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-lisandro-martinez_7420453.jpg?20261130114230",
    "kind": "news"
   },
   {
@@ -4472,33 +4499,6 @@
    "published": "2026-11-12T12:00:31+00:00",
    "summary": "Michael Carrick has been sacked as Manchester United head coach just 15 games into a two-year deal at Old Trafford.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34818615.ece/ALTERNATES/s98/1_premium-canvas-1793020367507.png",
-   "kind": "news"
-  },
-  {
-   "title": "Carrick sacked by Manchester United",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cq742l2yl01po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-12T11:42:06+00:00",
-   "summary": "Watch the moment that Michael Carrick's sacking as Manchester United head coach is confirmed by BBC Sport correspondent Andy Swiss.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8299/live/ca477900-de8e-11f1-b441-2b33b063138f.jpg",
-   "kind": "video"
-  },
-  {
-   "title": "Manchester United owners slammed by MUST after sacking Michael Carrick",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-owners-slammed-must-34900623",
-   "source": "Manchester Evening News",
-   "published": "2026-11-12T11:35:54+00:00",
-   "summary": "MUST have issued a statement following the official confirmation of Michael Carrick's sacking at Man United.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34866433.ece/ALTERNATES/s98/4_GettyImages-2216551138-1.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Michael Carrick leaves Carrington for the final time after being sacked by Manchester United",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/michael-carrick-leaves-carrington-final-34900467",
-   "source": "Manchester Evening News",
-   "published": "2026-11-12T11:16:07+00:00",
-   "summary": "Michael Carrick was sacked by Man Utd on Thursday morning and he has now departed the club's training ground for the final time.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34900616.ece/ALTERNATES/s98/1_ECE_09_CARRICK_THURS-1.jpg",
    "kind": "news"
   }
  ]
