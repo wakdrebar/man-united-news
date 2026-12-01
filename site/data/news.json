@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-01T15:01:05.495800+00:00",
+ "updated": "2026-12-01T15:15:50.535321+00:00",
  "articles": [
+  {
+   "title": "Man United news LIVE: Jason Wilcox suddenly axed and Mauricio Pochettino ‘disagreement’",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-live-updates-transfers-34982502",
+   "source": "Manchester Evening News",
+   "published": "2026-12-01T15:13:46+00:00",
+   "summary": "Manchester United's director of football has left the club, according to reports, as Mauricio Pochettino's team prepare for their Premier League match against Newcastle on Wednesday",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34991152.ece/ALTERNATES/s98/0_GettyImages-2303239345.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "Jason Wilcox was overpromoted and underqualified for Manchester United job",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/jason-wilcox-overpromoted-underqualified-manchester-34991431",
+   "source": "Manchester Evening News",
+   "published": "2026-12-01T15:09:23+00:00",
+   "summary": "Director of football Jason Wilcox has left Man Utd as a disastrous stint in charge of affairs at Old Trafford.",
+   "image": "https://i2-prod.football.london/incoming/article34865283.ece/ALTERNATES/s98/0_SOCCER_Man_Utd_12551350JPG.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man United's 5 options to replace Jason Wilcox including Liverpool legend",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-jason-wilcox-replacement-34994409",
@@ -45,15 +63,6 @@
    "summary": "BBC Sport's John Watson breaks the news of Jason Wilcox's departure from his role as Manchester United's director of football.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7c2/live/813a4830-ed90-11f1-99a1-253766e7ad8b.jpg",
    "kind": "video"
-  },
-  {
-   "title": "Man United news LIVE: Jason Wilcox suddenly axed and Mauricio Pochettino ‘disagreement’",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-live-updates-transfers-34982502",
-   "source": "Manchester Evening News",
-   "published": "2026-12-01T14:10:08+00:00",
-   "summary": "Manchester United's director of football has left the club, according to reports, as Mauricio Pochettino's team prepare for their Premier League match against Newcastle on Wednesday",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34991152.ece/ALTERNATES/s98/0_GettyImages-2303239345.jpg",
-   "kind": "live"
   },
   {
    "title": "Man Utd fan happy to see Jason Wilcox leave club",
@@ -146,21 +155,21 @@
    "kind": "news"
   },
   {
-   "title": "What Mauricio Pochettino told Manchester United players before Old Trafford lap of appreciation",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-told-manchester-34987476",
-   "source": "Manchester Evening News",
-   "published": "2026-12-01T04:00:00+00:00",
-   "summary": "Man Utd players continued a tradition of doing a lap of appreciation around Old Trafford on Saturday, despite losing 4-0 to Brentford.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34987481.ece/ALTERNATES/s98/0_GettyImages-2307040399.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Carrington protest is only the start for angry Manchester United fans",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/carrington-protest-only-start-angry-34984620",
    "source": "Manchester Evening News",
    "published": "2026-12-01T04:00:00+00:00",
    "summary": "Man United fans are discussing new ways to protest as they apply pressure on the club's unpopular ownership.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34986946.ece/ALTERNATES/s98/0_GettyImages-1499226944.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "What Mauricio Pochettino told Manchester United players before Old Trafford lap of appreciation",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-told-manchester-34987476",
+   "source": "Manchester Evening News",
+   "published": "2026-12-01T04:00:00+00:00",
+   "summary": "Man Utd players continued a tradition of doing a lap of appreciation around Old Trafford on Saturday, despite losing 4-0 to Brentford.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34987481.ece/ALTERNATES/s98/0_GettyImages-2307040399.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-12T17:43:41+00:00",
    "summary": "There was also scepticism among supporters about his rumoured replacement Mauricio Pochettino",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34903073.ece/ALTERNATES/s98/2_Old-Trafforc-voxes.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Gary Neville rages at 'disgusting' Man United after Mauricio Pochettino details emerge",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-utd-mauricio-pochettino-carrick-34903954",
-   "source": "Manchester Evening News",
-   "published": "2026-11-12T17:18:50+00:00",
-   "summary": "Manchester United sacked Michael Carrick on Thursday morning following a troubling start to the new Premier League season, with Mauricio Pochettino eyed as a potential successor",
-   "image": "https://i2-prod.chroniclelive.co.uk/incoming/article34904093.ece/ALTERNATES/s98/0_Manchester-United-v-Newcastle-United-Carabao-Cup-Final.jpg",
    "kind": "news"
   }
  ]
