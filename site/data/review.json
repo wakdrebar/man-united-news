@@ -1,56 +1,56 @@
 {
- "generated": "2026-12-01T18:31:13.642010+00:00",
+ "generated": "2026-12-01T18:45:49.047987+00:00",
  "window_days": 7,
- "runs": 812,
- "since": "2026-11-24T18:40:27.454977+00:00",
- "last_run": "2026-12-01T18:31:13.463211+00:00",
+ "runs": 811,
+ "since": "2026-11-24T19:01:09.652008+00:00",
+ "last_run": "2026-12-01T18:45:48.862560+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
   "median": 14.7,
   "max": 60.0,
-  "runs_per_day": 116.1
+  "runs_per_day": 116.0
  },
  "sources": [
   {
    "name": "BBC Sport",
-   "runs": 812,
+   "runs": 811,
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 0.4,
+   "newest_article_hours": 0.6,
    "status": "ok"
   },
   {
    "name": "Manchester Evening News",
-   "runs": 812,
+   "runs": 811,
    "ok_pct": 99.8,
    "avg_items": 25,
-   "consecutive_failures": 0,
-   "newest_article_hours": 1.8,
-   "status": "ok"
-  },
-  {
-   "name": "Sky Sports",
-   "runs": 812,
-   "ok_pct": 100.0,
-   "avg_items": 1.8,
    "consecutive_failures": 0,
    "newest_article_hours": 2.0,
    "status": "ok"
   },
   {
+   "name": "Sky Sports",
+   "runs": 811,
+   "ok_pct": 100.0,
+   "avg_items": 1.8,
+   "consecutive_failures": 0,
+   "newest_article_hours": 2.2,
+   "status": "ok"
+  },
+  {
    "name": "The Guardian",
-   "runs": 812,
+   "runs": 811,
    "ok_pct": 0.0,
    "avg_items": 0,
-   "consecutive_failures": 812,
-   "newest_article_hours": 194.8,
+   "consecutive_failures": 811,
+   "newest_article_hours": 195.0,
    "status": "warn"
   }
  ],
  "new_per_day": {
-  "2026-11-24": 12,
+  "2026-11-24": 11,
   "2026-11-25": 30,
   "2026-11-26": 26,
   "2026-11-27": 14,
@@ -77,7 +77,7 @@
  "issues": [
   {
    "level": "warn",
-   "msg": "The Guardian: failing for the last 812 runs."
+   "msg": "The Guardian: failing for the last 811 runs."
   },
   {
    "level": "warn",
