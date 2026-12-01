@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:45:46.872917+00:00",
+ "updated": "2026-12-01T13:01:09.564159+00:00",
  "articles": [
   {
    "title": "Man United news LIVE: Jason Wilcox suddenly axed and Mauricio Pochettino ‘disagreement’",
@@ -17,6 +17,15 @@
    "published": "2026-12-01T12:22:51+00:00",
    "summary": "Man Utd director of football Jason Wilcox has left the club after his role came under scrutiny following a disastrous start to the season.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34991167.ece/ALTERNATES/s98/0_Wilcoxx.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Wilcox leaves Man Utd director of football role",
+   "url": "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
+   "source": "Sky Sports",
+   "published": "2026-12-01T12:10:00+00:00",
+   "summary": "Jason Wilcox has left his role as director of football at Manchester United, Sky Sports News understands.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-jason-wilcox-man-utd_7421304.jpg?20261201121450",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-12T15:11:58+00:00",
    "summary": "Man Utd are working on the final aspects of a deal to appoint Mauricio Pochettino as their next head coach, but he won't start until later next week.",
    "image": "https://i2-prod.liverpool.com/incoming/article34898531.ece/ALTERNATES/s98/1_GettyImages-2297804926.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Pochettino expected to lead US in Nations League games before Manchester United move",
-   "url": "https://www.theguardian.com/football/2026/nov/12/mauricio-pochettino-manchester-united-usmnt-nations-league",
-   "source": "The Guardian",
-   "published": "2026-11-12T14:57:56+00:00",
-   "summary": "USMNT coach agreed framework of a deal with United United have made contact with US federation Balogun: ‘I’d like to keep things the way they are’ Live news and reaction for Pochettino’s move to Man Utd Mauricio Pochettino will lead the US men’s national team through the remainder of this international window, a source with direct knowledge of US Soccer’s plans told the Guardian on Thursday. Poche",
-   "image": "https://i.guim.co.uk/img/media/890140e0e4f6bfab67bf2aaaa0ea3048508b9206/418_0_2542_2034/master/2542.jpg?width=140&quality=85&auto=format&fit=max&s=72dd9632fc59241cabcd18f6ecac2a76",
    "kind": "news"
   }
  ]
