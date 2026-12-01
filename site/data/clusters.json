@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T14:45:55.828976+00:00",
+ "generated": "2026-12-01T15:01:05.594608+00:00",
  "min_sources": 3,
  "clusters": [
   {
@@ -9,7 +9,7 @@
     "Manchester Evening News",
     "Sky Sports"
    ],
-   "size": 6,
+   "size": 5,
    "first": "2026-12-01T12:10:00+00:00",
    "last": "2026-12-01T14:27:16+00:00",
    "articles": [
@@ -36,14 +36,6 @@
      "published": "2026-12-01T12:53:44+00:00",
      "summary": "Manchester United have axed director of football Jason Wilcox after the club's dismal start to the Premier League season",
      "kind": "news"
-    },
-    {
-     "title": "Man United news LIVE: Jason Wilcox suddenly axed and Mauricio Pochettino ‘disagreement’",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-live-updates-transfers-34982502",
-     "source": "Manchester Evening News",
-     "published": "2026-12-01T14:10:08+00:00",
-     "summary": "Manchester United's director of football has left the club, according to reports, as Mauricio Pochettino's team prepare for their Premier League match against Newcastle on Wednesday",
-     "kind": "live"
     },
     {
      "title": "Every Man United signing made under Jason Wilcox rated and slated as millions wasted",
