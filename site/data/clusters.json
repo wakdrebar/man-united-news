@@ -1,60 +1,7 @@
 {
- "generated": "2026-12-01T16:01:08.727738+00:00",
+ "generated": "2026-12-01T16:15:53.248878+00:00",
  "min_sources": 3,
  "clusters": [
-  {
-   "id": "dab4937c7b",
-   "sources": [
-    "BBC Sport",
-    "Manchester Evening News",
-    "Sky Sports"
-   ],
-   "size": 5,
-   "first": "2026-12-01T12:10:00+00:00",
-   "last": "2026-12-01T14:27:16+00:00",
-   "articles": [
-    {
-     "title": "Wilcox leaves Man Utd director of football role",
-     "url": "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
-     "source": "Sky Sports",
-     "published": "2026-12-01T12:10:00+00:00",
-     "summary": "Jason Wilcox has left his role as director of football at Manchester United, following the internal review the club held in early November.",
-     "kind": "news"
-    },
-    {
-     "title": "Jason Wilcox sensationally leaves Manchester United in major shake-up",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/jason-wilcox-sensationally-leaves-manchester-34991189",
-     "source": "Manchester Evening News",
-     "published": "2026-12-01T12:22:51+00:00",
-     "summary": "Man Utd director of football Jason Wilcox has left the club after his role came under scrutiny following a disastrous start to the season.",
-     "kind": "news"
-    },
-    {
-     "title": "Are Manchester United right to axe Jason Wilcox? Have your say on bombshell news",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-right-axe-jason-34991355",
-     "source": "Manchester Evening News",
-     "published": "2026-12-01T12:53:44+00:00",
-     "summary": "Manchester United have axed director of football Jason Wilcox after the club's dismal start to the Premier League season",
-     "kind": "news"
-    },
-    {
-     "title": "Every Man United signing made under Jason Wilcox rated and slated as millions wasted",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-jason-wilcox-signings-34994113",
-     "source": "Manchester Evening News",
-     "published": "2026-12-01T14:17:47+00:00",
-     "summary": "Jason Wilcox's signings as director of football assessed as he leaves Manchester United",
-     "kind": "news"
-    },
-    {
-     "title": "Man Utd director of football Wilcox leaves club",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-01T14:27:16+00:00",
-     "summary": "Manchester United director of football Jason Wilcox leaves the club after two and a half years with the Premier League strugglers.",
-     "kind": "news"
-    }
-   ]
-  },
   {
    "id": "2402bdcc2e",
    "sources": [
