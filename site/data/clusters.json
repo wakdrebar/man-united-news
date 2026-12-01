@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:31:01.075273+00:00",
+ "generated": "2026-12-01T15:45:51.053007+00:00",
  "min_sources": 3,
  "clusters": [
   {
@@ -9,16 +9,16 @@
     "Manchester Evening News",
     "Sky Sports"
    ],
-   "size": 5,
+   "size": 6,
    "first": "2026-12-01T12:10:00+00:00",
-   "last": "2026-12-01T14:27:16+00:00",
+   "last": "2026-12-01T15:09:23+00:00",
    "articles": [
     {
      "title": "Wilcox leaves Man Utd director of football role",
      "url": "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
      "source": "Sky Sports",
      "published": "2026-12-01T12:10:00+00:00",
-     "summary": "Jason Wilcox has left his role as director of football at Manchester United, Sky Sports News understands.",
+     "summary": "Jason Wilcox has left his role as director of football at Manchester United.",
      "kind": "news"
     },
     {
@@ -51,6 +51,14 @@
      "source": "BBC Sport",
      "published": "2026-12-01T14:27:16+00:00",
      "summary": "Manchester United director of football Jason Wilcox leaves the club after two and a half years with the Premier League strugglers.",
+     "kind": "news"
+    },
+    {
+     "title": "Jason Wilcox was overpromoted and underqualified for Manchester United job",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/jason-wilcox-overpromoted-underqualified-manchester-34991431",
+     "source": "Manchester Evening News",
+     "published": "2026-12-01T15:09:23+00:00",
+     "summary": "Director of football Jason Wilcox has left Man Utd as a disastrous stint in charge of affairs at Old Trafford.",
      "kind": "news"
     }
    ]
