@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-01T06:15:51.191698+00:00",
+ "generated": "2026-12-01T06:30:55.167204+00:00",
  "window_days": 7,
  "runs": 815,
- "since": "2026-11-24T06:30:54.141539+00:00",
- "last_run": "2026-12-01T06:15:51.038649+00:00",
+ "since": "2026-11-24T06:40:16.356120+00:00",
+ "last_run": "2026-12-01T06:30:55.038143+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
   "median": 14.7,
   "max": 60.0,
-  "runs_per_day": 116.6
+  "runs_per_day": 116.5
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 0.4,
+   "newest_article_hours": 0.6,
    "status": "ok"
   },
   {
@@ -27,7 +27,7 @@
    "ok_pct": 99.8,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 0.3,
+   "newest_article_hours": 0.5,
    "status": "ok"
   },
   {
@@ -36,7 +36,7 @@
    "ok_pct": 100.0,
    "avg_items": 1.8,
    "consecutive_failures": 0,
-   "newest_article_hours": 11.9,
+   "newest_article_hours": 12.1,
    "status": "ok"
   },
   {
@@ -45,7 +45,7 @@
    "ok_pct": 0.0,
    "avg_items": 0,
    "consecutive_failures": 815,
-   "newest_article_hours": 182.5,
+   "newest_article_hours": 182.8,
    "status": "warn"
   }
  ],
