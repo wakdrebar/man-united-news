@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:15:50.598338+00:00",
+ "generated": "2026-12-01T15:31:01.075273+00:00",
  "min_sources": 3,
  "clusters": [
   {
@@ -101,30 +101,30 @@
    ]
   },
   {
-   "id": "2ec56863e8",
+   "id": "7712667245",
    "sources": [
     "BBC Sport",
     "Manchester Evening News",
     "Sky Sports"
    ],
    "size": 6,
-   "first": "2026-11-24T15:20:53+00:00",
+   "first": "2026-11-24T17:00:00+00:00",
    "last": "2026-11-26T12:09:00+00:00",
    "articles": [
-    {
-     "title": "Manchester United win Leny Yoro red card appeal after controversial sending off",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/breaking-manchester-united-win-leny-34959927",
-     "source": "Manchester Evening News",
-     "published": "2026-11-24T15:20:53+00:00",
-     "summary": "Man Utd defender Leny Yoro was sent off during the Reds' heavy defeat against Liverpool in the Premier League.",
-     "kind": "news"
-    },
     {
      "title": "Howard Webb backs referee over Leny Yoro red card hours after Man United win appeal",
      "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/liverpool-man-united-leny-yoro-34960574",
      "source": "Manchester Evening News",
      "published": "2026-11-24T17:00:00+00:00",
      "summary": "Leny Yoro was sent off in controversial fashion during Manchester United's defeat to Liverpool at Anfield, and chief refereeing officer Howard Webb has given his verdict",
+     "kind": "news"
+    },
+    {
+     "title": "Man Utd to contact PL and refs over 'totally wrong' Yoro red card interpretation",
+     "url": "https://www.skysports.com/football/news/12040/13616033/leny-yoro-red-card-ref-chief-howard-webb-backs-process-that-saw-man-utd-defender-sent-off-at-liverpool",
+     "source": "Sky Sports",
+     "published": "2026-11-24T17:00:00+00:00",
+     "summary": "Manchester United will contact ProRef and the Premier League directly over what they believe to be a 'totally wrong' interpretation of Leny Yoro's red card against Liverpool.",
      "kind": "news"
     },
     {
