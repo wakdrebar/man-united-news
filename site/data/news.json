@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-02T23:31:07.507950+00:00",
+ "updated": "2026-12-02T23:45:58.195703+00:00",
  "articles": [
+  {
+   "title": "Matthias Jaissle post match interview - Newcastle United v Manchester United",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c9vg280kgl44o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-02T23:40:40+00:00",
+   "summary": "Matthias Jaissle says back to back wins have helped Newcastle's confidence after they beat Manchester United 2-1 at St James' Park.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d1f/live/42cd5ca0-eea7-11f1-99a1-253766e7ad8b.jpg",
+   "kind": "video"
+  },
+  {
+   "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-02T23:38:25+00:00",
+   "summary": "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45b5/live/ad39e370-eea6-11f1-99b6-a35a62fa4264.jpg",
+   "kind": "video"
+  },
   {
    "title": "Mauricio Pochettino responds to Jason Wilcox leaving Manchester United - 'Crazy'",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-responds-jason-wilcox-35001781",
@@ -350,6 +368,15 @@
    "published": "2026-12-02T04:00:00+00:00",
    "summary": "Man Utd are looking to end a three-month winless run in the Premier League with a trip to Newcastle on Wednesday night.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34955105.ece/ALTERNATES/s98/1_GettyImages-2306376034.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Man Utd's defence fails again as sloppy Arsenal give title rivals hope",
+   "url": "https://www.skysports.com/football/news/12040/13618982/premier-league-hits-and-misses",
+   "source": "Sky Sports",
+   "published": "2026-12-01T22:39:00+00:00",
+   "summary": "",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7422917.jpg?20261202223952",
    "kind": "news"
   },
   {
@@ -4472,33 +4499,6 @@
    "published": "2026-11-13T19:18:39+00:00",
    "summary": "Mauricio Pochettino has been named as the new Manchester United head coach as he replaces Michael Carrick at Old Trafford",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34910577.ece/ALTERNATES/s98/0_Screenshot-2026-11-13-184100.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Michael Carrick's 'explosive' rant at Man United players as tempers boiled over before sacking",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-michael-carrick-pochettino-34906730",
-   "source": "Manchester Evening News",
-   "published": "2026-11-13T17:00:00+00:00",
-   "summary": "Michael Carrick carried himself with dignity and pride as manager of Manchester United, but there were times where his temper got the better of him",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article34907230.ece/ALTERNATES/s98/0_GettyImages-2260312801.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Patrick Dorgu sent home from international duty as statement on Man United star released",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/patrick-dorgu-injured-manchester-united-34910081",
-   "source": "Manchester Evening News",
-   "published": "2026-11-13T16:56:39+00:00",
-   "summary": "Patrick Dorgu will not face Portugal or Norway with Denmark in the Nations League, with an official statement being shared by the team on Friday",
-   "image": "https://i2-prod.chroniclelive.co.uk/incoming/article34910093.ece/ALTERNATES/s98/0_Manchester-United-Training-Session-And-Press-Conference-UEFA-Champions-League-202627-League-Phase.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Tearful Pochettino says United job was ‘difficult to turn down’ in USMNT farewell",
-   "url": "https://www.theguardian.com/football/2026/nov/13/mauricio-pochettino-usmnt-manchester-united",
-   "source": "The Guardian",
-   "published": "2026-11-13T16:53:14+00:00",
-   "summary": "Coach was ‘transparent’ in dealings with club, federation Pochettino had signed deal to stay with US through 2030 There were always going to be tears at Mauricio Pochettino’s news conference at US Soccer’s national training center on Friday. It was only a matter of when. Pochettino is famously emotional, and nobody in attendance had to wait long for the waterworks – they came during his introducto",
-   "image": "https://i.guim.co.uk/img/media/d1100864cadf6d7e1c234b31c7686300f7d10df6/294_0_2133_1706/master/2133.jpg?width=140&quality=85&auto=format&fit=max&s=9d05b177324a4382a985b545bcef19d4",
    "kind": "news"
   }
  ]
