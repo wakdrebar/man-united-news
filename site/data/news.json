@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-02T13:01:10.783608+00:00",
+ "updated": "2026-12-02T13:15:50.344971+00:00",
  "articles": [
+  {
+   "title": "Manchester United transfer chief signs new contract ahead of January window",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-transfer-chief-signs-34999187",
+   "source": "Manchester Evening News",
+   "published": "2026-12-02T13:06:50+00:00",
+   "summary": "Man Utd have tied down director of recruitment Christopher Vivell to a new deal after he agreed a contract extension",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article34858039.ece/ALTERNATES/s98/1_Nottingham-Forest-v-Chelsea-Premier-League-City-Ground.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man United wonderkid dropped from squad as coaches raise big concerns",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-chido-obi-34999027",
@@ -101,21 +110,21 @@
    "kind": "live"
   },
   {
-   "title": "I played for Man United and Newcastle - one think they're a bigger club than they really are",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-newcastle-kick-off-34996523",
-   "source": "Manchester Evening News",
-   "published": "2026-12-02T06:00:00+00:00",
-   "summary": "Manchester United face Newcastle at St James' Park on Wednesday evening, and one man who played for both clubs will have a close eye on proceedings",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34996566.ece/ALTERNATES/s98/0_GettyImages-125684023.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Man United can't afford to take risks with problem position and Mauricio Pochettino knows it",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-cant-afford-take-34989846",
    "source": "Manchester Evening News",
    "published": "2026-12-02T06:00:00+00:00",
    "summary": "Man Utd goalkeeper Senne Lammens is under pressure after a string of errors this season but he is set to keep his place in the team for now.",
    "image": "https://i2-prod.birminghammail.co.uk/incoming/article34996731.ece/ALTERNATES/s98/0_Pochettino.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "I played for Man United and Newcastle - one think they're a bigger club than they really are",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-newcastle-kick-off-34996523",
+   "source": "Manchester Evening News",
+   "published": "2026-12-02T06:00:00+00:00",
+   "summary": "Manchester United face Newcastle at St James' Park on Wednesday evening, and one man who played for both clubs will have a close eye on proceedings",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34996566.ece/ALTERNATES/s98/0_GettyImages-125684023.jpg",
    "kind": "news"
   },
   {
@@ -371,21 +380,21 @@
    "kind": "news"
   },
   {
-   "title": "Carrington protest is only the start for angry Manchester United fans",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/carrington-protest-only-start-angry-34984620",
-   "source": "Manchester Evening News",
-   "published": "2026-12-01T04:00:00+00:00",
-   "summary": "Man United fans are discussing new ways to protest as they apply pressure on the club's unpopular ownership.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34986946.ece/ALTERNATES/s98/0_GettyImages-1499226944.jpg",
-   "kind": "news"
-  },
-  {
    "title": "What Mauricio Pochettino told Manchester United players before Old Trafford lap of appreciation",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-told-manchester-34987476",
    "source": "Manchester Evening News",
    "published": "2026-12-01T04:00:00+00:00",
    "summary": "Man Utd players continued a tradition of doing a lap of appreciation around Old Trafford on Saturday, despite losing 4-0 to Brentford.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34987481.ece/ALTERNATES/s98/0_GettyImages-2307040399.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Carrington protest is only the start for angry Manchester United fans",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/carrington-protest-only-start-angry-34984620",
+   "source": "Manchester Evening News",
+   "published": "2026-12-01T04:00:00+00:00",
+   "summary": "Man United fans are discussing new ways to protest as they apply pressure on the club's unpopular ownership.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34986946.ece/ALTERNATES/s98/0_GettyImages-1499226944.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-13T12:00:00+00:00",
    "summary": "Mauricio Pochettino has been appointed as the new Manchester United head coach, following the sacking of Michael Carrick.",
    "image": "https://e0.365dm.com/26/11/1920x1080/skysports-pochettino-mauricio_7405773.png?20261113122444",
-   "kind": "news"
-  },
-  {
-   "title": "Marcus Rashford agrees to new Man United plan with Mauricio Pochettino's arrival imminent",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-marcus-rashford-pochettino-34906369",
-   "source": "Manchester Evening News",
-   "published": "2026-11-13T11:35:16+00:00",
-   "summary": "Manchester United star Marcus Rashford has agreed to a new plan as he braces for the arrival of Mauricio Pochettino",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34906451.ece/ALTERNATES/s98/0_GettyImages-2293321331.jpg",
    "kind": "news"
   }
  ]
