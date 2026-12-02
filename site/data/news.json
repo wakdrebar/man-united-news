@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-02T12:45:56.764348+00:00",
+ "updated": "2026-12-02T13:01:10.783608+00:00",
  "articles": [
+  {
+   "title": "Man United wonderkid dropped from squad as coaches raise big concerns",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-chido-obi-34999027",
+   "source": "Manchester Evening News",
+   "published": "2026-12-02T12:47:24+00:00",
+   "summary": "He was expected to be Manchester United's star of the future",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article34999033.ece/ALTERNATES/s98/0_Manchester-United-v-ACF-Fiorentina-Pre-Season-Friendly.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man United news LIVE: Omar Berrada sack decision made as star removed from squad",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-wilcox-newcastle-34996952",
@@ -20,7 +29,7 @@
    "kind": "news"
   },
   {
-   "title": "KMI panel supports Yoro red card on-field decision despite FA overturning ban",
+   "title": "KMI panel supports Yoro red card on-field decision",
    "url": "https://www.skysports.com/football/news/12040/13619108/leny-yoro-red-card-key-match-incidents-panel-supports-referee-sam-barrotts-decision-to-send-yoro-off-at-liverpool-despite-fa-overturning-red-card",
    "source": "Sky Sports",
    "published": "2026-12-02T11:30:00+00:00",
@@ -362,21 +371,21 @@
    "kind": "news"
   },
   {
-   "title": "What Mauricio Pochettino told Manchester United players before Old Trafford lap of appreciation",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-told-manchester-34987476",
-   "source": "Manchester Evening News",
-   "published": "2026-12-01T04:00:00+00:00",
-   "summary": "Man Utd players continued a tradition of doing a lap of appreciation around Old Trafford on Saturday, despite losing 4-0 to Brentford.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34987481.ece/ALTERNATES/s98/0_GettyImages-2307040399.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Carrington protest is only the start for angry Manchester United fans",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/carrington-protest-only-start-angry-34984620",
    "source": "Manchester Evening News",
    "published": "2026-12-01T04:00:00+00:00",
    "summary": "Man United fans are discussing new ways to protest as they apply pressure on the club's unpopular ownership.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34986946.ece/ALTERNATES/s98/0_GettyImages-1499226944.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "What Mauricio Pochettino told Manchester United players before Old Trafford lap of appreciation",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-told-manchester-34987476",
+   "source": "Manchester Evening News",
+   "published": "2026-12-01T04:00:00+00:00",
+   "summary": "Man Utd players continued a tradition of doing a lap of appreciation around Old Trafford on Saturday, despite losing 4-0 to Brentford.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34987481.ece/ALTERNATES/s98/0_GettyImages-2307040399.jpg",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Manchester United star Marcus Rashford has agreed to a new plan as he braces for the arrival of Mauricio Pochettino",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34906451.ece/ALTERNATES/s98/0_GettyImages-2293321331.jpg",
    "kind": "news"
-  },
-  {
-   "title": "'He'll be backed considerably' - Is Pochettino set for a busy January transfer window?",
-   "url": "https://www.skysports.com/watch/video/13611865/mauricio-pochettino-is-man-utd-boss-set-for-a-busy-january-transfer-window",
-   "source": "Sky Sports",
-   "published": "2026-11-13T11:30:00+00:00",
-   "summary": "Sky Sports' Rob Dorsett explains why Manchester United boss Mauricio Pochettino could be set for a busy January transfer window.",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-football-man-utd_7405747.jpg?20261113114938",
-   "kind": "video"
   }
  ]
 }
