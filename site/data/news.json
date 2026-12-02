@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-02T17:02:39.671632+00:00",
+ "updated": "2026-12-02T17:15:47.637801+00:00",
  "articles": [
+  {
+   "title": "Newcastle vs Manchester United LIVE Premier League updates, team news and Pochettino latest",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/newcastle-vs-manchester-united-live-35000420",
+   "source": "Manchester Evening News",
+   "published": "2026-12-02T17:00:00+00:00",
+   "summary": "Man Utd play Newcastle in the Premier League this evening and we'll bring you live match updates from the game.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article26614991.ece/ALTERNATES/s98/0_Newcastle-v-Man-Utd-Blog.png",
+   "kind": "live"
+  },
   {
    "title": "Man United news LIVE: Omar Berrada sack decision made as star removed from squad",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-wilcox-newcastle-34996952",
@@ -38,7 +47,7 @@
    "kind": "news"
   },
   {
-   "title": "Man Utd's biggest decision of the season? The names that could replace Jason Wilcox",
+   "title": "Man Utd's biggest decision of the season? The names that could replace Wilcox",
    "url": "https://www.skysports.com/watch/video/13619147/jason-wilcox-who-will-replace-director-of-football-at-man-utd",
    "source": "Sky Sports",
    "published": "2026-12-02T13:14:00+00:00",
@@ -4490,15 +4499,6 @@
    "published": "2026-11-13T12:09:48+00:00",
    "summary": "With Mauricio Pochettino set to become Man Utd manager, we analyse if he can clear the tactical hurdles others haven't.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f043/live/468fa2e0-dddf-11f1-b465-b9821c2582d4.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Manchester United confirm Mauricio Pochettino as new head coach as statement released",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-confirm-mauricio-pochettino-34902407",
-   "source": "Manchester Evening News",
-   "published": "2026-11-13T12:06:07+00:00",
-   "summary": "Mauricio Pochettino has been appointed as the new Man Utd head coach.",
-   "image": "https://i2-prod.liverpool.com/incoming/article34899374.ece/ALTERNATES/s98/1_Mauricio-Pochettino.jpg",
    "kind": "news"
   }
  ]
