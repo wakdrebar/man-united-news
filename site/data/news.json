@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:15:55.819739+00:00",
+ "updated": "2026-12-02T19:31:05.123465+00:00",
  "articles": [
   {
    "title": "Newcastle vs Manchester United LIVE: Team news, Premier League updates and Pochettino latest",
@@ -8,6 +8,15 @@
    "published": "2026-12-02T19:08:44+00:00",
    "summary": "Man Utd play Newcastle in the Premier League this evening and we'll bring you live match updates from the game.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article26614991.ece/ALTERNATES/s98/0_Newcastle-v-Man-Utd-Blog.png",
+   "kind": "live"
+  },
+  {
+   "title": "Man Utd latest: 'A lot of disruption' - Neville reacts to Wilcox sacking",
+   "url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-02T19:00:00+00:00",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
    "kind": "live"
   },
   {
@@ -25,7 +34,7 @@
    "source": "Sky Sports",
    "published": "2026-12-02T18:45:00+00:00",
    "summary": "",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-newcastle-man-utd_7421654.jpg?20261201175413",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-matthijs-de-ligt_7422576.jpg?20261202192337",
    "kind": "live"
   },
   {
@@ -1755,15 +1764,6 @@
    "summary": "Manchester United are expected to be active in the January transfer window after coming to an agreement with new boss Mauricio Pochettino",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34961386.ece/ALTERNATES/s98/0_GettyImages-2306637321jpgo-has.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Man Utd latest: Should Szoboszlai's goal have stood? Vote!",
-   "url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-11-24T19:43:00+00:00",
-   "summary": "",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "kind": "live"
   },
   {
    "title": "One Man United departure the Glazers 'regret' as owners caught off-guard by £5.3bn agreement",
