@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-02T21:01:10.095250+00:00",
+ "updated": "2026-12-02T21:08:27.536673+00:00",
  "articles": [
+  {
+   "title": "Gary Neville slams 'mad' Mauricio Pochettino decision amid Man United 'horror show'",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-gary-neville-pochettino-35001553",
+   "source": "Manchester Evening News",
+   "published": "2026-12-02T20:58:14+00:00",
+   "summary": "Gary Neville wasn't happy with what the Manchester United players were being asked to do",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35001555.ece/ALTERNATES/s98/0_Newcastle-United-v-Manchester-United-Premier-League-St-James-Parkjpg-pe.jpg",
+   "kind": "news"
+  },
   {
    "title": "Newcastle 1-0 Manchester United LIVE match updates as Reds go BOTTOM of Premier League",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/newcastle-vs-manchester-united-live-35000420",
@@ -29,7 +38,7 @@
    "kind": "news"
   },
   {
-   "title": "Man Utd BOTTOM of PL amid 'horrow show' defending at Newcastle LIVE!",
+   "title": "Man Utd BOTTOM of PL amid 'horror show' defending at Newcastle LIVE!",
    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/live/559572",
    "source": "Sky Sports",
    "published": "2026-12-02T18:45:00+00:00",
@@ -182,21 +191,21 @@
    "kind": "live"
   },
   {
-   "title": "Man United can't afford to take risks with problem position and Mauricio Pochettino knows it",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-cant-afford-take-34989846",
-   "source": "Manchester Evening News",
-   "published": "2026-12-02T06:00:00+00:00",
-   "summary": "Man Utd goalkeeper Senne Lammens is under pressure after a string of errors this season but he is set to keep his place in the team for now.",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article34996731.ece/ALTERNATES/s98/0_Pochettino.jpg",
-   "kind": "news"
-  },
-  {
    "title": "I played for Man United and Newcastle - one think they're a bigger club than they really are",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-newcastle-kick-off-34996523",
    "source": "Manchester Evening News",
    "published": "2026-12-02T06:00:00+00:00",
    "summary": "Manchester United face Newcastle at St James' Park on Wednesday evening, and one man who played for both clubs will have a close eye on proceedings",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34996566.ece/ALTERNATES/s98/0_GettyImages-125684023.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Man United can't afford to take risks with problem position and Mauricio Pochettino knows it",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-cant-afford-take-34989846",
+   "source": "Manchester Evening News",
+   "published": "2026-12-02T06:00:00+00:00",
+   "summary": "Man Utd goalkeeper Senne Lammens is under pressure after a string of errors this season but he is set to keep his place in the team for now.",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article34996731.ece/ALTERNATES/s98/0_Pochettino.jpg",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Mauricio Pochettino has been confirmed as Man United's new head coach",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34907331.ece/ALTERNATES/s98/0_GettyImages-2297616410.jpg",
    "kind": "poll"
-  },
-  {
-   "title": "Why Manchester United have appointed Mauricio Pochettino",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/why-manchester-united-appointed-pochettino-34907119",
-   "source": "Manchester Evening News",
-   "published": "2026-11-13T12:25:06+00:00",
-   "summary": "Man Utd have confirmed the appointment of Mauricio Pochettino, who has signed a contract until the summer of 2029.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34907135.ece/ALTERNATES/s98/3_GettyImages-1497700186.jpg",
-   "kind": "news"
   }
  ]
 }
