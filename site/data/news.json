@@ -1,11 +1,29 @@
 {
- "updated": "2026-12-02T18:45:48.425716+00:00",
+ "updated": "2026-12-02T19:01:09.278637+00:00",
  "articles": [
+  {
+   "title": "Jason Wilcox is a scapegoat - here's who's actually to blame for Man United failures",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/jason-wilcox-leaves-manchester-united-35001376",
+   "source": "Manchester Evening News",
+   "published": "2026-12-02T18:58:33+00:00",
+   "summary": "Jason Wilcox left Manchester United earlier this week following a catastrophic start to the new Premier League season, but one pundit believes the blame for the club's misfortune shouldn't lie with him",
+   "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35001369.ece/ALTERNATES/s98/3_SOCCER_Man_Utd_Wilcox_12560629JPG.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Newcastle vs Man Utd team news LIVE!",
+   "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/live/559572",
+   "source": "Sky Sports",
+   "published": "2026-12-02T18:45:00+00:00",
+   "summary": "",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-newcastle-man-utd_7421654.jpg?20261201175413",
+   "kind": "live"
+  },
   {
    "title": "Newcastle vs Manchester United LIVE Premier League updates, team news and Pochettino latest",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/newcastle-vs-manchester-united-live-35000420",
    "source": "Manchester Evening News",
-   "published": "2026-12-02T18:07:40+00:00",
+   "published": "2026-12-02T18:40:35+00:00",
    "summary": "Man Utd play Newcastle in the Premier League this evening and we'll bring you live match updates from the game.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article26614991.ece/ALTERNATES/s98/0_Newcastle-v-Man-Utd-Blog.png",
    "kind": "live"
@@ -155,21 +173,21 @@
    "kind": "live"
   },
   {
-   "title": "I played for Man United and Newcastle - one think they're a bigger club than they really are",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-newcastle-kick-off-34996523",
-   "source": "Manchester Evening News",
-   "published": "2026-12-02T06:00:00+00:00",
-   "summary": "Manchester United face Newcastle at St James' Park on Wednesday evening, and one man who played for both clubs will have a close eye on proceedings",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34996566.ece/ALTERNATES/s98/0_GettyImages-125684023.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Man United can't afford to take risks with problem position and Mauricio Pochettino knows it",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-cant-afford-take-34989846",
    "source": "Manchester Evening News",
    "published": "2026-12-02T06:00:00+00:00",
    "summary": "Man Utd goalkeeper Senne Lammens is under pressure after a string of errors this season but he is set to keep his place in the team for now.",
    "image": "https://i2-prod.birminghammail.co.uk/incoming/article34996731.ece/ALTERNATES/s98/0_Pochettino.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "I played for Man United and Newcastle - one think they're a bigger club than they really are",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-newcastle-kick-off-34996523",
+   "source": "Manchester Evening News",
+   "published": "2026-12-02T06:00:00+00:00",
+   "summary": "Manchester United face Newcastle at St James' Park on Wednesday evening, and one man who played for both clubs will have a close eye on proceedings",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34996566.ece/ALTERNATES/s98/0_GettyImages-125684023.jpg",
    "kind": "news"
   },
   {
@@ -4482,24 +4500,6 @@
    "summary": "Man Utd have confirmed the appointment of Mauricio Pochettino, who has signed a contract until the summer of 2029.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34907135.ece/ALTERNATES/s98/3_GettyImages-1497700186.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Mauricio Pochettino’s switch from USA to Manchester United confirmed",
-   "url": "https://www.theguardian.com/football/2026/nov/13/mauricio-pochettino-confirmed-manchester-united-usa",
-   "source": "The Guardian",
-   "published": "2026-11-13T12:17:24+00:00",
-   "summary": "Pochettino to take charge of two final USMNT matches He has signed two-and-a-half-year United contract Mauricio Pochettino’s switch from the US men’s national team to Manchester United has been confirmed. Pochettino will guide the US through a pair of Concacaf Nations League matches on Saturday and Tuesday before joining United, for whom his first game will come at Liverpool next Sunday. The forme",
-   "image": "https://i.guim.co.uk/img/media/94396f252e81d2f3d271bac1617baa63b3561188/1617_26_1682_1346/master/1682.jpg?width=140&quality=85&auto=format&fit=max&s=5cd1598bde7c3ac0f98eb01082f52680",
-   "kind": "news"
-  },
-  {
-   "title": "Man Utd fan thinks Mauricio Pochettino is what club needs",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cr0qjz55z9gvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-13T12:10:11+00:00",
-   "summary": "Manchester United fan Jay Motty believes Mauricio Pochettino is the right fit for what the club needs at this time",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4fc/live/09a40c40-df5b-11f1-b441-2b33b063138f.jpg",
-   "kind": "video"
   }
  ]
 }
