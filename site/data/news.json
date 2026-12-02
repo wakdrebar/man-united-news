@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-02T13:15:50.344971+00:00",
+ "updated": "2026-12-02T13:31:01.736997+00:00",
  "articles": [
+  {
+   "title": "Premier League panel backs Yoro red card",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-02T13:26:56+00:00",
+   "summary": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6250/live/db25bcb0-e8c9-11f1-ac76-db9e97f93d67.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Man Utd's biggest decision of the season? Who will replace Jason Wilcox?",
+   "url": "https://www.skysports.com/watch/video/13619147/jason-wilcox-who-will-replace-director-of-football-at-man-utd",
+   "source": "Sky Sports",
+   "published": "2026-12-02T13:14:00+00:00",
+   "summary": "Sky Sports' Rob Dorsett looks at the potential candidates to replace Jason Wilcox as director of football at Manchester United.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-man-utd-jason-wilcox_7422381.jpg?20261202131923",
+   "kind": "video"
+  },
   {
    "title": "Manchester United transfer chief signs new contract ahead of January window",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-transfer-chief-signs-34999187",
@@ -53,15 +71,6 @@
    "published": "2026-12-02T11:04:37+00:00",
    "summary": "Manchester United were left annoyed by the decisions made in Mauricio Pochettino's first match in charge of the club against Liverpool",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34998038.ece/ALTERNATES/s98/0_GettyImages-2306887233.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Premier League panel backs Yoro red card",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-02T11:03:18+00:00",
-   "summary": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6250/live/db25bcb0-e8c9-11f1-ac76-db9e97f93d67.jpg",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Former Tottenham Hotspur defender Toby Alderweireld recalls what it was like to work with Mauricio Pochettino, who has agreed to succeed Michael Carrick at Manchester United.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e785/live/9b3801e0-ddc9-11f1-93e1-3b657b665bcf.jpg",
    "kind": "video"
-  },
-  {
-   "title": "Man Utd appoint Pochettino as head coach",
-   "url": "https://www.skysports.com/football/news/12040/13610882/mauricio-pochettino-appointed-as-manchester-united-head-coach-after-michael-carricks-sacking-at-old-trafford",
-   "source": "Sky Sports",
-   "published": "2026-11-13T12:00:00+00:00",
-   "summary": "Mauricio Pochettino has been appointed as the new Manchester United head coach, following the sacking of Michael Carrick.",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-pochettino-mauricio_7405773.png?20261113122444",
-   "kind": "news"
   }
  ]
 }
