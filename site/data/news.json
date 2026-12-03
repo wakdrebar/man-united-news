@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-03T07:30:57.619552+00:00",
+ "updated": "2026-12-03T07:45:49.528924+00:00",
  "articles": [
+  {
+   "title": "Man United news LIVE: Omar Berrada 'handed P45' as dressing room inquest begins",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-wilcox-newcastle-34996952",
+   "source": "Manchester Evening News",
+   "published": "2026-12-03T07:30:19+00:00",
+   "summary": "All the Manchester United news after yet another defeat against Newcastle",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article34997007.ece/ALTERNATES/s98/0_Como-v-Manchester-United-UEFA-Champions-League-Football-Stadio-Giuseppe-Sinigaglia-Como-Italy-.jpg",
+   "kind": "live"
+  },
   {
    "title": "Mauricio Pochettino defends his Manchester United record - 'It's time NOT to talk'",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-defends-manchester-united-35001786",
@@ -11,21 +20,21 @@
    "kind": "news"
   },
   {
-   "title": "Mauricio Pochettino makes clear transfer request after Manchester United defeat",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-makes-clear-transfer-35000504",
-   "source": "Manchester Evening News",
-   "published": "2026-12-03T06:30:00+00:00",
-   "summary": "Manchester United have been dragged into a relegation battle after making a miserable start to the Premier League season.",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35001865.ece/ALTERNATES/s98/0_Pochettino.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Four things holding up JJ Gabriel transfer and how much money Man United will make",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-jj-gabriel-transfer-35001290",
    "source": "Manchester Evening News",
    "published": "2026-12-03T06:30:00+00:00",
    "summary": "JJ Gabriel announced his departure from Manchester United back in November ahead of a potential transfer to Real Madrid, but he’s yet to swap Old Trafford for the Santiago Bernabeu.",
    "image": "https://i2-prod.football.london/incoming/article34891506.ece/ALTERNATES/s98/0_Manchester-United-v-Crystal-Palace-FA-Youth-Cup.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Mauricio Pochettino makes clear transfer request after Manchester United defeat",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-makes-clear-transfer-35000504",
+   "source": "Manchester Evening News",
+   "published": "2026-12-03T06:30:00+00:00",
+   "summary": "Manchester United have been dragged into a relegation battle after making a miserable start to the Premier League season.",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35001865.ece/ALTERNATES/s98/0_Pochettino.jpg",
    "kind": "news"
   },
   {
@@ -261,15 +270,6 @@
    "summary": "Manchester United travel to Newcastle on Wednesday night",
    "image": "https://i2-prod.birminghammail.co.uk/incoming/article34998172.ece/ALTERNATES/s98/2_Manchester-United-v-Aston-Villa-FC-Premier-League-202627-United-Kingdom-08-Nov-2026.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Man United news LIVE: Omar Berrada sack decision made as star removed from squad",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-wilcox-newcastle-34996952",
-   "source": "Manchester Evening News",
-   "published": "2026-12-02T15:14:21+00:00",
-   "summary": "All the latest fallout to Jason Wilcox's sacking and build-up ahead of Manchester United's trip to Newcastle",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article34997007.ece/ALTERNATES/s98/0_Como-v-Manchester-United-UEFA-Champions-League-Football-Stadio-Giuseppe-Sinigaglia-Como-Italy-.jpg",
-   "kind": "live"
   },
   {
    "title": "Richarlison transfer links not De Zerbi's business",
