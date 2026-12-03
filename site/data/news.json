@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-03T10:01:08.476886+00:00",
+ "updated": "2026-12-03T10:15:50.761274+00:00",
  "articles": [
+  {
+   "title": "Gary Neville furious with Man United stars over behaviour not shown on Sky Sports",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-neville-de-ligt-35002952",
+   "source": "Manchester Evening News",
+   "published": "2026-12-03T10:07:49+00:00",
+   "summary": "The ex-Manchester United defender wasn't happy with something he saw off the pitch during the defeat at Newcastle",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35002910.ece/ALTERNATES/s98/0_Newcastle-United-v-Manchester-United-Premier-League-St-James-Park.jpg",
+   "kind": "news"
+  },
   {
    "title": "Papers: Arsenal enter Paz race with Man Utd also keen on teen star Page",
    "url": "https://www.skysports.com/football/news/12040/13619466/manchester-united-transfer-news-arsenal-ready-to-rival-man-utd-for-como-star-nico-paz-with-united-also-keen-on-teenager-louis-page-paper-talk",
@@ -56,21 +65,21 @@
    "kind": "news"
   },
   {
-   "title": "Mauricio Pochettino makes clear transfer request after Manchester United defeat",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-makes-clear-transfer-35000504",
-   "source": "Manchester Evening News",
-   "published": "2026-12-03T06:30:00+00:00",
-   "summary": "Manchester United have been dragged into a relegation battle after making a miserable start to the Premier League season.",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35001865.ece/ALTERNATES/s98/0_Pochettino.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Four things holding up JJ Gabriel transfer and how much money Man United will make",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-jj-gabriel-transfer-35001290",
    "source": "Manchester Evening News",
    "published": "2026-12-03T06:30:00+00:00",
    "summary": "JJ Gabriel announced his departure from Manchester United back in November ahead of a potential transfer to Real Madrid, but he’s yet to swap Old Trafford for the Santiago Bernabeu.",
    "image": "https://i2-prod.football.london/incoming/article34891506.ece/ALTERNATES/s98/0_Manchester-United-v-Crystal-Palace-FA-Youth-Cup.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Mauricio Pochettino makes clear transfer request after Manchester United defeat",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-makes-clear-transfer-35000504",
+   "source": "Manchester Evening News",
+   "published": "2026-12-03T06:30:00+00:00",
+   "summary": "Manchester United have been dragged into a relegation battle after making a miserable start to the Premier League season.",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35001865.ece/ALTERNATES/s98/0_Pochettino.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-14T14:42:03+00:00",
    "summary": "Mauricio Pochettino will start rebuilding Manchester United's squad in January",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34912234.ece/ALTERNATES/s98/0_GettyImages-2301929328.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "What Mauricio Pochettino's appointment means for every Manchester United player",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/what-mauricio-pochettinos-appointment-means-34911895",
-   "source": "Manchester Evening News",
-   "published": "2026-11-14T13:27:11+00:00",
-   "summary": "Mauricio Pochettino could tinker with Manchester United's XI following his appointment at Old Trafford",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34911966.ece/ALTERNATES/s98/1_GettyImages-2302949904.jpg",
    "kind": "news"
   }
  ]
