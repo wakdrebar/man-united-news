@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-03T12:01:09.968923+00:00",
+ "updated": "2026-12-03T12:15:47.743263+00:00",
  "articles": [
+  {
+   "title": "Man United news LIVE: Training ground issue with 2 players emerge as Berrada handed P45",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-wilcox-newcastle-34996952",
+   "source": "Manchester Evening News",
+   "published": "2026-12-03T11:58:16+00:00",
+   "summary": "All the Manchester United news after yet another defeat against Newcastle",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35002183.ece/ALTERNATES/s98/0_image-11.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "FA decide on Bruno Fernandes charge after Man United captain's bust up with fourth official",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/fa-decide-bruno-fernandes-charge-35003982",
+   "source": "Manchester Evening News",
+   "published": "2026-12-03T11:57:18+00:00",
+   "summary": "Manchester United captain Bruno Fernandes was involved in a heated row with the fourth official, Bobby Madley, after his side were beaten at Newcastle.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35003996.ece/ALTERNATES/s98/0_GettyImages-2307945539.jpg",
+   "kind": "news"
+  },
   {
    "title": "Jason Wilcox's key hire at Manchester United set to survive",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/jason-wilcoxs-key-hire-manchester-35002710",
@@ -83,15 +101,6 @@
    "kind": "video"
   },
   {
-   "title": "Man United news LIVE: Omar Berrada 'handed P45' as dressing room inquest begins",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-wilcox-newcastle-34996952",
-   "source": "Manchester Evening News",
-   "published": "2026-12-03T07:39:52+00:00",
-   "summary": "All the Manchester United news after yet another defeat against Newcastle",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35002183.ece/ALTERNATES/s98/0_image-11.jpg",
-   "kind": "live"
-  },
-  {
    "title": "Mauricio Pochettino explains why he won't start Matheus Cunha or Bryan Mbeumo for Man United",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-cunha-mbeumo-35002147",
    "source": "Manchester Evening News",
@@ -110,21 +119,21 @@
    "kind": "news"
   },
   {
-   "title": "Mauricio Pochettino makes clear transfer request after Manchester United defeat",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-makes-clear-transfer-35000504",
-   "source": "Manchester Evening News",
-   "published": "2026-12-03T06:30:00+00:00",
-   "summary": "Manchester United have been dragged into a relegation battle after making a miserable start to the Premier League season.",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35001865.ece/ALTERNATES/s98/0_Pochettino.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Four things holding up JJ Gabriel transfer and how much money Man United will make",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-jj-gabriel-transfer-35001290",
    "source": "Manchester Evening News",
    "published": "2026-12-03T06:30:00+00:00",
    "summary": "JJ Gabriel announced his departure from Manchester United back in November ahead of a potential transfer to Real Madrid, but he’s yet to swap Old Trafford for the Santiago Bernabeu.",
    "image": "https://i2-prod.football.london/incoming/article34891506.ece/ALTERNATES/s98/0_Manchester-United-v-Crystal-Palace-FA-Youth-Cup.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Mauricio Pochettino makes clear transfer request after Manchester United defeat",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-makes-clear-transfer-35000504",
+   "source": "Manchester Evening News",
+   "published": "2026-12-03T06:30:00+00:00",
+   "summary": "Manchester United have been dragged into a relegation battle after making a miserable start to the Premier League season.",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35001865.ece/ALTERNATES/s98/0_Pochettino.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-14T22:57:19+00:00",
    "summary": "Man United news as Fernandes rejects offer as Pochettino transfer plans drawn up",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34844021.ece/ALTERNATES/s98/0_GettyImages-2302830848.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Here Manchester United go again, taking the Two Ronnies route to hiring a new boss | Jonathan Wilson",
-   "url": "https://www.theguardian.com/football/2026/nov/14/here-manchester-united-go-again-taking-the-two-ronnies-route-to-hiring-a-new-boss",
-   "source": "The Guardian",
-   "published": "2026-11-14T20:00:53+00:00",
-   "summary": "Mauricio Pochettino’s arrival feels like yet another appointment that would have been better made a few years ago Magnusson: And your time starts … now! What is paleontology? Smithers: Yes, absolutely correct. Magnusson: What’s the name of the directory that lists members of the peerage? Smithers: A study of old fossils. Magnusson: Correct. Who are Len Murray and Sir Geoffrey Howe? Smithers: Burke",
-   "image": "https://i.guim.co.uk/img/media/141adda3612daefb346ea63fbf16a86b94580389/732_203_4530_3624/master/4530.jpg?width=140&quality=85&auto=format&fit=max&s=0c3310ddb4287be45a16f3b931b654f8",
    "kind": "news"
   }
  ]
