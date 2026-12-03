@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-03T13:30:56.416234+00:00",
+ "updated": "2026-12-03T13:45:50.783636+00:00",
  "articles": [
+  {
+   "title": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-joel-glazer-money-35005081",
+   "source": "Manchester Evening News",
+   "published": "2026-12-03T13:44:19+00:00",
+   "summary": "Manchester United are struggling in the Premier League this season, but that hasn't stopped Joel Glazer from splashing serious cash away from Old Trafford",
+   "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35004982.ece/ALTERNATES/s98/0_Manchester-United-v-Burnley-Premier-League.jpg",
+   "kind": "news"
+  },
   {
    "title": "Mauricio Pochettino makes surprise statement about Manchester United improvements",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-makes-surprise-statement-35004126",
@@ -146,21 +155,21 @@
    "kind": "news"
   },
   {
-   "title": "Man United's four candidates to replace Jason Wilcox rated and slated as obvious pick becomes clear",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-wilcox-replacements-transfers-35001091",
-   "source": "Manchester Evening News",
-   "published": "2026-12-03T06:00:00+00:00",
-   "summary": "Manchester United made the decision to part ways with Jason Wilcox earlier this week, as they scramble to appoint a new director of football ahead of the January window",
-   "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35001074.ece/ALTERNATES/s98/0_Manchester-United-v-AS-Roma-UEFA-Champions-League-202627-League-Phase-MD4.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Man United latest: Suspicions of problems behind scenes as Omar Berrada sack decision made",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-newcastle-pochettino-berrada-35001881",
    "source": "Manchester Evening News",
    "published": "2026-12-03T06:00:00+00:00",
    "summary": "Mauricio Pochettino has endured a miserable start to his Manchester United tenure, as the true gravity of the club's situation hits home",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/football-news/article35001880.ece/ALTERNATES/s98/0_Manchester-United-v-Brentford-Premier-League-202627.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Man United's four candidates to replace Jason Wilcox rated and slated as obvious pick becomes clear",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-wilcox-replacements-transfers-35001091",
+   "source": "Manchester Evening News",
+   "published": "2026-12-03T06:00:00+00:00",
+   "summary": "Manchester United made the decision to part ways with Jason Wilcox earlier this week, as they scramble to appoint a new director of football ahead of the January window",
+   "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35001074.ece/ALTERNATES/s98/0_Manchester-United-v-AS-Roma-UEFA-Champions-League-202627-League-Phase-MD4.jpg",
    "kind": "news"
   },
   {
@@ -178,7 +187,7 @@
    "source": "BBC Sport",
    "published": "2026-12-03T00:16:50+00:00",
    "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62e7/live/c9ce59a0-eeae-11f1-99a1-253766e7ad8b.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b5b/live/37d38630-ef1f-11f1-a5b7-a96ac3aee114.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-15T04:00:00+00:00",
    "summary": "Mauricio Pochettino has a lot to sort out at Manchester United having been appointed the club's new manager",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34912754.ece/ALTERNATES/s98/0_premium-canvas-1794672405283.png",
-   "kind": "news"
-  },
-  {
-   "title": "Pulisic double leads US to 6-0 rout of Haiti in Pochettino’s farewell tour",
-   "url": "https://www.theguardian.com/football/2026/nov/14/usmnt-haiti-pulisic-pochettino-nations-league-quarter-final",
-   "source": "The Guardian",
-   "published": "2026-11-14T23:43:28+00:00",
-   "summary": "US take 6-0 lead in Nations League quarter-final Hall, 18, scores again as Pochettino prepares for exit Pulisic goes into fourth on all-time US scoring list When Mauricio Pochettino named his US roster for the November window, few could have expected that the games would double as his brief lame-duck era. A week of camp instead brought constant media coverage, efficient negotiations and questions ",
-   "image": "https://i.guim.co.uk/img/media/86dd519ec2c7e5e7a90e81d91b1f5529fd2004e5/420_0_3594_2877/master/3594.jpg?width=140&quality=85&auto=format&fit=max&s=0bdaf3efa2dbe51ede9b8109ae283a8a",
    "kind": "news"
   }
  ]
