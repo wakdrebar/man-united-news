@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-04T08:20:11.945014+00:00",
+ "updated": "2026-12-04T08:30:52.075862+00:00",
  "articles": [
+  {
+   "title": "Man United consider wild 'double appointment' that could shake up club's hierarchy",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-director-of-football-35008158",
+   "source": "Manchester Evening News",
+   "published": "2026-12-04T08:25:07+00:00",
+   "summary": "Manchester United are weighing up various options following the departure of Jason Wilcox",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35008181.ece/ALTERNATES/s98/0_GettyImages-2166080734.jpg",
+   "kind": "news"
+  },
   {
    "title": "The big transfer dilemmas facing 'desperate' Man Utd in January window",
    "url": "https://www.skysports.com/football/news/12040/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle",
@@ -29,21 +38,21 @@
    "kind": "live"
   },
   {
-   "title": "Mauricio Pochettino has set alarm bells ringing with £127.5m pair at Manchester United",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-set-alarm-bells-35002855",
-   "source": "Manchester Evening News",
-   "published": "2026-12-04T06:00:00+00:00",
-   "summary": "Bryan Mbeumo and Matheus Cunha were both named on the bench again as Man Utd played Newcastle in the Premier League on Wednesday night",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35006503.ece/ALTERNATES/s98/0_Pochettino.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Man United latest: Mauricio Pochettino monitoring players as star revealed to be 'livid'",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-latest-mauricio-pochettino-35007801",
    "source": "Manchester Evening News",
    "published": "2026-12-04T06:00:00+00:00",
    "summary": "Manchester United are in the midst of historically bad form and sit 19th in the Premier League table and Mauricio Pochettino has work to do",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/football-news/article35007799.ece/ALTERNATES/s98/0_Newcastle-United-v-Manchester-United-Premier-League-202627.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Mauricio Pochettino has set alarm bells ringing with £127.5m pair at Manchester United",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-set-alarm-bells-35002855",
+   "source": "Manchester Evening News",
+   "published": "2026-12-04T06:00:00+00:00",
+   "summary": "Bryan Mbeumo and Matheus Cunha were both named on the bench again as Man Utd played Newcastle in the Premier League on Wednesday night",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35006503.ece/ALTERNATES/s98/0_Pochettino.jpg",
    "kind": "news"
   },
   {
@@ -263,21 +272,21 @@
    "kind": "news"
   },
   {
-   "title": "Man United latest: Suspicions of problems behind scenes as Omar Berrada sack decision made",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-newcastle-pochettino-berrada-35001881",
-   "source": "Manchester Evening News",
-   "published": "2026-12-03T06:00:00+00:00",
-   "summary": "Mauricio Pochettino has endured a miserable start to his Manchester United tenure, as the true gravity of the club's situation hits home",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/football-news/article35001880.ece/ALTERNATES/s98/0_Manchester-United-v-Brentford-Premier-League-202627.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Man United's four candidates to replace Jason Wilcox rated and slated as obvious pick becomes clear",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-wilcox-replacements-transfers-35001091",
    "source": "Manchester Evening News",
    "published": "2026-12-03T06:00:00+00:00",
    "summary": "Manchester United made the decision to part ways with Jason Wilcox earlier this week, as they scramble to appoint a new director of football ahead of the January window",
    "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35001074.ece/ALTERNATES/s98/0_Manchester-United-v-AS-Roma-UEFA-Champions-League-202627-League-Phase-MD4.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Man United latest: Suspicions of problems behind scenes as Omar Berrada sack decision made",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-newcastle-pochettino-berrada-35001881",
+   "source": "Manchester Evening News",
+   "published": "2026-12-03T06:00:00+00:00",
+   "summary": "Mauricio Pochettino has endured a miserable start to his Manchester United tenure, as the true gravity of the club's situation hits home",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/football-news/article35001880.ece/ALTERNATES/s98/0_Manchester-United-v-Brentford-Premier-League-202627.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-16T05:00:00+00:00",
    "summary": "Man Utd's new head coach Mauricio Pochettino has a good track record for giving first-team opportunities to young players.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34914557.ece/ALTERNATES/s98/2_GettyImages-1837551570.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "We played under Mauricio Pochettino – this is what Man United players can expect",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-mauricio-pochettino-lambert-34914943",
-   "source": "Manchester Evening News",
-   "published": "2026-11-16T05:00:00+00:00",
-   "summary": "Two former Mauricio Pochettino players have given an eye-opening insight into the new Manchester United boss",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34915000.ece/ALTERNATES/s98/1_GettyImages-2150452254.jpg",
    "kind": "news"
   }
  ]
