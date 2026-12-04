@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-04T17:15:49.164004+00:00",
+ "generated": "2026-12-04T17:26:24.383975+00:00",
  "window_days": 7,
- "runs": 791,
+ "runs": 792,
  "since": "2026-11-27T17:30:54.858168+00:00",
- "last_run": "2026-12-04T17:15:48.989616+00:00",
+ "last_run": "2026-12-04T17:26:24.229369+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
@@ -14,38 +14,38 @@
  "sources": [
   {
    "name": "BBC Sport",
-   "runs": 791,
+   "runs": 792,
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 2.0,
+   "newest_article_hours": 2.2,
    "status": "ok"
   },
   {
    "name": "Manchester Evening News",
-   "runs": 791,
+   "runs": 792,
    "ok_pct": 99.7,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 1.0,
+   "newest_article_hours": 0.1,
    "status": "ok"
   },
   {
    "name": "Sky Sports",
-   "runs": 791,
+   "runs": 792,
    "ok_pct": 100.0,
    "avg_items": 2.0,
    "consecutive_failures": 0,
-   "newest_article_hours": 9.3,
+   "newest_article_hours": 9.4,
    "status": "warn"
   },
   {
    "name": "The Guardian",
-   "runs": 791,
+   "runs": 792,
    "ok_pct": 0.0,
    "avg_items": 0,
-   "consecutive_failures": 791,
-   "newest_article_hours": 265.5,
+   "consecutive_failures": 792,
+   "newest_article_hours": 265.7,
    "status": "warn"
   }
  ],
@@ -57,31 +57,31 @@
   "2026-12-01": 27,
   "2026-12-02": 40,
   "2026-12-03": 30,
-  "2026-12-04": 15
+  "2026-12-04": 16
  },
  "articles": {
   "total": 500,
   "by_kind": {
+   "news": 393,
    "live": 29,
-   "news": 392,
-   "video": 75,
+   "video": 74,
    "poll": 4
   },
   "by_source": {
-   "Manchester Evening News": 292,
+   "Manchester Evening News": 293,
    "BBC Sport": 97,
-   "Sky Sports": 89,
+   "Sky Sports": 88,
    "The Guardian": 22
   }
  },
  "issues": [
   {
    "level": "warn",
-   "msg": "Sky Sports: fetched OK but returned 0 items in the last 14 runs (feed format change or filter too strict?)."
+   "msg": "Sky Sports: fetched OK but returned 0 items in the last 15 runs (feed format change or filter too strict?)."
   },
   {
    "level": "warn",
-   "msg": "The Guardian: failing for the last 791 runs."
+   "msg": "The Guardian: failing for the last 792 runs."
   },
   {
    "level": "warn",
