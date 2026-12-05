@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-05T12:45:50.052129+00:00",
+ "updated": "2026-12-05T13:01:02.305001+00:00",
  "articles": [
+  {
+   "title": "Man Utd fans group tries to block team from leaving training ground",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T12:54:09+00:00",
+   "summary": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3da7/live/a1445ce0-f0a8-11f1-bc8d-79584d2d9d2b.png",
+   "kind": "news"
+  },
+  {
+   "title": "Manchester United police incident LIVE as fans in balaclavas at Carrington training ground with players inside",
+   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T12:51:43+00:00",
+   "summary": "Protesters have gathered outside the training centre today",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35014949.ece/ALTERNATES/s98/0_6fa0078f-e9a3-4d91-a462-e7ebdf0a94b5.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "Mauricio Pochettino confronts protestors as furious Man United fans try to get Coventry game cancelled",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/breaking-manchester-united-carrington-protestors-35014951",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T12:50:57+00:00",
+   "summary": "Manchester United's team bus was NOT allowed to leave Carrington to head for Old Trafford for Saturday's match against Coventry City when it wanted to, as balaclava-wearing protestors blocked the exits",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35014932.ece/ALTERNATES/s98/0_Pochettino.png",
+   "kind": "news"
+  },
+  {
+   "title": "Protesters attempt to stop bus from leaving Carrington",
+   "url": "https://www.skysports.com/watch/video/13620237/protesters-attempt-to-stop-man-utd-team-bus-from-leaving-carrington",
+   "source": "Sky Sports",
+   "published": "2026-12-05T12:45:00+00:00",
+   "summary": "A group of protesters have gathered outside the club's Carrington training ground in an attempt to prevent a bus from leaving ahead of Saturday's Premier League match against Coventry.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-man-utd-football_7424874.jpg?20261205124701",
+   "kind": "video"
+  },
   {
    "title": "Man United protests LIVE: Carrington surrounded as balaclava-clad fans plot Coventry delay",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-beckham-35013947",
@@ -8,15 +44,6 @@
    "published": "2026-12-05T12:33:25+00:00",
    "summary": "Manchester United face Coventry City in the Premier League on Saturday afternoon as Mauricio Pochettino looks for his first win with the club, but there's also work to be done off the pitch",
    "image": "https://i2-prod.birminghammail.co.uk/incoming/article35014886.ece/ALTERNATES/s98/0_Carrington.png",
-   "kind": "live"
-  },
-  {
-   "title": "Manchester United police incident LIVE as fans in balaclavas at Carrington training ground with players inside",
-   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T12:30:33+00:00",
-   "summary": "Protesters have gathered outside the training centre today",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35014762.ece/ALTERNATES/s98/0_Protest-Carrington.jpg",
    "kind": "live"
   },
   {
@@ -83,21 +110,21 @@
    "kind": "video"
   },
   {
-   "title": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-paz-transfer-35013788",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T06:00:00+00:00",
-   "summary": "Mauricio Pochettino will be hoping for multiple boosts in the New Year to turn Manchester United's fortunes around",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35013822.ece/ALTERNATES/s98/0_GettyImages-2306654933.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Football director search, Onana's aim and Chido nightmare - Manchester United Notebook",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-director-search-onanas-aim-35008221",
    "source": "Manchester Evening News",
    "published": "2026-12-05T06:00:00+00:00",
    "summary": "This week's Man Utd Notebook covers the search for a new director of football, Andre Onana's loan at Trabzonspor and a Dutch disaster for Chido Obi.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35008282.ece/ALTERNATES/s98/0_premium-canvas-1796374108926.png",
+   "kind": "news"
+  },
+  {
+   "title": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-paz-transfer-35013788",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T06:00:00+00:00",
+   "summary": "Mauricio Pochettino will be hoping for multiple boosts in the New Year to turn Manchester United's fortunes around",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35013822.ece/ALTERNATES/s98/0_GettyImages-2306654933.jpg",
    "kind": "news"
   },
   {
@@ -4472,33 +4499,6 @@
    "published": "2026-11-17T16:00:17+00:00",
    "summary": "Ashley Young pulled no punches when discussing the state of the Manchester United squad Mauricio Pochettino is inheriting",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34925874.ece/ALTERNATES/s98/0_Screenshot-2026-11-17-154840.png",
-   "kind": "news"
-  },
-  {
-   "title": "Rooney contemplated suicide at ‘lowest point’ of Man Utd career",
-   "url": "https://www.skysports.com/football/news/12040/13613275/wayne-rooney-says-he-contemplated-suicide-during-lowest-point-of-manchester-united-career",
-   "source": "Sky Sports",
-   "published": "2026-11-17T14:36:00+00:00",
-   "summary": "Wayne Rooney has revealed there was a period in his Manchester United career where he contemplated suicide.",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-wayne-rooney_7403894.jpg?20261117152853",
-   "kind": "news"
-  },
-  {
-   "title": "Rooney says he considered taking his own life at Man Utd",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx1l0n3v003eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-17T14:09:19+00:00",
-   "summary": "Wayne Rooney says he considered taking his own life during his playing days at Manchester United and was \"speaking to a therapist to try and figure out what was up\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e89d/live/4c076e50-e281-11f1-b166-176de21e2352.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Gary Neville thinks Mauricio Pochettino is having brutal meeting with Bruno Fernandes – 'Fact'",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/neville-pochettino-fernandes-united-meeting-34924494",
-   "source": "Manchester Evening News",
-   "published": "2026-11-17T13:55:05+00:00",
-   "summary": "Mauricio Pochettino will soon be jetting into Manchester and right at the top of his agenda will be a meeting with United captain Bruno Fernandes, it's been claimed",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34843552.ece/ALTERNATES/s98/1_GettyImages-2301990314.jpg",
    "kind": "news"
   }
  ]
