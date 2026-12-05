@@ -1,23 +1,41 @@
 {
- "updated": "2026-12-05T13:01:02.305001+00:00",
+ "updated": "2026-12-05T13:15:46.736595+00:00",
  "articles": [
   {
-   "title": "Man Utd fans group tries to block team from leaving training ground",
+   "title": "Manchester United police incident LIVE as fans in balaclavas at Carrington training ground block players' coach",
+   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T13:05:27+00:00",
+   "summary": "Protesters have gathered outside the training centre today",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35014949.ece/ALTERNATES/s98/0_6fa0078f-e9a3-4d91-a462-e7ebdf0a94b5.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "Man Utd fans protests cause chaos at Carrington - all we know so far",
+   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/man-utd-fans-protests-cause-35014964",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T13:03:01+00:00",
+   "summary": "Protestors in balaclavas remain at the scene",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35014953.ece/ALTERNATES/s98/0_0a85bbe9-385d-4e3c-8056-f2655a823b4c.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Man Utd's game vs Coventry in jeopardy due to fan protests LIVE!",
+   "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
+   "source": "Sky Sports",
+   "published": "2026-12-05T13:00:00+00:00",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-bryan-mbeumo-man-utd_7422795.jpg?20261202214616",
+   "kind": "live"
+  },
+  {
+   "title": "Man Utd fans try to stop team leaving training ground",
    "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "published": "2026-12-05T12:54:09+00:00",
    "summary": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3da7/live/a1445ce0-f0a8-11f1-bc8d-79584d2d9d2b.png",
    "kind": "news"
-  },
-  {
-   "title": "Manchester United police incident LIVE as fans in balaclavas at Carrington training ground with players inside",
-   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T12:51:43+00:00",
-   "summary": "Protesters have gathered outside the training centre today",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35014949.ece/ALTERNATES/s98/0_6fa0078f-e9a3-4d91-a462-e7ebdf0a94b5.jpg",
-   "kind": "live"
   },
   {
    "title": "Mauricio Pochettino confronts protestors as furious Man United fans try to get Coventry game cancelled",
@@ -29,7 +47,7 @@
    "kind": "news"
   },
   {
-   "title": "Protesters attempt to stop bus from leaving Carrington",
+   "title": "Protesters attempt to stop team bus from leaving Carrington",
    "url": "https://www.skysports.com/watch/video/13620237/protesters-attempt-to-stop-man-utd-team-bus-from-leaving-carrington",
    "source": "Sky Sports",
    "published": "2026-12-05T12:45:00+00:00",
@@ -4481,24 +4499,6 @@
    "published": "2026-11-17T17:14:55+00:00",
    "summary": "Mauricio Pochettino will soon jet in to take over at Manchester United but the Argentine head coach has already laid down two new rules",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34926496.ece/ALTERNATES/s98/0_GettyImages-2305389866.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Wayne Rooney says he contemplated taking own life during playing career",
-   "url": "https://www.theguardian.com/football/2026/nov/17/wayne-rooney-contemplated-taking-own-life-during-playing-career-mental-health",
-   "source": "The Guardian",
-   "published": "2026-11-17T17:13:23+00:00",
-   "summary": "Former England footballer opens up on mental health ‘It was probably the lowest point’ at Manchester United Wayne Rooney has revealed there was a period in his Manchester United career where he contemplated taking his own life. The former England striker said that, even as he flourished on the pitch, he was struggling with his mental health off it, despite being newly married and a dad to his elde",
-   "image": "https://i.guim.co.uk/img/media/e788f0eebf8d41cd52201f027acd7c97808d26c4/564_362_4045_3235/master/4045.jpg?width=140&quality=85&auto=format&fit=max&s=c8cb258e68e2b21aa3db100114f1a4d7",
-   "kind": "news"
-  },
-  {
-   "title": "Ashley Young tears into Man United squad as Mauricio Pochettino told of grim reality",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-utd-young-mauricio-pochettino-34925887",
-   "source": "Manchester Evening News",
-   "published": "2026-11-17T16:00:17+00:00",
-   "summary": "Ashley Young pulled no punches when discussing the state of the Manchester United squad Mauricio Pochettino is inheriting",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34925874.ece/ALTERNATES/s98/0_Screenshot-2026-11-17-154840.png",
    "kind": "news"
   }
  ]
