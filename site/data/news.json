@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-05T17:15:43.617485+00:00",
+ "updated": "2026-12-05T17:30:59.943664+00:00",
  "articles": [
+  {
+   "title": "Man United protests LIVE: Carrington chaos as balaclava-clad fans cause Coventry match delay",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-beckham-35013947",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T17:19:53+00:00",
+   "summary": "Manchester United's clash with Coventry City was delayed by protesting fans at Carrington, who have refused to let the team bus leave",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35016221.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "Manchester United 3-0 Coventry LIVE Premier League updates as Cunha double and Fernandes score",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-vs-coventry-live-35010352",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T17:13:17+00:00",
+   "summary": "After the 3pm kick-off was delayed due to protests at Carrington, Manchester United's clash with Coventry City is finally underway at Old Trafford",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35016038.ece/ALTERNATES/s98/0_Cunha.jpg",
+   "kind": "live"
+  },
   {
    "title": "Manchester United Carrington protest RECAP as angry fans block team bus from leaving",
    "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
@@ -8,15 +26,6 @@
    "published": "2026-12-05T17:00:19+00:00",
    "summary": "Protesters have gathered outside Manchester United's training centre today to stop the Coventry match going ahead",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015757.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
-   "kind": "live"
-  },
-  {
-   "title": "Manchester United 2-0 Coventry LIVE Premier League updates as Cunha scores early double",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-vs-coventry-live-35010352",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T16:48:36+00:00",
-   "summary": "After the 3pm kick-off was delayed due to protests at Carrington, Manchester United's clash with Coventry City is finally underway at Old Trafford",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35016038.ece/ALTERNATES/s98/0_Cunha.jpg",
    "kind": "live"
   },
   {
@@ -90,15 +99,6 @@
    "summary": "Manchester United's Premier League clash against Coventry City has been postponed and the visiting Sky Blues have released a savage statement",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015561.ece/ALTERNATES/s98/0_GettyImages-2308396545.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Man United protests LIVE: Carrington chaos as balaclava-clad fans cause Coventry match delay",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-beckham-35013947",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T15:23:47+00:00",
-   "summary": "Manchester United's clash with Coventry City is in doubt due to protesting fans at Carrington, who have refused to let the team bus leave, and have delayed today's 3pm kick-off",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35014886.ece/ALTERNATES/s98/0_Carrington.png",
-   "kind": "live"
   },
   {
    "title": "The scenes at Carrington as Manchester United fans protest against the club's ownership",
@@ -178,7 +178,7 @@
    "source": "Sky Sports",
    "published": "2026-12-05T13:00:00+00:00",
    "summary": "",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-matheus-cunha-man-utd_7425291.jpg?20261205164856",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes_7425378.jpg?20261205171726",
    "kind": "live"
   },
   {
