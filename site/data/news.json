@@ -1,13 +1,31 @@
 {
- "updated": "2026-12-05T15:45:46.303179+00:00",
+ "updated": "2026-12-05T16:01:00.532408+00:00",
  "articles": [
   {
-   "title": "Manchester United Carrington protest LIVE as players' bus and police try to force way through fans with Coventry game delayed",
+   "title": "Manchester United Carrington protest LIVE as players' bus arrives at Old Trafford after protests delay game",
    "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
    "source": "Manchester Evening News",
-   "published": "2026-12-05T15:38:34+00:00",
+   "published": "2026-12-05T15:58:21+00:00",
    "summary": "Protesters have gathered outside Manchester United's training centre today to stop the Coventry match going ahead",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015467.ece/ALTERNATES/s98/0_Man-Utd-fans-block-players-at-training-grou.jpg",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015757.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "Manchester United match vs Coventry goes ahead with new kickoff time after stunning protest",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-match-vs-coventry-35014975",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T15:54:16+00:00",
+   "summary": "Man Utd's clash against Coventry in the Premier League on Saturday was thrown into doubt due to a supporter protest.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35014981.ece/ALTERNATES/s98/0_ECE_01_MAN_UNITED_PROTEST.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Coventry latest: Club poke fun at Man Utd protests with new discount code",
+   "url": "https://www.skysports.com/football/live-blog/12040/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "source": "Sky Sports",
+   "published": "2026-12-05T15:40:00+00:00",
+   "summary": "",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-coventry-club-blog_7326694.jpg?20260820165142",
    "kind": "live"
   },
   {
@@ -119,12 +137,12 @@
    "kind": "news"
   },
   {
-   "title": "Man Utd players ARRIVE at Old Trafford after fan protests LIVE!",
+   "title": "Man Utd vs Coventry to kick off at 4.35pm after protests LIVE!",
    "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
    "source": "Sky Sports",
    "published": "2026-12-05T13:00:00+00:00",
    "summary": "",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-manchester-united_7424982.jpg?20261205142656",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-harry-maguire_7425165.jpg?20261205154821",
    "kind": "live"
   },
   {
@@ -132,7 +150,7 @@
    "url": "https://www.skysports.com/football/news/12040/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
    "source": "Sky Sports",
    "published": "2026-12-05T12:54:00+00:00",
-   "summary": "Man Utd's scheduled Premier League game with Coventry has been delayed after a group of protesters angry at the club's direction stopped the team bus from leaving their Carrington training base.",
+   "summary": "Manchester United&#8217;s scheduled Premier League game against Coventry has been delayed until 4.35pm after a group of protesters, angry at the club&#8217;s direction, prevented the team bus from leaving its Carrington training base.",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-protestors_7424895.jpg?20261205131329",
    "kind": "news"
   },
@@ -4482,24 +4500,6 @@
    "summary": "Mauricio Pochettino is gearing up for the final fixture before becoming Manchester United boss ahead of Sunday's trip to Liverpool",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34919048.ece/ALTERNATES/s98/2_GettyImages-2282408105.jpg",
    "kind": "live"
-  },
-  {
-   "title": "Michael Carrick presented with chance to land new job after Man United as agreement reached",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/michael-carrick-job-man-united-34924830",
-   "source": "Manchester Evening News",
-   "published": "2026-11-18T06:00:00+00:00",
-   "summary": "He's only been out of work for less than a week - but Michael Carrick is in the conversation for a fresh vacancy following his Manchester United exit",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34871882.ece/ALTERNATES/s98/1_GettyImages-2303620827.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "The Pochettino files: Fact-checking Chelsea fans' moans - should Manchester United be worried?",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/pochettino-files-fact-checking-chelsea-34905346",
-   "source": "Manchester Evening News",
-   "published": "2026-11-18T05:00:00+00:00",
-   "summary": "Are Man United getting a new manager in Mauricio Pochettino who is on the decline? Some Chelsea fans have been discrediting his record. We examine the facts",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34914262.ece/ALTERNATES/s98/0_premium-canvas-1794742588330.png",
-   "kind": "news"
   }
  ]
 }
