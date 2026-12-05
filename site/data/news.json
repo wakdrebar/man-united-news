@@ -1,14 +1,32 @@
 {
- "updated": "2026-12-05T14:45:44.557449+00:00",
+ "updated": "2026-12-05T15:01:00.312839+00:00",
  "articles": [
+  {
+   "title": "Man United protests LIVE: Carrington chaos as balaclava-clad fans cause Coventry match delay",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-beckham-35013947",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T14:57:15+00:00",
+   "summary": "Manchester United's clash with Coventry City is in doubt due to protesting fans at Carrington, who have refused to let the team bus leave, and have delayed today's 3pm kick-off",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35014886.ece/ALTERNATES/s98/0_Carrington.png",
+   "kind": "live"
+  },
   {
    "title": "Manchester United Carrington protest LIVE as fans in balaclavas block players' bus with Coventry game delayed",
    "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
    "source": "Manchester Evening News",
-   "published": "2026-12-05T14:36:52+00:00",
+   "published": "2026-12-05T14:57:01+00:00",
    "summary": "Protesters have gathered outside Manchester United's training centre today to stop the Coventry match going ahead",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35014953.ece/ALTERNATES/s98/0_0a85bbe9-385d-4e3c-8056-f2655a823b4c.jpg",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015438.ece/ALTERNATES/s98/0_HYx30F8XAAA9bFx.jpg",
    "kind": "live"
+  },
+  {
+   "title": "Protest at Manchester United's training ground",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmy0xdvy2g7yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T14:49:33+00:00",
+   "summary": "Hugh Ferris on the protests at Manchester United's Carrington training ground",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/388c/live/462ec6d0-f0ba-11f1-a094-5fdc692f3e33.jpg",
+   "kind": "video"
   },
   {
    "title": "Manchester United vs Coventry LIVE updates: Match DELAYED as players remain stuck at Carrington",
@@ -17,15 +35,6 @@
    "published": "2026-12-05T14:36:36+00:00",
    "summary": "Man Utd are due to play Coventry in the Premier League this afternoon and we'll bring you live updates from Old Trafford - if the game ever actually happens",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35010413.ece/ALTERNATES/s98/2_Screenshot-2026-12-04-124717.png",
-   "kind": "live"
-  },
-  {
-   "title": "Man United protests LIVE: Carrington chaos as balaclava-clad cause Coventry match delay",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-beckham-35013947",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T14:15:57+00:00",
-   "summary": "Manchester United's clash with Coventry City is in doubt due to protesting fans at Carrington, who have refused to let the team bus leave, and have delayed today's 3pm kick-off",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35014886.ece/ALTERNATES/s98/0_Carrington.png",
    "kind": "live"
   },
   {
@@ -74,7 +83,7 @@
    "kind": "news"
   },
   {
-   "title": "Man Utd fans protests cause chaos at Carrington - all we know so far",
+   "title": "Man Utd fans protests cause chaos at Carrington with game pushed back - all we know so far",
    "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/man-utd-fans-protests-cause-35014964",
    "source": "Manchester Evening News",
    "published": "2026-12-05T13:03:01+00:00",
@@ -4490,15 +4499,6 @@
    "published": "2026-11-17T22:58:00+00:00",
    "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
    "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "kind": "news"
-  },
-  {
-   "title": "Bruno Fernandes drags Chelsea star off the pitch as Man United captain forced to take action",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/bruno-fernandes-man-united-portugal-34927417",
-   "source": "Manchester Evening News",
-   "published": "2026-11-17T21:46:34+00:00",
-   "summary": "Bruno Fernandes was forced to intervene as tempers boiled over during Portugal's win over Wales",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article34927409.ece/ALTERNATES/s98/1_Bruno-Fernandes-Portugal.jpg",
    "kind": "news"
   }
  ]
