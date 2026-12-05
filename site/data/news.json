@@ -1,11 +1,20 @@
 {
- "updated": "2026-12-05T12:30:56.754268+00:00",
+ "updated": "2026-12-05T12:45:50.052129+00:00",
  "articles": [
+  {
+   "title": "Man United protests LIVE: Carrington surrounded as balaclava-clad fans plot Coventry delay",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-beckham-35013947",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T12:33:25+00:00",
+   "summary": "Manchester United face Coventry City in the Premier League on Saturday afternoon as Mauricio Pochettino looks for his first win with the club, but there's also work to be done off the pitch",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35014886.ece/ALTERNATES/s98/0_Carrington.png",
+   "kind": "live"
+  },
   {
    "title": "Manchester United police incident LIVE as fans in balaclavas at Carrington training ground with players inside",
    "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
    "source": "Manchester Evening News",
-   "published": "2026-12-05T12:23:12+00:00",
+   "published": "2026-12-05T12:30:33+00:00",
    "summary": "Protesters have gathered outside the training centre today",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35014762.ece/ALTERNATES/s98/0_Protest-Carrington.jpg",
    "kind": "live"
@@ -17,15 +26,6 @@
    "published": "2026-12-05T12:16:46+00:00",
    "summary": "Man Utd play Coventry in the Premier League this afternoon and we'll bring you live updates from Old Trafford.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35010413.ece/ALTERNATES/s98/2_Screenshot-2026-12-04-124717.png",
-   "kind": "live"
-  },
-  {
-   "title": "Man United protests LIVE: Carrington surrounded as balaclava-clad fans plot Coventry delay",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-beckham-35013947",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T12:13:29+00:00",
-   "summary": "Manchester United face Coventry City in the Premier League on Saturday afternoon as Mauricio Pochettino looks for his first win with the club, but there's also work to be done off the pitch",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35014764.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-Old-Trafford.jpg",
    "kind": "live"
   },
   {
