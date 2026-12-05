@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-05T16:15:46.131480+00:00",
+ "updated": "2026-12-05T16:30:50.917522+00:00",
  "articles": [
+  {
+   "title": "Manchester United Carrington protest LIVE as players' bus arrives at Old Trafford after protests delay game",
+   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T16:17:26+00:00",
+   "summary": "Protesters have gathered outside Manchester United's training centre today to stop the Coventry match going ahead",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015757.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "Chaotic moment Man Utd team bus forces way through protesting fans at Carrington",
+   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/chaotic-moment-man-utd-team-35015547",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T16:15:47+00:00",
+   "summary": "There were scuffles between protestors and police, and shouts of 'red army'",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015471.ece/ALTERNATES/s98/0_Man-Utd-fans-block-players-at-training-ground.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "What Mauricio Pochettino said to Manchester United protester during Carrington talks",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/what-mauricio-pochettino-said-manchester-35015861",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T16:15:37+00:00",
+   "summary": "Manchester United head coach Mauricio Pochettino had an animated discussions with one fan during a protest at Carrington.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015757.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Manchester United vs Coventry LIVE updates: Fernandes speaks on Carrington chaos ahead of kickoff",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-vs-coventry-live-35010352",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T16:12:12+00:00",
+   "summary": "Manchester United have finally arrived at Old Trafford to face Coventry City after the 3pm kickoff was delayed by protestors at Carrington stopping the team from leaving",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35010413.ece/ALTERNATES/s98/2_Screenshot-2026-12-04-124717.png",
+   "kind": "live"
+  },
   {
    "title": "Man Utd v Coventry to kick off at 16:35 after fans blockade training ground",
    "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
@@ -27,15 +63,6 @@
    "summary": "Manchester United captain Bruno Fernandes has broken his silence after his side's match against Coventry City was delayed following fan protests",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015809.ece/ALTERNATES/s98/0_Screenshot-2026-12-05-155924.png",
    "kind": "news"
-  },
-  {
-   "title": "Manchester United Carrington protest LIVE as players' bus arrives at Old Trafford after protests delay game",
-   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T15:58:21+00:00",
-   "summary": "Protesters have gathered outside Manchester United's training centre today to stop the Coventry match going ahead",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015757.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
-   "kind": "live"
   },
   {
    "title": "Manchester United vs Coventry goes ahead with new kickoff time after stunning protest",
@@ -71,15 +98,6 @@
    "published": "2026-12-05T15:23:47+00:00",
    "summary": "Manchester United's clash with Coventry City is in doubt due to protesting fans at Carrington, who have refused to let the team bus leave, and have delayed today's 3pm kick-off",
    "image": "https://i2-prod.birminghammail.co.uk/incoming/article35014886.ece/ALTERNATES/s98/0_Carrington.png",
-   "kind": "live"
-  },
-  {
-   "title": "Manchester United vs Coventry LIVE updates: Match DELAYED but players now en route to Old Trafford",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-vs-coventry-live-35010352",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T15:20:16+00:00",
-   "summary": "Man Utd are due to play Coventry in the Premier League this afternoon and we'll bring you live updates from Old Trafford - if the game ever actually happens",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35010413.ece/ALTERNATES/s98/2_Screenshot-2026-12-04-124717.png",
    "kind": "live"
   },
   {
@@ -160,7 +178,7 @@
    "source": "Sky Sports",
    "published": "2026-12-05T13:00:00+00:00",
    "summary": "",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-harry-maguire_7425165.jpg?20261205154821",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7425243.jpg?20261205162654",
    "kind": "live"
   },
   {
@@ -173,7 +191,7 @@
    "kind": "news"
   },
   {
-   "title": "Mauricio Pochettino confronts protestors as furious Man United fans try to get Coventry game cancelled",
+   "title": "Mauricio Pochettino confronts protestors as angry Man United fans tried to get Coventry game cancelled",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/breaking-manchester-united-carrington-protestors-35014951",
    "source": "Manchester Evening News",
    "published": "2026-12-05T12:50:57+00:00",
@@ -4481,24 +4499,6 @@
    "published": "2026-11-18T09:21:00+00:00",
    "summary": "Mauricio Pochettino has promised to make Manchester United the dominant force in the city again, insisting \"you will see\" when challenged over Manchester City's supremacy.",
    "image": "https://e0.365dm.com/26/11/1920x1080/skysports-mauricio-pochettino_7409424.png?20261118104615",
-   "kind": "news"
-  },
-  {
-   "title": "Mauricio Pochettino immediately sends 20-word message to Man City that Man United fans will love",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-man-city-34928000",
-   "source": "Manchester Evening News",
-   "published": "2026-11-18T08:43:06+00:00",
-   "summary": "Mauricio Pochettino has immediately been drawn into the Manchester derby rivalry as he prepares to take charge of United",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34928009.ece/ALTERNATES/s98/0_poch2.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Manchester won't always be blue - Pochettino",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm782wnwzvq3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-18T08:42:28+00:00",
-   "summary": "New boss Mauricio Pochettino says he will restore Manchester United to being the most successful footballing side in the city.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/793e/live/bfd11d80-e3b3-11f1-a094-5fdc692f3e33.jpg",
    "kind": "news"
   }
  ]
