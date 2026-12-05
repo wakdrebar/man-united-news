@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:30:53.426243+00:00",
+ "updated": "2026-12-05T21:45:44.434555+00:00",
  "articles": [
   {
    "title": "Man United news LIVE: Police launch investigation as Pochettino blasts Premier League",
@@ -17,6 +17,15 @@
    "published": "2026-12-05T20:30:00+00:00",
    "summary": "Manchester United fans have been protesting against their owners for 21 years but the chaotic scenes at Carrington on Saturday represent a significant development in their ongoing campaign to force the Glazer family and Jim Ratcliffe out of the club, writes chief correspondent Kaveh Solhekol...",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-manchester-united_7425506.jpg?20261205185003",
+   "kind": "news"
+  },
+  {
+   "title": "Poch vows to build bridges with fans after latest chapter in Man Utd chaos",
+   "url": "https://www.skysports.com/football/news/12040/13620580/mauricio-pochettino-expresses-desire-to-build-bridges-between-man-utd-and-fans-after-training-ground-protest",
+   "source": "Sky Sports",
+   "published": "2026-12-05T20:07:00+00:00",
+   "summary": "Mauricio Pochettino has said it's his job to build bridges between the club's hierarchy and fans in response to the protests that delayed Manchester United's 3-1 win over Coventry.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-maurico-pochettino_7425651.jpg?20261205211456",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Mauricio Pochettino arrives for his first day as Manchester United head coach after an overnight journey from Cincinnati to Manchester.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16ab/live/601f6bb0-e365-11f1-99b6-a35a62fa4264.jpg",
    "kind": "video"
-  },
-  {
-   "title": "Football Daily | From Cincinnati to Manchester: Pochettino in a hurry to paint town red",
-   "url": "https://www.theguardian.com/football/2026/nov/18/cincinnati-manchester-united-pochettino-football-daily-newsletter",
-   "source": "The Guardian",
-   "published": "2026-11-18T15:16:44+00:00",
-   "summary": "Sign up now! Sign up now! Sign up now? Sign up now! With his team mired in the relegation zone and a massive match at Liverpool this weekend, Mauricio Pochettino has been understandably busy since being appointed head coach of Manchester United. Unfortunately for Old Trafford regulars, the small print of his contract meant the Argentinian was tied up masterminding victory for USA USA USA in the se",
-   "image": "https://i.guim.co.uk/img/media/cfcf24b8b9459c10a5242992bae6d3dd6ef35c63/814_110_3424_2739/master/3424.jpg?width=140&quality=85&auto=format&fit=max&s=2e31b58090aec62d2e42a68c760f45f2",
-   "kind": "news"
   }
  ]
 }
