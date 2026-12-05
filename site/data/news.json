@@ -1,13 +1,31 @@
 {
- "updated": "2026-12-05T16:30:50.917522+00:00",
+ "updated": "2026-12-05T16:45:45.744250+00:00",
  "articles": [
   {
    "title": "Manchester United Carrington protest LIVE as players' bus arrives at Old Trafford after protests delay game",
    "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
    "source": "Manchester Evening News",
-   "published": "2026-12-05T16:17:26+00:00",
+   "published": "2026-12-05T16:38:53+00:00",
    "summary": "Protesters have gathered outside Manchester United's training centre today to stop the Coventry match going ahead",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015757.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T16:38:39+00:00",
+   "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ee4/live/9b9f1240-f0bb-11f1-a018-a520eb14a056.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Manchester United vs Coventry LIVE Premier League updates as match finally goes ahead",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-vs-coventry-live-35010352",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T16:35:35+00:00",
+   "summary": "After the 3pm kick-off was delayed due to protests at Carrington, Manchester United's clash with Coventry City is finally underway at Old Trafford",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35010413.ece/ALTERNATES/s98/2_Screenshot-2026-12-04-124717.png",
    "kind": "live"
   },
   {
@@ -24,26 +42,8 @@
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/what-mauricio-pochettino-said-manchester-35015861",
    "source": "Manchester Evening News",
    "published": "2026-12-05T16:15:37+00:00",
-   "summary": "Manchester United head coach Mauricio Pochettino had an animated discussions with one fan during a protest at Carrington.",
+   "summary": "Manchester United head coach Mauricio Pochettino had animated discussions with one fan during a protest at Carrington.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015757.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Manchester United vs Coventry LIVE updates: Fernandes speaks on Carrington chaos ahead of kickoff",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-vs-coventry-live-35010352",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T16:12:12+00:00",
-   "summary": "Manchester United have finally arrived at Old Trafford to face Coventry City after the 3pm kickoff was delayed by protestors at Carrington stopping the team from leaving",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35010413.ece/ALTERNATES/s98/2_Screenshot-2026-12-04-124717.png",
-   "kind": "live"
-  },
-  {
-   "title": "Man Utd v Coventry to kick off at 16:35 after fans blockade training ground",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T16:11:28+00:00",
-   "summary": "Manchester United's game against Coventry City on Saturday is to take place on Saturday, despite a protest from fans blocking players from leaving the Old Trafford club's Carrington training ground.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ee4/live/9b9f1240-f0bb-11f1-a018-a520eb14a056.jpg",
    "kind": "news"
   },
   {
@@ -173,7 +173,7 @@
    "kind": "news"
   },
   {
-   "title": "Man Utd vs Coventry to kick off at 4.35pm after protests LIVE!",
+   "title": "Man Utd vs Coventry FINALLY underway after protests LIVE!",
    "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
    "source": "Sky Sports",
    "published": "2026-12-05T13:00:00+00:00",
