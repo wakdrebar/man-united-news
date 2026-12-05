@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-05T22:30:54.809349+00:00",
+ "updated": "2026-12-05T22:45:47.147715+00:00",
  "articles": [
+  {
+   "title": "Man Utd claim first win under Pochettino against Coventry",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T22:31:04+00:00",
+   "summary": "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan protest.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9446/live/57490d40-f0dd-11f1-99a1-253766e7ad8b.jpg",
+   "kind": "video"
+  },
+  {
+   "title": "Man United news: Police launch investigation as Pochettino blasts Premier League",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-beckham-35013947",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T22:30:50+00:00",
+   "summary": "Manchester United's clash with Coventry City was delayed by protesting fans at Carrington, who refused to let the team bus leave",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35016221.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
+   "kind": "news"
+  },
   {
    "title": "'There was hunger, there was grit', hails Man Utd fan",
    "url": "https://www.bbc.co.uk/sport/football/videos/crz6qeepn540o?at_medium=RSS&at_campaign=rss",
@@ -9,15 +27,6 @@
    "summary": "Man Utd fan Beth Tucker was delighted with her side's 3-1 win over Coventry City.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b154/live/05c1b270-f0f5-11f1-a094-5fdc692f3e33.jpg",
    "kind": "video"
-  },
-  {
-   "title": "Man United news LIVE: Police launch investigation as Pochettino blasts Premier League",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-beckham-35013947",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T20:53:29+00:00",
-   "summary": "Manchester United's clash with Coventry City was delayed by protesting fans at Carrington, who refused to let the team bus leave",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35016221.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
-   "kind": "live"
   },
   {
    "title": "Man Utd protests explained: Background, impact and what's next",
@@ -33,7 +42,7 @@
    "url": "https://www.skysports.com/football/news/12040/13620580/mauricio-pochettino-expresses-desire-to-build-bridges-between-man-utd-and-fans-after-training-ground-protest",
    "source": "Sky Sports",
    "published": "2026-12-05T20:07:00+00:00",
-   "summary": "Mauricio Pochettino has said it's his job to build bridges between the club's hierarchy and fans in response to the protests that delayed Manchester United's 3-1 win over Coventry.",
+   "summary": "Mauricio Pochettino said it is his job to build bridges between the club's hierarchy and fans in response to the protests that delayed Manchester United's 3-1 win over Coventry.",
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-maurico-pochettino_7425651.jpg?20261205211456",
    "kind": "news"
   },
@@ -4490,15 +4499,6 @@
    "published": "2026-11-18T16:29:00+00:00",
    "summary": "Man Utd forward Marcus Rashford has hardly contributed on the pitch this season, but that may be about to change.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34929020.ece/ALTERNATES/s98/1_GettyImages-2291457063.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Manchester United finally confirm Mauricio Pochettino's backroom staff",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-finally-confirm-mauricio-34916368",
-   "source": "Manchester Evening News",
-   "published": "2026-11-18T15:57:42+00:00",
-   "summary": "Mauricio Pochettino's first game in charge of Man Utd will come against Liverpool in the Premier League on Sunday.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34916384.ece/ALTERNATES/s98/0_GettyImages-1985168811.jpg",
    "kind": "news"
   }
  ]
