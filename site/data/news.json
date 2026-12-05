@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T13:15:46.736595+00:00",
+ "updated": "2026-12-05T13:30:54.185700+00:00",
  "articles": [
   {
-   "title": "Manchester United police incident LIVE as fans in balaclavas at Carrington training ground block players' coach",
+   "title": "Manchester United police incident LIVE as fans in balaclavas at Carrington block players' bus in chaos",
    "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
    "source": "Manchester Evening News",
-   "published": "2026-12-05T13:05:27+00:00",
+   "published": "2026-12-05T13:25:59+00:00",
    "summary": "Protesters have gathered outside the training centre today",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35014949.ece/ALTERNATES/s98/0_6fa0078f-e9a3-4d91-a462-e7ebdf0a94b5.jpg",
    "kind": "live"
@@ -35,6 +35,15 @@
    "published": "2026-12-05T12:54:09+00:00",
    "summary": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3da7/live/a1445ce0-f0a8-11f1-bc8d-79584d2d9d2b.png",
+   "kind": "news"
+  },
+  {
+   "title": "Protesters block Man Utd team bus departing for Coventry game",
+   "url": "https://www.skysports.com/football/news/12040/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+   "source": "Sky Sports",
+   "published": "2026-12-05T12:54:00+00:00",
+   "summary": "Manchester United's team bus has been delayed from leaving its Carrington training base by a group of protesters attempting to get their 3pm kick-off with Coventry called off.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-protestors_7424895.jpg?20261205131329",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-17T18:29:00+00:00",
    "summary": "JJ Gabriel has announced he is leaving Manchester United as he looks forward to his \"next chapter\" at Real Madrid.",
    "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-laliga_7396670.jpg?20261104095651",
-   "kind": "news"
-  },
-  {
-   "title": "Mauricio Pochettino immediately introduces two rules and new tradition for Man United players",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-man-united-rules-34926494",
-   "source": "Manchester Evening News",
-   "published": "2026-11-17T17:14:55+00:00",
-   "summary": "Mauricio Pochettino will soon jet in to take over at Manchester United but the Argentine head coach has already laid down two new rules",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34926496.ece/ALTERNATES/s98/0_GettyImages-2305389866.jpg",
    "kind": "news"
   }
  ]
