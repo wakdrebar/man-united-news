@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-05T12:01:02.807596+00:00",
+ "updated": "2026-12-05T12:15:45.777975+00:00",
  "articles": [
   {
-   "title": "Man United protests LIVE: Carrington targeted again as Coventry clash could be disrupted",
+   "title": "Man United protests LIVE: Carrington surrounded as balaclava-clad fans plot Coventry delay",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-beckham-35013947",
    "source": "Manchester Evening News",
-   "published": "2026-12-05T11:55:06+00:00",
+   "published": "2026-12-05T12:13:29+00:00",
    "summary": "Manchester United face Coventry City in the Premier League on Saturday afternoon as Mauricio Pochettino looks for his first win with the club, but there's also work to be done off the pitch",
    "image": "https://i2-prod.birminghammail.co.uk/incoming/article35014764.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-Old-Trafford.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "Manchester United police incident LIVE as fans in balaclavas at Carrington training ground with players inside",
+   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-police-incident-live-35014767",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T12:12:59+00:00",
+   "summary": "Protesters have gathered outside the training centre today",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35014762.ece/ALTERNATES/s98/0_Protest-Carrington.jpg",
    "kind": "live"
   },
   {
@@ -65,21 +74,21 @@
    "kind": "video"
   },
   {
-   "title": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-paz-transfer-35013788",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T06:00:00+00:00",
-   "summary": "Mauricio Pochettino will be hoping for multiple boosts in the New Year to turn Manchester United's fortunes around",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35013822.ece/ALTERNATES/s98/0_GettyImages-2306654933.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Football director search, Onana's aim and Chido nightmare - Manchester United Notebook",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-director-search-onanas-aim-35008221",
    "source": "Manchester Evening News",
    "published": "2026-12-05T06:00:00+00:00",
    "summary": "This week's Man Utd Notebook covers the search for a new director of football, Andre Onana's loan at Trabzonspor and a Dutch disaster for Chido Obi.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35008282.ece/ALTERNATES/s98/0_premium-canvas-1796374108926.png",
+   "kind": "news"
+  },
+  {
+   "title": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-paz-transfer-35013788",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T06:00:00+00:00",
+   "summary": "Mauricio Pochettino will be hoping for multiple boosts in the New Year to turn Manchester United's fortunes around",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35013822.ece/ALTERNATES/s98/0_GettyImages-2306654933.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-17T12:54:59+00:00",
    "summary": "JJ Gabriel has made it clear he wants to leave Man United but the talented youngster has yet to sign for another club.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34923674.ece/ALTERNATES/s98/0_premium-canvas-1794916334033.png",
-   "kind": "news"
-  },
-  {
-   "title": "JJ Gabriel announcement leaves top pundit furious and 'embarrassed' – 'He's done nothing!'",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-jj-gabriel-mccoist-34924133",
-   "source": "Manchester Evening News",
-   "published": "2026-11-17T12:53:51+00:00",
-   "summary": "JJ Gabriel is on the verge of formally leaving Manchester United after signing a new deal",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/transfer-news/article34870218.ece/ALTERNATES/s98/3_Manchester-United-U21-v-Ipswich-Town-U21-Premier-League-2.jpg",
    "kind": "news"
   }
  ]
