@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-05T19:15:46.340816+00:00",
+ "updated": "2026-12-05T19:30:55.194379+00:00",
  "articles": [
+  {
+   "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T19:27:35+00:00",
+   "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9c9/live/089ff630-f0d4-11f1-9105-71ad8febac3b.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Two police officers injured in Manchester United fan protest at Carrington",
+   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/breaking-arrest-two-police-officers-35016601",
+   "source": "Manchester Evening News",
+   "published": "2026-12-05T19:16:38+00:00",
+   "summary": "Greater Manchester Police have issued an update following the incident outside the training ground which saw United's game against Coventry postponed",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016608.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man United star Matheus Cunha shares true thoughts on 'common' fan protest",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-protest-coventry-cunha-35016599",
@@ -16,7 +34,7 @@
    "source": "Manchester Evening News",
    "published": "2026-12-05T18:59:02+00:00",
    "summary": "Amid the scenes at Carrington today, angry United fans told why they were protesting",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016460.ece/ALTERNATES/s98/0_mufc.jpg",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016638.ece/ALTERNATES/s98/2_mufc.jpg",
    "kind": "news"
   },
   {
@@ -90,15 +108,6 @@
    "summary": "Protesters have gathered outside Manchester United's training centre today to stop the Coventry match going ahead",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015757.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
    "kind": "live"
-  },
-  {
-   "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T16:38:39+00:00",
-   "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9c9/live/089ff630-f0d4-11f1-9105-71ad8febac3b.jpg",
-   "kind": "news"
   },
   {
    "title": "Chaotic moment Man Utd team bus forces way through protesting fans at Carrington",
@@ -4490,15 +4499,6 @@
    "published": "2026-11-18T13:03:27+00:00",
    "summary": "Mauricio Pochettino has started work as the new Man Utd head coach, just hours after he left his previous job.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34929931.ece/ALTERNATES/s98/0_ECE_1_POCHETTINO_ARRIVES.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Man Utd expected to back Poch in January transfer window",
-   "url": "https://www.skysports.com/football/news/12040/13613260/man-utd-transfer-news-calvin-bassey-and-jarrad-branthwaite-among-targets-with-mauricio-pochettino-set-to-be-backed-in-january",
-   "source": "Sky Sports",
-   "published": "2026-11-18T12:00:00+00:00",
-   "summary": "Manchester United head coach Mauricio Pochettino is expected to be backed in the January transfer window as the club aim to address their disappointing start to the season.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-transfers_7408772.jpg?20261117144218",
    "kind": "news"
   }
  ]
