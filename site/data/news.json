@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-06T12:31:03.499038+00:00",
+ "updated": "2026-12-06T12:45:52.077820+00:00",
  "articles": [
+  {
+   "title": "Government minister says Manchester United protest 'not something we want to see'",
+   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/government-minister-says-manchester-united-35017882",
+   "source": "Manchester Evening News",
+   "published": "2026-12-06T12:38:52+00:00",
+   "summary": "Stalybridge and Hyde MP Joanthan Reynolds said he understood fans' frustrations but condemned the protest",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016268.ece/ALTERNATES/s98/1_mufc.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man United news LIVE: Mauricio Pochettino blasts Premier League as club face punishment",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-protests-pochettino-35017239",
@@ -65,21 +74,21 @@
    "kind": "news"
   },
   {
-   "title": "Man United star's behaviour causes stir with club chiefs 'not surprised' by latest incident",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-chido-obi-35016755",
-   "source": "Manchester Evening News",
-   "published": "2026-12-06T06:00:00+00:00",
-   "summary": "The Manchester United wonderkid has faced disciplinary action",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35016763.ece/ALTERNATES/s98/0_Manchester-United-v-ACF-Fiorentina-Pre-Season-Friendly.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Manchester United players showed their true colours with protest reaction",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-players-showed-true-35015848",
    "source": "Manchester Evening News",
    "published": "2026-12-06T06:00:00+00:00",
    "summary": "Man Utd comfortably won 3-1 against Coventry in the Premier League, overcoming a delayed kick-off after protests.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35016071.ece/ALTERNATES/s98/1_GettyImages-2307758978.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Man United star's behaviour causes stir with club chiefs 'not surprised' by latest incident",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-chido-obi-35016755",
+   "source": "Manchester Evening News",
+   "published": "2026-12-06T06:00:00+00:00",
+   "summary": "The Manchester United wonderkid has faced disciplinary action",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35016763.ece/ALTERNATES/s98/0_Manchester-United-v-ACF-Fiorentina-Pre-Season-Friendly.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-19T07:46:27+00:00",
    "summary": "All the latest Manchester United updates as we get them with Mauricio Pochettino jetting in to officially take charge",
    "image": "https://i2-prod.birminghammail.co.uk/incoming/article34931517.ece/ALTERNATES/s98/0_Mauricio-Pochettino-First-Day-at-Manchester-United.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "How Premier League's big six keep getting richer",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6x28e93zv3jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-19T07:38:22+00:00",
-   "summary": "Ten games into the Premier League season, and the top five places are dominated by big six clubs. It should come as no surprise as they have a growing advantage of hundreds of millions of pounds.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c612/live/1f6a6e00-e291-11f1-b166-176de21e2352.jpg",
    "kind": "news"
   }
  ]
