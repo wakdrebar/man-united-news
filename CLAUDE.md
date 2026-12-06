@@ -41,6 +41,11 @@ No server and no database. The data is JSON files in `site/data/`.
 
 ## Behaviour worth knowing
 - **Sources:** BBC Sport, The Guardian, Manchester Evening News, Sky Sports.
+- **Guardian uses its official API (since 6 Dec 2026).** Its RSS feed returns 403 to GitHub's servers (and to Python
+  requests), which silently removed the Guardian for ~8 days (28 Nov to 6 Dec). `ingest.py` now calls the Guardian Open Platform
+  API (`type: guardian_api` in sources.json) with a free developer key stored as the GitHub Actions secret `GUARDIAN_API_KEY`
+  (non-commercial, 1 call/sec, 500 calls/day; we use ~125/day). Without the key it falls back to RSS. The key must never
+  appear in logs or the repo; errors deliberately omit the request URL.
 - **Filter modes** (`filter` in sources.json): `false` keeps everything; `"keywords"` needs a United keyword
   (Sky is a general-sport feed); `"tags"` keeps an item if a keyword matches or its first tag is "Manchester United"
   (used for the Guardian, whose feed tags league-wide roundups as United too).
@@ -100,6 +105,10 @@ Phases 1 to 3 are done and deployed: ingestion, automation, and the installable 
    allowance a run uses, (c) create the recurring task (minimum interval 1 hour; every few hours is plenty; cron is in UTC, owner is
    in Asia/Singapore, UTC+8), prompt = "follow routines/whole-story.md". If pushes to `main` are not allowed, find another way for
    the result to reach the repo and update the instructions.
+0b. Confirm Guardian articles flow again after the owner adds the `GUARDIAN_API_KEY` secret (check the health page / run log
+   for "The Guardian: N items"). Also check whether the API's keyword-tag order matches the RSS rule (first tag = primary).
+0c. Deploy glitch ("No artifacts named github-pages") rose to ~17% of runs in late Nov/Dec; propose the retry again.
+0d. Consider an in-app notice when a source is failing (the health page flagged the Guardian outage but nobody saw it).
 1. Check "Add to Home Screen" on the iPhone (the web page itself is confirmed working there).
 2. Tune filters from real output: look for missed or off-topic stories now that a full week of data exists.
 3. Consider a README for the repo, and a deploy retry (the owner declined the retry once; ask again only if failures become more frequent).

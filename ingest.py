@@ -2,6 +2,7 @@
 import calendar
 import json
 import logging
+import os
 import re
 import sys
 import time
@@ -136,6 +137,66 @@ def parse_feed(content: bytes, source: dict) -> list[dict]:
     return articles
 
 
+# ---- Guardian Open Platform API -------------------------------------------------------------
+# The Guardian blocks its RSS feed for requests from GitHub's servers (403), so in the automation we use
+# its official API instead. Free developer key: non-commercial, 1 call/sec, 500 calls/day (we use ~125).
+GUARDIAN_API = "https://content.guardianapis.com/search"
+
+
+def parse_guardian(data: dict, source: dict) -> list[dict]:
+    """Turn a Guardian API search response into article dicts (same shape as parse_feed)."""
+    articles = []
+    for r in (data.get("response") or {}).get("results") or []:
+        title = clean_text(r.get("webTitle", ""))
+        link = r.get("webUrl", "")
+        published = r.get("webPublicationDate", "")
+        if not title or not link or not published:
+            continue
+        fields = r.get("fields") or {}
+        summary = clean_text(fields.get("trailText", ""))[:400]
+        # Present keyword tags like RSS categories so the same "tags" relevance rule applies.
+        entry = {"tags": [{"term": t.get("webTitle", "")} for t in r.get("tags") or [] if t.get("type") == "keyword"]}
+        if not is_relevant(entry, source, title, summary, link):
+            continue
+        when = datetime.fromisoformat(published.replace("Z", "+00:00")).astimezone(timezone.utc)
+        articles.append({
+            "title": title,
+            "url": link,
+            "source": source["name"],
+            "published": when.isoformat(),
+            "summary": summary,
+            "image": fields.get("thumbnail"),
+        })
+    return articles
+
+
+def fetch_guardian(source: dict, key: str) -> list[dict]:
+    params = {"tag": source.get("api_tag", "football/manchester-united"), "order-by": "newest",
+              "page-size": 30, "show-fields": "trailText,thumbnail", "show-tags": "keyword", "api-key": key}
+    last_status = None
+    for attempt in range(1, RETRIES + 1):
+        try:
+            r = requests.get(GUARDIAN_API, params=params, headers={"User-Agent": UA}, timeout=TIMEOUT)
+            last_status = r.status_code
+            if r.ok:
+                return parse_guardian(r.json(), source)
+        except (requests.RequestException, ValueError) as exc:
+            last_status = type(exc).__name__  # never log the URL: it contains the key
+        log.warning("Guardian API attempt %d failed: %s", attempt, last_status)
+        time.sleep(2 * attempt)
+    raise RuntimeError(f"Guardian API failed: {last_status}")
+
+
+def fetch_source(source: dict) -> list[dict]:
+    """Use the Guardian API when configured and a key is available; otherwise the RSS feed."""
+    if source.get("type") == "guardian_api":
+        key = os.environ.get("GUARDIAN_API_KEY", "").strip()
+        if key:
+            return fetch_guardian(source, key)
+        log.info("%s: no GUARDIAN_API_KEY set, using RSS feed instead", source["name"])
+    return parse_feed(fetch(source["url"]), source)
+
+
 def dedupe(articles: list[dict]) -> list[dict]:
     """Drop repeats by normalized URL or normalized title; keep the earliest-seen."""
     seen_urls, seen_titles, out = set(), set(), []
@@ -189,7 +250,7 @@ def run() -> int:
     fetched, status = [], []
     for src in sources:
         try:
-            items = parse_feed(fetch(src["url"]), src)
+            items = fetch_source(src)
             fetched.extend(items)
             status.append({"source": src["name"], "ok": True, "items": len(items)})
             log.info("%s: %d items", src["name"], len(items))
