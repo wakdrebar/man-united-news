@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:15:50.649494+00:00",
+ "generated": "2026-12-07T15:30:56.983461+00:00",
  "min_sources": 3,
  "clusters": [
   {
@@ -11,7 +11,7 @@
    ],
    "size": 5,
    "first": "2026-12-05T19:59:42+00:00",
-   "last": "2026-12-07T15:00:03+00:00",
+   "last": "2026-12-07T15:16:19+00:00",
    "articles": [
     {
      "title": "Manchester United boss Mauricio Pochettino slams Premier League over Leny Yoro injury",
@@ -30,14 +30,6 @@
      "kind": "news"
     },
     {
-     "title": "Man Utd blame Premier League for Yoro injury",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-07T12:55:40+00:00",
-     "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-     "kind": "news"
-    },
-    {
      "title": "Pochettino 'disappointed with Premier League' over Yoro injury",
      "url": "https://www.skysports.com/football/news/12040/13621219/man-utd-boss-mauricio-pochettino-believes-premier-league-handling-of-coventry-delay-to-blame-for-leny-yoro-muscular-injury",
      "source": "Sky Sports",
@@ -51,6 +43,14 @@
      "source": "Manchester Evening News",
      "published": "2026-12-07T15:00:03+00:00",
      "summary": "Manchester United defender Leny Yoro is out for several weeks after picking up the first muscle injury of his career against Coventry.",
+     "kind": "news"
+    },
+    {
+     "title": "Pochettino blasts Premier League over Yoro injury",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-07T15:16:19+00:00",
+     "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
      "kind": "news"
     }
    ]
