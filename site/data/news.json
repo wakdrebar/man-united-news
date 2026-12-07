@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-07T14:54:35.728950+00:00",
+ "updated": "2026-12-07T15:01:04.367252+00:00",
  "articles": [
+  {
+   "title": "What Leny Yoro told Mauricio Pochettino about injury amid Man United's Premier League complaint",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/what-leny-yoro-told-mauricio-35021976",
+   "source": "Manchester Evening News",
+   "published": "2026-12-07T15:00:03+00:00",
+   "summary": "Manchester United defender Leny Yoro is out for several weeks after picking up the first muscle injury of his career against Coventry.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35022581.ece/ALTERNATES/s98/1_GettyImages-2307850564.jpg",
+   "kind": "news"
+  },
   {
    "title": "Eric Cantona: 'Being at Man United, it's something very special'",
    "url": "https://www.bbc.co.uk/news/videos/cq772mkz8mkyo?at_medium=RSS&at_campaign=rss",
@@ -11,7 +20,7 @@
    "kind": "video"
   },
   {
-   "title": "Pochettino blasts Premier League over Yoro injury",
+   "title": "Pochettino 'disappointed with Premier League' over Yoro injury",
    "url": "https://www.skysports.com/football/news/12040/13621219/man-utd-boss-mauricio-pochettino-believes-premier-league-handling-of-coventry-delay-to-blame-for-leny-yoro-muscular-injury",
    "source": "Sky Sports",
    "published": "2026-12-07T14:15:00+00:00",
@@ -4491,15 +4500,6 @@
    "summary": "The player's club have responded to the speculation over a potential January move",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34906082.ece/ALTERNATES/s98/0_GettyImages-2278340628.jpg",
    "kind": "news"
-  },
-  {
-   "title": "‘Should Manchester United fans be hoping for relegation?’ Will Unwin answered your questions",
-   "url": "https://www.theguardian.com/football/live/2026/nov/19/will-pochettino-fix-manchester-united-put-your-questions-to-will-unwin",
-   "source": "The Guardian",
-   "published": "2026-11-19T15:31:32+00:00",
-   "summary": "As Mauricio Pochettino prepares for his first game in charge at Anfield, the Guardian’s Will Unwin answered your questions on Manchester United’s new head coach, the boardroom, the academy and whether Frank Ilett will ever get a haircut. tetters asks: Every few months there is the report of a new “wonderkid” being signed: a South American full-back, a Scandinavian midfielder, a flying winger etc. ",
-   "image": "https://i.guim.co.uk/img/media/5ff2e4183fc2f7c96f968659a6beba6d04d3a894/0_0_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=c9cdb2529a986d35a1a0d9bec80b3939",
-   "kind": "live"
   }
  ]
 }

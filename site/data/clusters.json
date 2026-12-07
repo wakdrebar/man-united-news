@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:54:35.843672+00:00",
+ "generated": "2026-12-07T15:01:04.485750+00:00",
  "min_sources": 3,
  "clusters": [
   {
@@ -9,9 +9,9 @@
     "Manchester Evening News",
     "Sky Sports"
    ],
-   "size": 4,
+   "size": 5,
    "first": "2026-12-05T19:59:42+00:00",
-   "last": "2026-12-07T14:15:00+00:00",
+   "last": "2026-12-07T15:00:03+00:00",
    "articles": [
     {
      "title": "Manchester United boss Mauricio Pochettino slams Premier League over Leny Yoro injury",
@@ -38,11 +38,19 @@
      "kind": "news"
     },
     {
-     "title": "Pochettino blasts Premier League over Yoro injury",
+     "title": "Pochettino 'disappointed with Premier League' over Yoro injury",
      "url": "https://www.skysports.com/football/news/12040/13621219/man-utd-boss-mauricio-pochettino-believes-premier-league-handling-of-coventry-delay-to-blame-for-leny-yoro-muscular-injury",
      "source": "Sky Sports",
      "published": "2026-12-07T14:15:00+00:00",
      "summary": "Manchester United defender Leny Yoro believes a lack of preparation time following Saturday's delayed kick-off against Coventry contributed to the muscle injury that will keep him sidelined for a number of weeks.",
+     "kind": "news"
+    },
+    {
+     "title": "What Leny Yoro told Mauricio Pochettino about injury amid Man United's Premier League complaint",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/what-leny-yoro-told-mauricio-35021976",
+     "source": "Manchester Evening News",
+     "published": "2026-12-07T15:00:03+00:00",
+     "summary": "Manchester United defender Leny Yoro is out for several weeks after picking up the first muscle injury of his career against Coventry.",
      "kind": "news"
     }
    ]
