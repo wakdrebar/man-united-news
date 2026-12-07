@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-07T16:30:55.802396+00:00",
+ "updated": "2026-12-07T16:45:48.079721+00:00",
  "articles": [
+  {
+   "title": "FA Cup draw LIVE third round ball numbers and start time as Man United and Man City learn fate",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/fa-cup-draw-live-man-35020253",
+   "source": "Manchester Evening News",
+   "published": "2026-12-07T16:31:19+00:00",
+   "summary": "Manchester United and Manchester City will discover their opponents in the 3rd round of the FA Cup this evening.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35020330.ece/ALTERNATES/s98/0_MixCollage-07-Dec-2026-09-40-AM-7726.jpg",
+   "kind": "live"
+  },
   {
    "title": "What happened at Manchester United meeting that pleased Mauricio Pochettino",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/what-happened-manchester-united-meeting-35021996",
@@ -308,21 +317,21 @@
    "kind": "news"
   },
   {
-   "title": "'My responsibility' - What Mauricio Pochettino plans to do after Manchester United protests",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/my-responsibility-what-mauricio-pochettino-35016556",
-   "source": "Manchester Evening News",
-   "published": "2026-12-06T05:00:00+00:00",
-   "summary": "Man Utd boss Mauricio Pochettino has spoken about the protests at Carrington that nearly saw the game against Coventry called off.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35016967.ece/ALTERNATES/s98/0_GettyImages-2307775093.jpg",
-   "kind": "news"
-  },
-  {
    "title": "David Beckham already called for Glazers to sell as Man United legend backed for takeover",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35013798",
    "source": "Manchester Evening News",
    "published": "2026-12-06T05:00:00+00:00",
    "summary": "David Beckham has left the door open to a potential takeover bid for Manchester United after calling for the Glazers to sell up.",
    "image": "https://i2-prod.liverpool.com/liverpool-fc-news/features/article33782672.ece/ALTERNATES/s98/1_Inter-Miami-CF-v-Austin-FC.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "'My responsibility' - What Mauricio Pochettino plans to do after Manchester United protests",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/my-responsibility-what-mauricio-pochettino-35016556",
+   "source": "Manchester Evening News",
+   "published": "2026-12-06T05:00:00+00:00",
+   "summary": "Man Utd boss Mauricio Pochettino has spoken about the protests at Carrington that nearly saw the game against Coventry called off.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35016967.ece/ALTERNATES/s98/0_GettyImages-2307775093.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-19T21:16:03+00:00",
    "summary": "New Manchester United boss Mauricio Pochettino as received an early boost ahead of his first match in charge against Liverpool at Anfield",
    "image": "https://i2-prod.football.london/incoming/article34939400.ece/ALTERNATES/s98/1_GettyImages-2305916513.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Drone footage of Pochettino's first Man Utd training session leaked online",
-   "url": "https://www.skysports.com/football/news/12040/13614159/manchester-united-drone-footage-of-mauricio-pochettinos-first-training-session-leaked-online",
-   "source": "Sky Sports",
-   "published": "2026-11-19T20:28:00+00:00",
-   "summary": "Mauricio Pochettino&#8217;s first Manchester United training session today has been leaked online in a major security breach.",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-manchester-united_7410943.png?20261119212913",
    "kind": "news"
   }
  ]
