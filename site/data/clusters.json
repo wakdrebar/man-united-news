@@ -1,5 +1,51 @@
 {
- "generated": "2026-12-07T14:45:50.893421+00:00",
+ "generated": "2026-12-07T14:54:35.843672+00:00",
  "min_sources": 3,
- "clusters": []
+ "clusters": [
+  {
+   "id": "39ca16f8a9",
+   "sources": [
+    "BBC Sport",
+    "Manchester Evening News",
+    "Sky Sports"
+   ],
+   "size": 4,
+   "first": "2026-12-05T19:59:42+00:00",
+   "last": "2026-12-07T14:15:00+00:00",
+   "articles": [
+    {
+     "title": "Manchester United boss Mauricio Pochettino slams Premier League over Leny Yoro injury",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-boss-mauricio-pochettino-35016545",
+     "source": "Manchester Evening News",
+     "published": "2026-12-05T19:59:42+00:00",
+     "summary": "Man Utd defender Leny Yoro picked up a hamstring injury at the start of the delayed game against Coventry after a shorter warm-up.",
+     "kind": "news"
+    },
+    {
+     "title": "Manchester United complain to Premier League after Leny Yoro injury diagnosis",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-complain-premier-league-35021537",
+     "source": "Manchester Evening News",
+     "published": "2026-12-07T12:50:43+00:00",
+     "summary": "Man Utd centre-back Leny Yoro is set for a spell on the sidelines after picking up a hamstring injury during the win against Coventry.",
+     "kind": "news"
+    },
+    {
+     "title": "Man Utd blame Premier League for Yoro injury",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-07T12:55:40+00:00",
+     "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
+     "kind": "news"
+    },
+    {
+     "title": "Pochettino blasts Premier League over Yoro injury",
+     "url": "https://www.skysports.com/football/news/12040/13621219/man-utd-boss-mauricio-pochettino-believes-premier-league-handling-of-coventry-delay-to-blame-for-leny-yoro-muscular-injury",
+     "source": "Sky Sports",
+     "published": "2026-12-07T14:15:00+00:00",
+     "summary": "Manchester United defender Leny Yoro believes a lack of preparation time following Saturday's delayed kick-off against Coventry contributed to the muscle injury that will keep him sidelined for a number of weeks.",
+     "kind": "news"
+    }
+   ]
+  }
+ ]
 }
