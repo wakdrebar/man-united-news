@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-07T11:45:47.604816+00:00",
+ "updated": "2026-12-07T12:01:04.587515+00:00",
  "articles": [
+  {
+   "title": "Mauricio Pochettino press conference LIVE Man United protest reaction and RB Leipzig team news",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-press-conference-live-35020080",
+   "source": "Manchester Evening News",
+   "published": "2026-12-07T11:45:12+00:00",
+   "summary": "Mauricio Pochettino will speak to the press at Carrington ahead of Manchester United's game against RB Leipzig.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35020096.ece/ALTERNATES/s98/1_GettyImages-2306373958.jpg",
+   "kind": "live"
+  },
   {
    "title": "Merson: I can't believe Coventry played the game at Man Utd",
    "url": "https://www.skysports.com/football/news/12040/13621118/man-utd-protests-paul-merson-says-he-cannot-believe-frank-lampard-and-coventry-played-at-old-trafford-after-delays",
@@ -191,21 +200,21 @@
    "kind": "news"
   },
   {
-   "title": "David Beckham already called for Glazers to sell as Man United legend backed for takeover",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35013798",
-   "source": "Manchester Evening News",
-   "published": "2026-12-06T05:00:00+00:00",
-   "summary": "David Beckham has left the door open to a potential takeover bid for Manchester United after calling for the Glazers to sell up.",
-   "image": "https://i2-prod.liverpool.com/liverpool-fc-news/features/article33782672.ece/ALTERNATES/s98/1_Inter-Miami-CF-v-Austin-FC.jpg",
-   "kind": "news"
-  },
-  {
    "title": "'My responsibility' - What Mauricio Pochettino plans to do after Manchester United protests",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/my-responsibility-what-mauricio-pochettino-35016556",
    "source": "Manchester Evening News",
    "published": "2026-12-06T05:00:00+00:00",
    "summary": "Man Utd boss Mauricio Pochettino has spoken about the protests at Carrington that nearly saw the game against Coventry called off.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35016967.ece/ALTERNATES/s98/0_GettyImages-2307775093.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "David Beckham already called for Glazers to sell as Man United legend backed for takeover",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35013798",
+   "source": "Manchester Evening News",
+   "published": "2026-12-06T05:00:00+00:00",
+   "summary": "David Beckham has left the door open to a potential takeover bid for Manchester United after calling for the Glazers to sell up.",
+   "image": "https://i2-prod.liverpool.com/liverpool-fc-news/features/article33782672.ece/ALTERNATES/s98/1_Inter-Miami-CF-v-Austin-FC.jpg",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "New head coach’s first game is at Anfield on Sunday ‘We are going there with the idea to win and be brave’ Mauricio Pochettino has called on Manchester United to have “no fear” when they travel to Anfield on Sunday for his first game. The Argentinian does not want his players to take a backward step as he targets a fast start. United are 18th in the Premier League and Liverpool fourth but the head",
    "image": "https://i.guim.co.uk/img/media/c5203c99e841c7aca8232d3432cb8fee79ad4677/1214_243_4352_3483/master/4352.jpg?width=140&quality=85&auto=format&fit=max&s=a995d641bbb19caaf4184d95444ba3bc",
    "kind": "news"
-  },
-  {
-   "title": "'Can't turn down this opportunity!' Poch's first interview as Man Utd boss",
-   "url": "https://www.skysports.com/watch/video/13613943/man-utd-boss-mauricio-pochettino-speaks-ahead-of-first-match-in-charge-against-liverpool",
-   "source": "Sky Sports",
-   "published": "2026-11-19T12:17:00+00:00",
-   "summary": "New Man Utd boss Mauricio Pochettino speaks ahead of his first match in charge against Liverpool. Credit: @ManUtd.",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-pochettino-manchester-united_7410383.jpg?20261119122234",
-   "kind": "video"
   }
  ]
 }
