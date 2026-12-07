@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:45:50.142222+00:00",
+ "generated": "2026-12-07T15:58:25.476240+00:00",
  "min_sources": 3,
  "clusters": [
   {
@@ -11,7 +11,7 @@
    ],
    "size": 5,
    "first": "2026-12-05T19:59:42+00:00",
-   "last": "2026-12-07T15:37:58+00:00",
+   "last": "2026-12-07T15:56:57+00:00",
    "articles": [
     {
      "title": "Manchester United boss Mauricio Pochettino slams Premier League over Leny Yoro injury",
@@ -49,7 +49,7 @@
      "title": "Pochettino criticises Premier League over Yoro injury",
      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "published": "2026-12-07T15:37:58+00:00",
+     "published": "2026-12-07T15:56:57+00:00",
      "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
      "kind": "news"
     }
