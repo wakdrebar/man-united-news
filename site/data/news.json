@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-07T14:15:50.008630+00:00",
+ "updated": "2026-12-07T14:30:58.070664+00:00",
  "articles": [
+  {
+   "title": "Eric Cantona: 'Being at Man United, it's something very special'",
+   "url": "https://www.bbc.co.uk/news/videos/cq772mkz8mkyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-07T14:18:52+00:00",
+   "summary": "Eric Cantona speaks about his time at Manchester United.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ad0/live/78b61f30-f246-11f1-99b6-a35a62fa4264.jpg",
+   "kind": "video"
+  },
   {
    "title": "Saudi consortium 'exploring Man United bid' after David Beckham approval",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/saudi-consortium-exploring-man-united-35020741",
@@ -4490,15 +4499,6 @@
    "published": "2026-11-19T15:05:21+00:00",
    "summary": "Culture, defence and Bruno Fernandes - the key issues facing Mauricio Pochettino as he takes over as Manchester United boss.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8510/live/71f11f30-e420-11f1-9e08-55a8a3b48445.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Man Utd announce financial results as revenue and wages rise",
-   "url": "https://www.skysports.com/football/news/12040/13613832/man-utd-latest-financial-results-revealed-as-revenue-and-wages-increase",
-   "source": "Sky Sports",
-   "published": "2026-11-19T14:35:00+00:00",
-   "summary": "Manchester United have released their latest financial results, with revenue and wages increasing.",
-   "image": "https://e2.365dm.com/26/09/1920x1080/skysports-ratcliffe-berrada_7359340.jpg?20260923124639",
    "kind": "news"
   }
  ]
