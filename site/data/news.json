@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-08T12:01:12.904699+00:00",
+ "updated": "2026-12-08T12:02:10.413149+00:00",
  "articles": [
+  {
+   "title": "Man United news LIVE: Carrington protest twist as Glazers and INEOS sent clear message",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-glazers-35024363",
+   "source": "Manchester Evening News",
+   "published": "2026-12-08T11:57:26+00:00",
+   "summary": "Manchester United continues to be linked to a takeover amid anti-Glazers protests while Mauricio Pochettino admitted he was angry with the Premier League ahead of tonight's RB Leipzig clash",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35017069.ece/ALTERNATES/s98/0_Screenshot-2026-12-05-221523.png",
+   "kind": "live"
+  },
+  {
+   "title": "Man United protest group release statement after Carrington school forced to shut",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/breaking-man-united-protest-carrington-35025789",
+   "source": "Manchester Evening News",
+   "published": "2026-12-08T11:54:38+00:00",
+   "summary": "The Retro Reds 1878 group have made their intentions clear",
+   "image": "https://i2-prod.liverpoolecho.co.uk/incoming/article35016728.ece/ALTERNATES/s98/1_Man-Utd-fans-block-players-at-training-ground.jpg",
+   "kind": "news"
+  },
   {
    "title": "Carrington school forced to shut amid Manchester United fan protest fears",
    "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-manchester-united-protest-fans-35025125",
@@ -9,15 +27,6 @@
    "summary": "Manchester United are set to play RB Leipzig tonight",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35025151.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Man United news LIVE: Carrington lockdown and protest fears as two bidders eye takeover",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-glazers-35024363",
-   "source": "Manchester Evening News",
-   "published": "2026-12-08T10:49:37+00:00",
-   "summary": "Manchester United continues to be linked to a takeover amid anti-Glazers protests while Mauricio Pochettino admitted he was angry with the Premier League ahead of tonight's RB Leipzig clash",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35017069.ece/ALTERNATES/s98/0_Screenshot-2026-12-05-221523.png",
-   "kind": "live"
   },
   {
    "title": "Manchester United alert staff to Carrington protest possibility ahead of RB Leipzig game",
@@ -4490,15 +4499,6 @@
    "published": "2026-11-20T15:33:47+00:00",
    "summary": "Mauricio Pochettino took over as Man Utd head coach this week and he is already making an impact with the players.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34943806.ece/ALTERNATES/s98/0_GettyImages-2305916458.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Mauricio Pochettino demands say on all big first-team decisions at Manchester United",
-   "url": "https://www.theguardian.com/football/2026/nov/20/mauricio-pochettino-manchester-united-demands-say-decisions-fitness",
-   "source": "The Guardian",
-   "published": "2026-11-20T15:30:37+00:00",
-   "summary": "Head coach wants control recent predecessors lacked Berrada says some fan criticism ‘does cross the line’ Mauricio Pochettino has told the Manchester United hierarchy he wants a say in all major decisions related to the first team. The club’s transfer business in recent years has received plenty of criticism and the new head coach is eager for a level of control not enjoyed by his recent predecess",
-   "image": "https://i.guim.co.uk/img/media/5acf77eeeb77f109368f32e5fc609b43da4355ac/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=c7aa0b70a3018dd9d6eaf4bae1115a15",
    "kind": "news"
   }
  ]
