@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-09T16:45:50.083269+00:00",
+ "updated": "2026-12-09T17:01:07.136784+00:00",
  "articles": [
+  {
+   "title": "Former Liverpool director Purslow: I'm sure Glazers want to sell Man Utd next year",
+   "url": "https://www.skysports.com/football/news/12040/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
+   "source": "Sky Sports",
+   "published": "2026-12-09T16:50:00+00:00",
+   "summary": "Former Liverpool managing director Christian Purslow believes the Glazer family will want to sell Manchester United in 2027 after takeover speculation from Saudi Arabia caused the club's share price to increase.",
+   "image": "https://e1.365dm.com/25/06/1920x1080/skysports-omar-berrada-avram-glazer_6944165.jpg?20250617102937",
+   "kind": "news"
+  },
+  {
+   "title": "Wayne Rooney's reaction says it all as he's told Man United results after I'm A Celeb exit",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/wayne-rooneys-reaction-says-hes-35033521",
+   "source": "Manchester Evening News",
+   "published": "2026-12-09T16:42:50+00:00",
+   "summary": "Manchester United legend Wayne Rooney was crowned King of the Jungle on I'm a Celebrity... Get Me Out of Here! on Monday night",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35033713.ece/ALTERNATES/s98/0_Screenshot-2026-12-09-163531.png",
+   "kind": "news"
+  },
   {
    "title": "Could we really see Man United playing in the Championship next season?",
    "url": "https://www.bbc.co.uk/sport/videos/ck879qnj12edo?at_medium=RSS&at_campaign=rss",
@@ -47,21 +65,21 @@
    "kind": "news"
   },
   {
-   "title": "Manchester United star reacts to Mauricio Pochettino's start as head coach - 'Not a magician'",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/de-ligt-pochettino-man-united-35030660",
-   "source": "Manchester Evening News",
-   "published": "2026-12-09T12:00:00+00:00",
-   "summary": "Mauricio Pochettino's Man Utd side were held to another draw in the Champions League on Tuesday night.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35030704.ece/ALTERNATES/s98/1_GettyImages-2307784350.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Manchester United defender Matthijs de Ligt responds to criticism",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-defender-matthijs-de-35030666",
    "source": "Manchester Evening News",
    "published": "2026-12-09T12:00:00+00:00",
    "summary": "Man Utd defender Matthijs de Ligt has improved as he nears full fitness after a long spell on the sidelines with an injury.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35030696.ece/ALTERNATES/s98/1_GettyImages-2305900969.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Manchester United star reacts to Mauricio Pochettino's start as head coach - 'Not a magician'",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/de-ligt-pochettino-man-united-35030660",
+   "source": "Manchester Evening News",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "Mauricio Pochettino's Man Utd side were held to another draw in the Champions League on Tuesday night.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35030704.ece/ALTERNATES/s98/1_GettyImages-2307784350.jpg",
    "kind": "news"
   },
   {
@@ -4482,24 +4500,6 @@
    "summary": "Man United captain Bruno Fernandes nearly joined Tottenham back in 2019 and he has opened up on the chats he held with Spurs before his move to Old Trafford.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34950278.ece/ALTERNATES/s98/0_GettyImages-2305916504.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Liverpool vs Man United TV channel, live stream and kick-off time",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-stream-watch-liverpool-34947807",
-   "source": "Manchester Evening News",
-   "published": "2026-11-22T13:30:00+00:00",
-   "summary": "New Manchester United boss Mauricio Pochettino will take charge of his first game on Sunday as a daunting trip to face Liverpool awaits",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34947779.ece/ALTERNATES/s98/0_GettyImages-2169748849.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Fernandes puts contract talks on hold; Liverpool v Manchester United buildup and more – matchday live",
-   "url": "https://www.theguardian.com/football/live/2026/nov/22/liverpool-v-manchester-united-buildup-and-more-premier-league-news-matchday-live",
-   "source": "The Guardian",
-   "published": "2026-11-22T12:00:05+00:00",
-   "summary": "The latest Premier League and WSL news and buildup, as Bruno Fernandes revealed contract talks with Manchester United have been paused The Tottenham head coach Roberto De Zerbi compared Luca Williams-Barnett to Lamine Yamal following his heroics against Ipswich. He said: “Luca is a special player. I’m not surprised because his talent is bigger than you think. He played very well. He’s lucky becaus",
-   "image": "https://i.guim.co.uk/img/media/05fc711a1690bb75157556422c2683ba3395a06f/911_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=c46f69b85b8ff613bad9f3c6d84cdeed",
-   "kind": "live"
   }
  ]
 }
