@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-09T00:01:02.772188+00:00",
+ "updated": "2026-12-09T00:15:46.564577+00:00",
  "articles": [
   {
    "title": "No protests, but no win - Man Utd continue with baby steps",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "published": "2026-12-08T23:51:39+00:00",
-   "summary": "Man Utd's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+   "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac37/live/fa26b740-f35f-11f1-99a1-253766e7ad8b.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Alarming stats highlight Man Utd's need for defensive signings in January",
+   "url": "https://www.skysports.com/football/news/12040/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
+   "source": "Sky Sports",
+   "published": "2026-12-08T23:51:00+00:00",
+   "summary": "Manchester United's urgent need for defensive reinforcements in the January transfer window was laid bare in the 1-1 Champions League draw with RB Leipzig.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ayden-heaven-man-utd_7428296.jpg?20261208221413",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-21T14:09:38+00:00",
    "summary": "Mauricio Pochettino will take charge of Manchester United for the first time against Liverpool on Sunday having only arrived in England on Wednesday",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34947625.ece/ALTERNATES/s98/0_Screenshot-2026-11-20-144719.png",
-   "kind": "news"
-  },
-  {
-   "title": "Transfer thinking, Pochettino view and academy hope - Manchester United questions answered",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-plans-pochettino-view-academy-34935760",
-   "source": "Manchester Evening News",
-   "published": "2026-11-21T12:00:00+00:00",
-   "summary": "It's been a chaotic couple of weeks at Man Utd with Michael Carrick sacked as head coach and replaced by Mauricio Pochettino.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34941411.ece/ALTERNATES/s98/1_premium-canvas-1795174370332.png",
    "kind": "news"
   }
  ]
