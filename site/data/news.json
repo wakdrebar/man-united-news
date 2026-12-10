@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-10T10:01:04.063933+00:00",
+ "updated": "2026-12-10T10:15:48.940439+00:00",
  "articles": [
+  {
+   "title": "Nico Paz reveals his delight as he's given Man United transfer advice",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-nico-paz-como-35035477",
+   "source": "Manchester Evening News",
+   "published": "2026-12-10T10:01:09+00:00",
+   "summary": "Nico Paz has been linked with a move to Manchester United and the Argentine prodigy has been handed some valuable transfer advice",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35035447.ece/ALTERNATES/s98/0_GettyImages-2305704351.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man United news LIVE: Glazers get green light to sell club as two more players issue a response",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-glazer-takeover-35034845",
@@ -146,21 +155,21 @@
    "kind": "news"
   },
   {
-   "title": "Manchester United star reacts to Mauricio Pochettino's start as head coach - 'Not a magician'",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/de-ligt-pochettino-man-united-35030660",
-   "source": "Manchester Evening News",
-   "published": "2026-12-09T12:00:00+00:00",
-   "summary": "Mauricio Pochettino's Man Utd side were held to another draw in the Champions League on Tuesday night.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35030704.ece/ALTERNATES/s98/1_GettyImages-2307784350.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Manchester United defender Matthijs de Ligt responds to criticism",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-defender-matthijs-de-35030666",
    "source": "Manchester Evening News",
    "published": "2026-12-09T12:00:00+00:00",
    "summary": "Man Utd defender Matthijs de Ligt has improved as he nears full fitness after a long spell on the sidelines with an injury.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35030696.ece/ALTERNATES/s98/1_GettyImages-2305900969.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Manchester United star reacts to Mauricio Pochettino's start as head coach - 'Not a magician'",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/de-ligt-pochettino-man-united-35030660",
+   "source": "Manchester Evening News",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "Mauricio Pochettino's Man Utd side were held to another draw in the Champions League on Tuesday night.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35030704.ece/ALTERNATES/s98/1_GettyImages-2307784350.jpg",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Leny Yoro's red card after eight minutes changed Liverpool v Manchester United - did officials make the correct call?",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9413/live/785f7370-e6b0-11f1-99b6-a35a62fa4264.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Man Utd score dramatic late winner to extend record run",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkzzyl2ego?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-22T17:54:32+00:00",
-   "summary": "Simi Awujo's last-gasp winner caps a remarkable Manchester United comeback at Birmingham, securing a dramatic victory and stretching the club's record unbeaten run to 14 matches.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe89/live/ca5f8910-e68a-11f1-99a1-253766e7ad8b.jpg",
-   "kind": "video"
   }
  ]
 }
