@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-11T12:01:06.256268+00:00",
+ "updated": "2026-12-11T12:15:47.663916+00:00",
  "articles": [
+  {
+   "title": "Man United news LIVE: David Beckham 'wants' takeover as Glazers sale claim made",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-transfers-35034845",
+   "source": "Manchester Evening News",
+   "published": "2026-12-11T12:02:27+00:00",
+   "summary": "Manchester United travel to Crystal Palace on Sunday in a crucial Premier League clash as they look to rise up the table",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35006864.ece/ALTERNATES/s98/0_GettyImages-2285087141.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "Premier League sides are falling short in the Champions League",
+   "url": "https://www.bbc.co.uk/sport/videos/ck8dv2z1ng4qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-11T12:02:09+00:00",
+   "summary": "Premier League sides were winless in the Champions League for the first time since 2014",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b8d7/live/763543a0-f55a-11f1-a11e-7d1d67700488.jpg",
+   "kind": "video"
+  },
   {
    "title": "David Beckham 'intends to buy Man United' with club legend to restore winning culture",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-intends-buy-man-35041862",
@@ -27,15 +45,6 @@
    "summary": "BBC Sport explains why the unusual late kick-off time is being used for Crystal Palace's Premier League game against Manchester United game on Sunday.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a04/live/e5126270-f542-11f1-8195-9b194497d3ab.jpg",
    "kind": "video"
-  },
-  {
-   "title": "Man United news LIVE: Mauricio Pochettino's five January targets as striker wants transfer",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-transfers-35034845",
-   "source": "Manchester Evening News",
-   "published": "2026-12-11T07:24:22+00:00",
-   "summary": "Manchester United travel to Crystal Palace on Sunday in a crucial Premier League clash as they look to rise up the table",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35040498.ece/ALTERNATES/s98/0_GettyImages-2309041766.jpg",
-   "kind": "live"
   },
   {
    "title": "Man United news LIVE: Mauricio Pochettino eyes five January transfer targets",
@@ -4491,15 +4500,6 @@
    "summary": "Gary Neville accused Manchester United's hierarchy of negligence for failing to strengthen their back line as their 4-0 loss to Liverpool left them with the worst defensive record in Europe.",
    "image": "https://e2.365dm.com/26/11/1920x1080/skysports-mauricio-pochettino_7413726.jpg?20261122171838",
    "kind": "news"
-  },
-  {
-   "title": "'As bad as it gets' - Man Utd fan on Pochettino's first game",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmregqe44w4no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-22T20:13:06+00:00",
-   "summary": "Man Utd fan Jay Motty has warned fellow supporters that Man Utd could be dragged into a relegation fight if the club doesn't start picking up wins soon.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/991c/live/f0574600-e6b0-11f1-99b6-a35a62fa4264.jpg",
-   "kind": "video"
   }
  ]
 }
