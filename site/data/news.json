@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-11T16:05:08.481548+00:00",
+ "updated": "2026-12-11T16:15:48.631300+00:00",
  "articles": [
+  {
+   "title": "Man United report sent to Premier League as Frank Lampard confirms Coventry are taking action",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/breaking-man-united-protest-lampard-35045208",
+   "source": "Manchester Evening News",
+   "published": "2026-12-11T16:12:26+00:00",
+   "summary": "A report has been sent to the Premier League after the chaotic scenes",
+   "image": "https://i2-prod.football.london/incoming/article35044087.ece/ALTERNATES/s98/0_GettyImages-2307825263.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Pochettino battles with troublesome chair",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c6z9dl9vk548o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-11T16:05:26+00:00",
+   "summary": "Manchester United head coach Mauricio Pochettino had to deal with a troublesome chair at the start of Friday's press conference.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b274/live/405a3700-f57c-11f1-a177-cdd300155b36.jpg",
+   "kind": "video"
+  },
   {
    "title": "Coventry to file report over Man Utd delay",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
@@ -4481,24 +4499,6 @@
    "published": "2026-11-23T06:00:00+00:00",
    "summary": "Bruno Fernandes spoke after Man Utd's heavy defeat to Liverpool in the Premier League on Sunday.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34951141.ece/ALTERNATES/s98/0_GettyImages-2305901304.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Mauricio Pochettino must show his ruthless side with one Manchester United player",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-must-show-ruthless-34950311",
-   "source": "Manchester Evening News",
-   "published": "2026-11-23T05:00:00+00:00",
-   "summary": "Mauricio Pochettino took charge of his first Man Utd game against Liverpool on Sunday and the Reds were hammered 4-0 at Anfield.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34950844.ece/ALTERNATES/s98/1_GettyImages-2305887561.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "What Mauricio Pochettino said to the referee immediately after Man United defeat to Liverpool",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-said-referee-34951079",
-   "source": "Manchester Evening News",
-   "published": "2026-11-23T04:00:00+00:00",
-   "summary": "Leny Yoro was controversially sent off for Manchester United against Liverpool as Mauricio Pochettino's reign got off to a horror start.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34950792.ece/ALTERNATES/s98/0_GettyImages-2306363852.jpg",
    "kind": "news"
   }
  ]
