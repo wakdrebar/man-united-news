@@ -1,26 +1,18 @@
 {
- "generated": "2026-12-12T19:45:44.521016+00:00",
+ "generated": "2026-12-12T20:01:09.190870+00:00",
  "min_sources": 3,
  "clusters": [
   {
-   "id": "39ca16f8a9",
+   "id": "3b4913bdbe",
    "sources": [
     "BBC Sport",
     "Manchester Evening News",
     "Sky Sports"
    ],
-   "size": 5,
-   "first": "2026-12-05T19:59:42+00:00",
+   "size": 4,
+   "first": "2026-12-07T12:50:43+00:00",
    "last": "2026-12-07T15:56:57+00:00",
    "articles": [
-    {
-     "title": "Manchester United boss Mauricio Pochettino slams Premier League over Leny Yoro injury",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-boss-mauricio-pochettino-35016545",
-     "source": "Manchester Evening News",
-     "published": "2026-12-05T19:59:42+00:00",
-     "summary": "Man Utd defender Leny Yoro picked up a hamstring injury at the start of the delayed game against Coventry after a shorter warm-up.",
-     "kind": "news"
-    },
     {
      "title": "Manchester United complain to Premier League after Leny Yoro injury diagnosis",
      "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-complain-premier-league-35021537",
