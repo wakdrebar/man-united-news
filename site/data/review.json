@@ -1,56 +1,56 @@
 {
- "generated": "2026-12-12T22:45:52.220445+00:00",
+ "generated": "2026-12-12T23:01:04.340513+00:00",
  "window_days": 7,
- "runs": 794,
- "since": "2026-12-05T22:59:03.828630+00:00",
- "last_run": "2026-12-12T22:45:52.089572+00:00",
+ "runs": 793,
+ "since": "2026-12-05T23:15:41.216295+00:00",
+ "last_run": "2026-12-12T23:01:04.189612+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
   "median": 14.8,
   "max": 32.9,
-  "runs_per_day": 113.6
+  "runs_per_day": 113.5
  },
  "sources": [
   {
    "name": "BBC Sport",
-   "runs": 794,
+   "runs": 793,
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 30.4,
+   "newest_article_hours": 30.7,
    "status": "ok"
   },
   {
    "name": "Manchester Evening News",
-   "runs": 794,
+   "runs": 793,
    "ok_pct": 99.1,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 1.5,
+   "newest_article_hours": 1.7,
    "status": "ok"
   },
   {
    "name": "Sky Sports",
-   "runs": 794,
+   "runs": 793,
    "ok_pct": 100.0,
    "avg_items": 1.2,
    "consecutive_failures": 0,
-   "newest_article_hours": 10.8,
+   "newest_article_hours": 11.0,
    "status": "warn"
   },
   {
    "name": "The Guardian",
-   "runs": 794,
+   "runs": 793,
    "ok_pct": 0.0,
    "avg_items": 0,
-   "consecutive_failures": 794,
-   "newest_article_hours": 463.0,
+   "consecutive_failures": 793,
+   "newest_article_hours": 463.3,
    "status": "warn"
   }
  ],
  "new_per_day": {
-  "2026-12-05": 1,
+  "2026-12-05": 0,
   "2026-12-06": 17,
   "2026-12-07": 30,
   "2026-12-08": 36,
@@ -78,11 +78,11 @@
  "issues": [
   {
    "level": "warn",
-   "msg": "Sky Sports: fetched OK but returned 0 items in the last 43 runs (feed format change or filter too strict?)."
+   "msg": "Sky Sports: fetched OK but returned 0 items in the last 44 runs (feed format change or filter too strict?)."
   },
   {
    "level": "warn",
-   "msg": "The Guardian: failing for the last 794 runs."
+   "msg": "The Guardian: failing for the last 793 runs."
   },
   {
    "level": "warn",
