@@ -1,51 +1,51 @@
 {
- "generated": "2026-12-12T05:01:06.408057+00:00",
+ "generated": "2026-12-12T05:15:48.234795+00:00",
  "window_days": 7,
- "runs": 801,
- "since": "2026-12-05T05:01:20.552682+00:00",
- "last_run": "2026-12-12T05:01:06.251486+00:00",
+ "runs": 800,
+ "since": "2026-12-05T05:15:55.021360+00:00",
+ "last_run": "2026-12-12T05:15:48.052088+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
   "median": 14.8,
   "max": 32.9,
-  "runs_per_day": 114.4
+  "runs_per_day": 114.3
  },
  "sources": [
   {
    "name": "BBC Sport",
-   "runs": 801,
+   "runs": 800,
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 12.7,
+   "newest_article_hours": 12.9,
    "status": "ok"
   },
   {
    "name": "Manchester Evening News",
-   "runs": 801,
+   "runs": 800,
    "ok_pct": 99.4,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 1.0,
+   "newest_article_hours": 0.3,
    "status": "ok"
   },
   {
    "name": "Sky Sports",
-   "runs": 801,
+   "runs": 800,
    "ok_pct": 100.0,
    "avg_items": 1.4,
    "consecutive_failures": 0,
-   "newest_article_hours": 15.0,
+   "newest_article_hours": 15.3,
    "status": "warn"
   },
   {
    "name": "The Guardian",
-   "runs": 801,
+   "runs": 800,
    "ok_pct": 0.0,
    "avg_items": 0,
-   "consecutive_failures": 801,
-   "newest_article_hours": 445.3,
+   "consecutive_failures": 800,
+   "newest_article_hours": 445.5,
    "status": "warn"
   }
  ],
@@ -57,7 +57,7 @@
   "2026-12-09": 26,
   "2026-12-10": 15,
   "2026-12-11": 19,
-  "2026-12-12": 1
+  "2026-12-12": 2
  },
  "articles": {
   "total": 500,
@@ -69,8 +69,8 @@
    "gallery": 3
   },
   "by_source": {
-   "Manchester Evening News": 307,
-   "BBC Sport": 100,
+   "Manchester Evening News": 308,
+   "BBC Sport": 99,
    "Sky Sports": 91,
    "The Guardian": 2
   }
@@ -78,11 +78,11 @@
  "issues": [
   {
    "level": "warn",
-   "msg": "Sky Sports: fetched OK but returned 0 items in the last 28 runs (feed format change or filter too strict?)."
+   "msg": "Sky Sports: fetched OK but returned 0 items in the last 29 runs (feed format change or filter too strict?)."
   },
   {
    "level": "warn",
-   "msg": "The Guardian: failing for the last 801 runs."
+   "msg": "The Guardian: failing for the last 800 runs."
   },
   {
    "level": "warn",
