@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-13T07:30:51.963300+00:00",
+ "updated": "2026-12-13T07:45:46.391709+00:00",
  "articles": [
+  {
+   "title": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-13T07:39:01+00:00",
+   "summary": "BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5502/live/86ba6420-f4bb-11f1-adce-d13ac0b54061.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Man United news: Mauricio Pochettino makes request as January transfer plan emerges",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-live-pochettino-35046710",
+   "source": "Manchester Evening News",
+   "published": "2026-12-13T07:30:34+00:00",
+   "summary": "The Premier League are being sent a report about Manchester United's delayed kick-off with Coventry, while Mauricio Pochettino has set out a crucial transfer condition for January",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35043869.ece/ALTERNATES/s98/0_GettyImages-2309063693.jpg",
+   "kind": "live"
+  },
   {
    "title": "Glazers 'likely to sell Man United' if Mauricio Pochettino fails to turn around crisis club",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-selling-protests-35048939",
@@ -54,15 +72,6 @@
    "summary": "Manchester United supporters have been critical of the Glazers' ownership of the club since they obtained full ownership in 2005",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35048728.ece/ALTERNATES/s98/0_GettyImages-592211022.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Man United news LIVE: Mauricio Pochettino makes request as January transfer plan emerges",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-live-pochettino-35046710",
-   "source": "Manchester Evening News",
-   "published": "2026-12-12T20:39:08+00:00",
-   "summary": "The Premier League are being sent a report about Manchester United's delayed kick-off with Coventry, while Mauricio Pochettino has set out a crucial transfer condition for January",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35043869.ece/ALTERNATES/s98/0_GettyImages-2309063693.jpg",
-   "kind": "live"
   },
   {
    "title": "Kobbie Mainoo explains Mauricio Pochettino's biggest impact as message to squad revealed",
@@ -4491,15 +4500,6 @@
    "summary": "",
    "image": "https://e0.365dm.com/26/11/1920x1080/skysports-kaveh-solhekol-ask-kaveh_7414639.jpg?20261123170845",
    "kind": "live"
-  },
-  {
-   "title": "Mauricio Pochettino can now see just how desperate Manchester United are | Jonathan Wilson",
-   "url": "https://www.theguardian.com/football/2026/nov/23/mauricio-pochettino-can-now-see-just-how-desperate-manchester-united-are",
-   "source": "The Guardian",
-   "published": "2026-11-23T15:45:50+00:00",
-   "summary": "The manager’s first game in charge was a disaster and he needs to lift the mood within a sunken squad if a relegation battle is to be avoided Sign up for our free newsletter here In as much as any derby can ever be a free hit, there was always a sense that Mauricio Pochettino’s first game as Manchester United manager wouldn’t matter too much; nobody expected them to win away to Liverpool. This was",
-   "image": "https://i.guim.co.uk/img/media/b93b4f1ad243a1989c2d1c35cc59b5c5f74ef965/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=adae8ae498e884ade64be1086e894213",
-   "kind": "news"
   }
  ]
 }
