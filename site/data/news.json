@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-13T15:15:47.063312+00:00",
+ "updated": "2026-12-13T15:30:54.579718+00:00",
  "articles": [
+  {
+   "title": "Crystal Palace vs Manchester United LIVE updates plus early team news and how to watch",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-crystal-palace-live-35045018",
+   "source": "Manchester Evening News",
+   "published": "2026-12-13T15:13:02+00:00",
+   "summary": "Man Utd play Crystal Palace in the Premier League today and we'll bring you live updates from the game.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article32971631.ece/ALTERNATES/s98/1_Palacemufc.png",
+   "kind": "live"
+  },
   {
    "title": "Man City and Man Utd frustrated by WSL draws",
    "url": "https://www.skysports.com/football/crystal-palace-women-vs-manchester-city-women/report/575835",
@@ -92,21 +101,21 @@
    "kind": "news"
   },
   {
-   "title": "January sales, Shea Lacey's role and Matheus Cunha call - Manchester United questions answered",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/january-sales-shea-laceys-role-35008333",
-   "source": "Manchester Evening News",
-   "published": "2026-12-13T05:00:00+00:00",
-   "summary": "Man Utd have finally tasted victory under Mauricio Pochettino but they face a crucial Premier League match against Crystal Palace on Sunday.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35040889.ece/ALTERNATES/s98/0_premium-canvas-1796980193220.png",
-   "kind": "news"
-  },
-  {
    "title": "I played in the last Man United team to get relegated - one is clearly the worst",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-relegation-mauricio-pochettino-35045798",
    "source": "Manchester Evening News",
    "published": "2026-12-13T05:00:00+00:00",
    "summary": "A former Manchester United player who got relegated with the club believes Mauricio Pochettino's squad is worse than the one he played with",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35042068.ece/ALTERNATES/s98/1_GettyImages-2309042993.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "January sales, Shea Lacey's role and Matheus Cunha call - Manchester United questions answered",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/january-sales-shea-laceys-role-35008333",
+   "source": "Manchester Evening News",
+   "published": "2026-12-13T05:00:00+00:00",
+   "summary": "Man Utd have finally tasted victory under Mauricio Pochettino but they face a crucial Premier League match against Crystal Palace on Sunday.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35040889.ece/ALTERNATES/s98/0_premium-canvas-1796980193220.png",
    "kind": "news"
   },
   {
@@ -146,21 +155,21 @@
    "kind": "news"
   },
   {
-   "title": "Mauricio Pochettino ready to have say in Jason Wilcox's Manchester United replacement",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-ready-say-jason-35044706",
-   "source": "Manchester Evening News",
-   "published": "2026-12-12T12:00:00+00:00",
-   "summary": "Man United are looking for a new director of football after Jason Wilcox's recent departure from Old Trafford.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35045398.ece/ALTERNATES/s98/0_Screenshot-2026-12-11-162821.png",
-   "kind": "news"
-  },
-  {
    "title": "Mauricio Pochettino gives verdict on Manchester United wonderkid and academy",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-gives-verdict-manchester-35044700",
    "source": "Manchester Evening News",
    "published": "2026-12-12T12:00:00+00:00",
    "summary": "Mauricio Pochettino gave his verdict on Man Utd's academy after naming six young players on the bench this week.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35045331.ece/ALTERNATES/s98/1_GettyImages-2308900599.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Mauricio Pochettino ready to have say in Jason Wilcox's Manchester United replacement",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-ready-say-jason-35044706",
+   "source": "Manchester Evening News",
+   "published": "2026-12-12T12:00:00+00:00",
+   "summary": "Man United are looking for a new director of football after Jason Wilcox's recent departure from Old Trafford.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35045398.ece/ALTERNATES/s98/0_Screenshot-2026-12-11-162821.png",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Mauricio Pochettino's reign at Manchester United has begun in the worst possible way and the January transfer window cannot come soon enough",
    "image": "https://i2-prod.birminghammail.co.uk/incoming/article34955352.ece/ALTERNATES/s98/2_TOPSHOT-FBL-ENG-PR-LIVERPOOL-MAN-UTD.jpg",
    "kind": "live"
-  },
-  {
-   "title": "JJ Gabriel set for immediate Real Madrid setback as ex-Man United wonderkid put in his place",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-gabriel-real-madrid-34956509",
-   "source": "Manchester Evening News",
-   "published": "2026-11-23T22:09:17+00:00",
-   "summary": "JJ Gabriel is set for a humble start to life at Real Madrid after leaving Manchester United",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article34871127.ece/ALTERNATES/s98/0_GettyImages-2292851933.jpg",
-   "kind": "news"
   }
  ]
 }
