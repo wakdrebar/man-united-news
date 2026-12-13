@@ -1,38 +1,38 @@
 {
- "generated": "2026-12-13T21:15:46.440637+00:00",
+ "generated": "2026-12-13T21:31:07.850470+00:00",
  "window_days": 7,
- "runs": 776,
- "since": "2026-12-06T21:15:47.952635+00:00",
- "last_run": "2026-12-13T21:15:46.332326+00:00",
+ "runs": 774,
+ "since": "2026-12-06T21:45:56.114995+00:00",
+ "last_run": "2026-12-13T21:31:07.708219+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
   "median": 14.8,
   "max": 32.9,
-  "runs_per_day": 110.9
+  "runs_per_day": 110.7
  },
  "sources": [
   {
    "name": "BBC Sport",
-   "runs": 776,
+   "runs": 774,
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 0.2,
+   "newest_article_hours": 0.5,
    "status": "ok"
   },
   {
    "name": "Manchester Evening News",
-   "runs": 776,
+   "runs": 774,
    "ok_pct": 99.1,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 0.2,
+   "newest_article_hours": 0.3,
    "status": "ok"
   },
   {
    "name": "Sky Sports",
-   "runs": 776,
+   "runs": 774,
    "ok_pct": 100.0,
    "avg_items": 1.0,
    "consecutive_failures": 0,
@@ -41,10 +41,10 @@
   },
   {
    "name": "The Guardian",
-   "runs": 776,
+   "runs": 774,
    "ok_pct": 0.0,
    "avg_items": 0,
-   "consecutive_failures": 776,
+   "consecutive_failures": 774,
    "newest_article_hours": null,
    "status": "warn"
   }
@@ -57,27 +57,27 @@
   "2026-12-10": 15,
   "2026-12-11": 19,
   "2026-12-12": 11,
-  "2026-12-13": 20
+  "2026-12-13": 22
  },
  "articles": {
   "total": 500,
   "by_kind": {
-   "news": 389,
+   "news": 388,
+   "video": 75,
    "live": 30,
-   "video": 74,
    "poll": 4,
    "gallery": 3
   },
   "by_source": {
-   "BBC Sport": 97,
-   "Manchester Evening News": 314,
-   "Sky Sports": 89
+   "Manchester Evening News": 313,
+   "Sky Sports": 90,
+   "BBC Sport": 97
   }
  },
  "issues": [
   {
    "level": "warn",
-   "msg": "The Guardian: failing for the last 776 runs."
+   "msg": "The Guardian: failing for the last 774 runs."
   },
   {
    "level": "warn",
