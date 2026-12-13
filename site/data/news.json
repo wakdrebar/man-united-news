@@ -1,14 +1,23 @@
 {
- "updated": "2026-12-13T18:15:47.965875+00:00",
+ "updated": "2026-12-13T18:30:58.227927+00:00",
  "articles": [
   {
-   "title": "Crystal Palace vs Manchester United LIVE team news with three changes as Mainoo and Rashford return",
+   "title": "Crystal Palace vs Manchester United LIVE team news with three changes as absences explained",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-crystal-palace-live-35045018",
    "source": "Manchester Evening News",
-   "published": "2026-12-13T17:56:23+00:00",
+   "published": "2026-12-13T18:17:28+00:00",
    "summary": "Man Utd play Crystal Palace in the Premier League today and we'll bring you live updates from the game.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article32971631.ece/ALTERNATES/s98/1_Palacemufc.png",
    "kind": "live"
+  },
+  {
+   "title": "Why Matheus Cunha and Matthijs de Ligt are missing from Man United squad vs Crystal Palace",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/matheus-cunha-matthijs-de-ligt-35049788",
+   "source": "Manchester Evening News",
+   "published": "2026-12-13T18:13:34+00:00",
+   "summary": "Man Utd play Crystal Palace in the Premier League on Sunday night but they are without two important senior players.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35050497.ece/ALTERNATES/s98/0_GettyImages-2293604587.jpg",
+   "kind": "news"
   },
   {
    "title": "Man City and Man Utd frustrated by WSL draws",
@@ -4491,15 +4500,6 @@
    "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
    "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
    "kind": "news"
-  },
-  {
-   "title": "Man United news: Pochettino 'strikes agreement with board' as exciting stadium announcement made",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfers-pochettino-live-34951682",
-   "source": "Manchester Evening News",
-   "published": "2026-11-23T22:16:50+00:00",
-   "summary": "Mauricio Pochettino's reign at Manchester United has begun in the worst possible way and the January transfer window cannot come soon enough",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article34955352.ece/ALTERNATES/s98/2_TOPSHOT-FBL-ENG-PR-LIVERPOOL-MAN-UTD.jpg",
-   "kind": "live"
   }
  ]
 }
