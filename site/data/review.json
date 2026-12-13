@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-12T23:45:48.846432+00:00",
+ "generated": "2026-12-13T00:01:05.547755+00:00",
  "window_days": 7,
- "runs": 793,
- "since": "2026-12-05T23:45:53.892890+00:00",
- "last_run": "2026-12-12T23:45:48.686994+00:00",
+ "runs": 792,
+ "since": "2026-12-06T00:15:44.617942+00:00",
+ "last_run": "2026-12-13T00:01:05.397483+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
@@ -14,50 +14,50 @@
  "sources": [
   {
    "name": "BBC Sport",
-   "runs": 793,
+   "runs": 792,
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 31.4,
+   "newest_article_hours": 31.7,
    "status": "ok"
   },
   {
    "name": "Manchester Evening News",
-   "runs": 793,
+   "runs": 792,
    "ok_pct": 99.1,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 2.5,
+   "newest_article_hours": 2.7,
    "status": "ok"
   },
   {
    "name": "Sky Sports",
-   "runs": 793,
+   "runs": 792,
    "ok_pct": 100.0,
-   "avg_items": 1.2,
+   "avg_items": 1.1,
    "consecutive_failures": 0,
-   "newest_article_hours": 11.8,
+   "newest_article_hours": 12.0,
    "status": "warn"
   },
   {
    "name": "The Guardian",
-   "runs": 793,
+   "runs": 792,
    "ok_pct": 0.0,
    "avg_items": 0,
-   "consecutive_failures": 793,
-   "newest_article_hours": 464.0,
+   "consecutive_failures": 792,
+   "newest_article_hours": 464.3,
    "status": "warn"
   }
  ],
  "new_per_day": {
-  "2026-12-05": 0,
-  "2026-12-06": 17,
+  "2026-12-06": 16,
   "2026-12-07": 30,
   "2026-12-08": 36,
   "2026-12-09": 26,
   "2026-12-10": 15,
   "2026-12-11": 19,
-  "2026-12-12": 11
+  "2026-12-12": 11,
+  "2026-12-13": 0
  },
  "articles": {
   "total": 500,
@@ -78,11 +78,11 @@
  "issues": [
   {
    "level": "warn",
-   "msg": "Sky Sports: fetched OK but returned 0 items in the last 47 runs (feed format change or filter too strict?)."
+   "msg": "Sky Sports: fetched OK but returned 0 items in the last 48 runs (feed format change or filter too strict?)."
   },
   {
    "level": "warn",
-   "msg": "The Guardian: failing for the last 793 runs."
+   "msg": "The Guardian: failing for the last 792 runs."
   },
   {
    "level": "warn",
