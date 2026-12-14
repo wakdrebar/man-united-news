@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T05:15:51.010723+00:00",
+ "generated": "2026-12-14T05:30:57.432451+00:00",
  "window_days": 7,
  "runs": 769,
- "since": "2026-12-07T05:30:56.932247+00:00",
- "last_run": "2026-12-14T05:15:50.853710+00:00",
+ "since": "2026-12-07T05:41:23.167867+00:00",
+ "last_run": "2026-12-14T05:30:57.283132+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
@@ -18,7 +18,7 @@
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 5.5,
+   "newest_article_hours": 5.8,
    "status": "ok"
   },
   {
@@ -27,16 +27,16 @@
    "ok_pct": 99.0,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 0.3,
+   "newest_article_hours": 0.5,
    "status": "ok"
   },
   {
    "name": "Sky Sports",
    "runs": 769,
    "ok_pct": 100.0,
-   "avg_items": 1.1,
+   "avg_items": 1.2,
    "consecutive_failures": 0,
-   "newest_article_hours": 6.7,
+   "newest_article_hours": 6.9,
    "status": "ok"
   },
   {
