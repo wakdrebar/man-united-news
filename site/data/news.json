@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-14T07:45:49.551245+00:00",
+ "updated": "2026-12-14T08:01:06.183457+00:00",
  "articles": [
+  {
+   "title": "Man United news LIVE: Bryan Mbeumo's accusation at teammates as Pochettino confirms transfer talks",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-mbeumo-pochettino-35051119",
+   "source": "Manchester Evening News",
+   "published": "2026-12-14T07:53:05+00:00",
+   "summary": "Manchester United have plunged to a new low after a farcical defeat at Crystal Palace left Mauricio Pochettino's men above the bottom spot only on goal difference",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35051153.ece/ALTERNATES/s98/0_GettyImages-2307013800.jpg",
+   "kind": "live"
+  },
   {
    "title": "Poch insists Man Utd are 'good enough' to stay up despite Palace defeat",
    "url": "https://www.skysports.com/football/news/12040/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat",
@@ -29,21 +38,21 @@
    "kind": "news"
   },
   {
-   "title": "Mauricio Pochettino finally gets Man United opportunity after son pointed out problem",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-palace-35050930",
-   "source": "Manchester Evening News",
-   "published": "2026-12-14T06:00:00+00:00",
-   "summary": "Mauricio Pochettino has struggled to reverse fortunes with Manchester United since taking the reins in November, but has a major opportunity to change things this week",
-   "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35050919.ece/ALTERNATES/s98/0_Crystal-Palace-FC-v-Manchester-United-Premier-League-202627.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Bryan Mbeumo gives awkward interview after shocking Manchester United defeat",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/bryan-mbeumo-gives-awkward-interview-35049791",
    "source": "Manchester Evening News",
    "published": "2026-12-14T06:00:00+00:00",
    "summary": "Man Utd forward Bryan Mbeumo spoke after his side's disappointing 2-1 defeat to Crystal Palace in the Premier League.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35050861.ece/ALTERNATES/s98/2_GettyImages-2309190902.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Mauricio Pochettino finally gets Man United opportunity after son pointed out problem",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-palace-35050930",
+   "source": "Manchester Evening News",
+   "published": "2026-12-14T06:00:00+00:00",
+   "summary": "Mauricio Pochettino has struggled to reverse fortunes with Manchester United since taking the reins in November, but has a major opportunity to change things this week",
+   "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35050919.ece/ALTERNATES/s98/0_Crystal-Palace-FC-v-Manchester-United-Premier-League-202627.jpg",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Man Utd have won an appeal against Leny Yoro's red card at Anfield but the head of the referees' body has stood by the decision.",
    "image": "https://i2-prod.birminghammail.co.uk/incoming/article34961545.ece/ALTERNATES/s98/0_Screenshot-2026-11-24-200445.png",
    "kind": "news"
-  },
-  {
-   "title": "Why was Yoro's red card overturned?",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ck987j3jgndjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-24T19:52:10+00:00",
-   "summary": "Manchester United's Leny Yoro has had the red card he received against Liverpool overturned, but referees' chief Howard Webb has backed the decision to dismiss the defender.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5772/live/fe3dfb40-e83d-11f1-99a1-253766e7ad8b.jpg",
-   "kind": "video"
   }
  ]
 }
