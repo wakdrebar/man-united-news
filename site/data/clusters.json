@@ -1,43 +1,5 @@
 {
- "generated": "2026-12-14T14:01:07.764164+00:00",
+ "generated": "2026-12-14T14:15:53.046563+00:00",
  "min_sources": 3,
- "clusters": [
-  {
-   "id": "ebb1327176",
-   "sources": [
-    "BBC Sport",
-    "Manchester Evening News",
-    "Sky Sports"
-   ],
-   "size": 3,
-   "first": "2026-12-07T14:15:00+00:00",
-   "last": "2026-12-07T15:56:57+00:00",
-   "articles": [
-    {
-     "title": "Pochettino 'disappointed with Premier League' over Yoro injury",
-     "url": "https://www.skysports.com/football/news/12040/13621219/man-utd-boss-mauricio-pochettino-believes-premier-league-handling-of-coventry-delay-to-blame-for-leny-yoro-muscular-injury",
-     "source": "Sky Sports",
-     "published": "2026-12-07T14:15:00+00:00",
-     "summary": "Manchester United boss Mauricio Pochettino has criticised the Premier League for its handling of Saturday's delayed kick-off against Coventry, questioning why his players were not given additional time to prepare after protests disrupted the team's journey to Old Trafford.",
-     "kind": "news"
-    },
-    {
-     "title": "What Leny Yoro told Mauricio Pochettino about injury amid Man United's Premier League complaint",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/what-leny-yoro-told-mauricio-35021976",
-     "source": "Manchester Evening News",
-     "published": "2026-12-07T15:00:03+00:00",
-     "summary": "Manchester United defender Leny Yoro is out for several weeks after picking up the first muscle injury of his career against Coventry.",
-     "kind": "news"
-    },
-    {
-     "title": "Pochettino criticises Premier League over Yoro injury",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-07T15:56:57+00:00",
-     "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-     "kind": "news"
-    }
-   ]
-  }
- ]
+ "clusters": []
 }
