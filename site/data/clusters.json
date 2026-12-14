@@ -1,26 +1,18 @@
 {
- "generated": "2026-12-14T12:45:49.212456+00:00",
+ "generated": "2026-12-14T13:01:05.715616+00:00",
  "min_sources": 3,
  "clusters": [
   {
-   "id": "3b4913bdbe",
+   "id": "ebb1327176",
    "sources": [
     "BBC Sport",
     "Manchester Evening News",
     "Sky Sports"
    ],
-   "size": 4,
-   "first": "2026-12-07T12:50:43+00:00",
+   "size": 3,
+   "first": "2026-12-07T14:15:00+00:00",
    "last": "2026-12-07T15:56:57+00:00",
    "articles": [
-    {
-     "title": "Manchester United complain to Premier League after Leny Yoro injury diagnosis",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-complain-premier-league-35021537",
-     "source": "Manchester Evening News",
-     "published": "2026-12-07T12:50:43+00:00",
-     "summary": "Man Utd centre-back Leny Yoro is set for a spell on the sidelines after picking up a hamstring injury during the win against Coventry.",
-     "kind": "news"
-    },
     {
      "title": "Pochettino 'disappointed with Premier League' over Yoro injury",
      "url": "https://www.skysports.com/football/news/12040/13621219/man-utd-boss-mauricio-pochettino-believes-premier-league-handling-of-coventry-delay-to-blame-for-leny-yoro-muscular-injury",
