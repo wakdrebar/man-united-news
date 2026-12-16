@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-16T15:01:13.741837+00:00",
+ "updated": "2026-12-16T15:16:00.331673+00:00",
  "articles": [
+  {
+   "title": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-transfer-news-35061403",
+   "source": "Manchester Evening News",
+   "published": "2026-12-16T15:09:11+00:00",
+   "summary": "All the latest news from Manchester United throughout the day as talk of a sale continues and preparations are made for the transfer window",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35061410.ece/ALTERNATES/s98/0_GettyImages-2306725421.jpg",
+   "kind": "live"
+  },
   {
    "title": "Arsenal won title despite most injuries in Europe",
    "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
@@ -8,6 +17,15 @@
    "published": "2026-12-16T15:00:09+00:00",
    "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Hall and Robinson among Man Utd January targets but not Balogun",
+   "url": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
+   "source": "Sky Sports",
+   "published": "2026-12-16T14:45:00+00:00",
+   "summary": "Manchester United are targeting either Lewis Hall or Antonee Robinson in January as they look to address their left-back problems, but face a battle to land either player, with Newcastle United and Fulham reluctant to sell, Sky Sports News has been told.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-balogun-hall-robinson_7434677.jpg?20261216143908",
    "kind": "news"
   },
   {
@@ -54,15 +72,6 @@
    "summary": "Man Utd youngster Shea Lacey has impressed supporters and his teammates by delivering promising performances.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35061858.ece/ALTERNATES/s98/1_Screenshot-2026-12-16-092842.png",
    "kind": "news"
-  },
-  {
-   "title": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-transfer-news-35061403",
-   "source": "Manchester Evening News",
-   "published": "2026-12-16T09:49:11+00:00",
-   "summary": "All the latest news from Manchester United throughout the day as talk of a sale continues and preparations are made for the transfer window",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35061410.ece/ALTERNATES/s98/0_GettyImages-2306725421.jpg",
-   "kind": "live"
   },
   {
    "title": "Kai Rooney plan, rising star and Pochettino impact - inside the Manchester United academy",
@@ -4490,15 +4499,6 @@
    "published": "2026-11-26T07:16:11+00:00",
    "summary": "Manchester United were held to a 2-2 draw by Sporting CP in the Champions League on Wednesday evening, with Mauricio Pochettino making players lift weights next to pitch",
    "image": "https://i2-prod.chroniclelive.co.uk/incoming/article34967661.ece/ALTERNATES/s98/0_Sporting-Lisbon-v-Manchester-United-UEFA-Champions-League-Estadio-Jose-Alvalade.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Bruno Fernandes warns Manchester United could be in a relegation battle",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/bruno-fernandes-warns-manchester-united-34966568",
-   "source": "Manchester Evening News",
-   "published": "2026-11-26T06:00:00+00:00",
-   "summary": "Man Utd return to Premier League action on Saturday following their 2-2 draw with Sporting Lisbon in the Champions League.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34967510.ece/ALTERNATES/s98/1_GettyImages-2306889665.jpg",
    "kind": "news"
   }
  ]
