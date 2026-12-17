@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-17T15:15:47.852901+00:00",
+ "updated": "2026-12-17T15:31:01.989500+00:00",
  "articles": [
+  {
+   "title": "Ex-Manchester United star Paul Ince charged with assaulting police officer",
+   "url": "https://www.manchestereveningnews.co.uk/news/uk-news/ex-manchester-united-star-paul-35070582",
+   "source": "Manchester Evening News",
+   "published": "2026-12-17T15:14:28+00:00",
+   "summary": "The former midfielder is accused of drink-driving, failing to provide a specimen, and two counts of assault",
+   "image": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article31957849.ece/ALTERNATES/s98/0_GettyImages-460904327.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man Utd make contact with Al Nassr over defender Simakan",
    "url": "https://www.skysports.com/football/news/12040/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
@@ -74,21 +83,21 @@
    "kind": "live"
   },
   {
-   "title": "Second Manchester United transfer target speaks out as Mauricio Pochettino sent clear message",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-transfer-balde-pochettino-35065064",
-   "source": "Manchester Evening News",
-   "published": "2026-12-17T05:00:00+00:00",
-   "summary": "Manchester United need to add to their squad in the January transfer window if they are to boost their chances of surviving in the Premier League",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35065256.ece/ALTERNATES/s98/0_GettyImages-2309733718.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Manchester United's answer to their injury crisis is finally close to joining the club",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-answer-injury-crisis-35064535",
    "source": "Manchester Evening News",
    "published": "2026-12-17T05:00:00+00:00",
    "summary": "Man Utd have been ravaged by injuries to key players again, an ongoing issue but one that is set to be addressed.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35064724.ece/ALTERNATES/s98/1_GettyImages-2185271675.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Second Manchester United transfer target speaks out as Mauricio Pochettino sent clear message",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-transfer-balde-pochettino-35065064",
+   "source": "Manchester Evening News",
+   "published": "2026-12-17T05:00:00+00:00",
+   "summary": "Manchester United need to add to their squad in the January transfer window if they are to boost their chances of surviving in the Premier League",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35065256.ece/ALTERNATES/s98/0_GettyImages-2309733718.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-27T06:00:00+00:00",
    "summary": "Mauricio Pochettino has been in charge of Manchester United for just over a week and he has crammed plenty in during that time.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34969511.ece/ALTERNATES/s98/0_premium-canvas-1795694841067.png",
-   "kind": "news"
-  },
-  {
-   "title": "'He's not a predictable character' - Working with Manchester United icon Eric Cantona",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/hes-not-predictable-character-working-34959149",
-   "source": "Manchester Evening News",
-   "published": "2026-11-27T05:00:00+00:00",
-   "summary": "Cantona: Flower of Evil, an intimate portrait of the legendary former Man Utd striker, is set to be released in two weeks.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34960434.ece/ALTERNATES/s98/3452_300_OFS_Cantona_Ferguson_1_950224.jpg",
    "kind": "news"
   }
  ]
