@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-17T12:01:08.655000+00:00",
+ "updated": "2026-12-17T12:15:51.248766+00:00",
  "articles": [
+  {
+   "title": "The rise of the Manchester United talent who went to the World Cup - 'Fantastic'",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/rise-manchester-united-talent-who-35052028",
+   "source": "Manchester Evening News",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "Man Utd youngster Tyler Fletcher has made good progress over the last 18 months, stepping up to the first team.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35052163.ece/ALTERNATES/s98/3_GettyImages-2308410792.jpg",
+   "kind": "news"
+  },
   {
    "title": "Manchester United's January transfer window could cripple Mauricio Pochettino's dream",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-january-transfer-window-35067553",
@@ -38,21 +47,21 @@
    "kind": "live"
   },
   {
-   "title": "Second Manchester United transfer target speaks out as Mauricio Pochettino sent clear message",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-transfer-balde-pochettino-35065064",
-   "source": "Manchester Evening News",
-   "published": "2026-12-17T05:00:00+00:00",
-   "summary": "Manchester United need to add to their squad in the January transfer window if they are to boost their chances of surviving in the Premier League",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35065256.ece/ALTERNATES/s98/0_GettyImages-2309733718.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Manchester United's answer to their injury crisis is finally close to joining the club",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-answer-injury-crisis-35064535",
    "source": "Manchester Evening News",
    "published": "2026-12-17T05:00:00+00:00",
    "summary": "Man Utd have been ravaged by injuries to key players again, an ongoing issue but one that is set to be addressed.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35064724.ece/ALTERNATES/s98/1_GettyImages-2185271675.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Second Manchester United transfer target speaks out as Mauricio Pochettino sent clear message",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-transfer-balde-pochettino-35065064",
+   "source": "Manchester Evening News",
+   "published": "2026-12-17T05:00:00+00:00",
+   "summary": "Manchester United need to add to their squad in the January transfer window if they are to boost their chances of surviving in the Premier League",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35065256.ece/ALTERNATES/s98/0_GettyImages-2309733718.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-26T13:14:12+00:00",
    "summary": "Leny Yoro was sent off against Liverpool at the weekend for denying a goalscoring opportunity, but will not have to serve a one-match ban against Brentford on Saturday",
    "image": "https://i2-prod.chroniclelive.co.uk/incoming/article34969937.ece/ALTERNATES/s98/0_Leny-Yoro-file-photo.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Man United Premier League winner admits addiction as wife says 'I thought he was gone'",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-premier-league-winner-34969658",
-   "source": "Manchester Evening News",
-   "published": "2026-11-26T12:35:25+00:00",
-   "summary": "Former Manchester United midfielder Darron Gibson broke down in tears as his wife Danielle recalled the moment she feared he had died during the worst part of his addiction to sleeping pills",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/football-news/article34969657.ece/ALTERNATES/s98/0_darron-gibson.jpg",
    "kind": "news"
   }
  ]
