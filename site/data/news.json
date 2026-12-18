@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-18T08:15:44.946834+00:00",
+ "updated": "2026-12-18T08:31:01.171467+00:00",
  "articles": [
+  {
+   "title": "Man Utd fan tackles relegation dilemma",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c6lym3k4xvjeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-18T08:26:43+00:00",
+   "summary": "Man Utd fan Jay Motty fears the Glazers could still end up staying even if the club are relegated.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e441/live/87757fd0-f876-11f1-8195-9b194497d3ab.jpg",
+   "kind": "video"
+  },
   {
    "title": "'Bring on relegation' - why some Man Utd fans want the drop",
    "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
@@ -8,6 +17,15 @@
    "published": "2026-12-18T08:13:49+00:00",
    "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Man United on red alert as striker wanted by Ruben Amorim drops bombshell statement",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-amorim-real-madrid-35072779",
+   "source": "Manchester Evening News",
+   "published": "2026-12-18T08:08:51+00:00",
+   "summary": "Manchester United have been put on notice as a forward once wanted by ex-manager Ruben Amorim has declared he wishes to leave his current side",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35072781.ece/ALTERNATES/s98/0_GettyImages-2292491014.jpg",
    "kind": "news"
   },
   {
@@ -4481,24 +4499,6 @@
    "published": "2026-11-28T04:00:00+00:00",
    "summary": "Man United are looking for their first Premier League win since August today as they face Brentford at Old Trafford.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34975184.ece/ALTERNATES/s98/0_GettyImages-2307014827.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Papers: Man Utd in running for Paz, but Champions League key",
-   "url": "https://www.skysports.com/football/news/12040/13617280/manchester-united-transfer-news-red-devils-still-in-running-for-comos-nico-paz-paper-talk",
-   "source": "Sky Sports",
-   "published": "2026-11-27T23:00:00+00:00",
-   "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "kind": "news"
-  },
-  {
-   "title": "Forgotten Man United star called up to first-team training by Mauricio Pochettino",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/forgotten-man-united-star-called-34979387",
-   "source": "Manchester Evening News",
-   "published": "2026-11-27T21:49:09+00:00",
-   "summary": "Mauricio Pochettino will make his home debut from the Old Trafford dugout when Manchester United play Brentford this weekend",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34961588.ece/ALTERNATES/s98/0_GettyImages-2306633854.jpg",
    "kind": "news"
   }
  ]
