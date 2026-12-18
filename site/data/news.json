@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:15:53.017408+00:00",
+ "updated": "2026-12-18T11:31:21.172609+00:00",
  "articles": [
   {
    "title": "Manchester United issue team news update as Mauricio Pochettino drops Shea Lacey hint",
@@ -35,6 +35,15 @@
    "published": "2026-12-18T10:51:23+00:00",
    "summary": "Manchester United appear to have found a viable replacement for Jason Wilcox and the seasoned sporting director has a telling track record",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35073597.ece/ALTERNATES/s98/0_GettyImages-2303001370.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-chat-marcus-35072679",
+   "source": "Manchester Evening News",
+   "published": "2026-12-18T10:15:00+00:00",
+   "summary": "Man Utd boss Mauricio Pochettino spoke to Marcus Rashford this week after the forward went out in London on Sunday night.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35073517.ece/ALTERNATES/s98/1_GettyImages-2309803273.jpg",
    "kind": "news"
   },
   {
@@ -245,21 +254,21 @@
    "kind": "news"
   },
   {
-   "title": "Second Manchester United transfer target speaks out as Mauricio Pochettino sent clear message",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-transfer-balde-pochettino-35065064",
-   "source": "Manchester Evening News",
-   "published": "2026-12-17T05:00:00+00:00",
-   "summary": "Manchester United need to add to their squad in the January transfer window if they are to boost their chances of surviving in the Premier League",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35065256.ece/ALTERNATES/s98/0_GettyImages-2309733718.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Manchester United's answer to their injury crisis is finally close to joining the club",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-answer-injury-crisis-35064535",
    "source": "Manchester Evening News",
    "published": "2026-12-17T05:00:00+00:00",
    "summary": "Man Utd have been ravaged by injuries to key players again, an ongoing issue but one that is set to be addressed.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35064724.ece/ALTERNATES/s98/1_GettyImages-2185271675.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Second Manchester United transfer target speaks out as Mauricio Pochettino sent clear message",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-transfer-balde-pochettino-35065064",
+   "source": "Manchester Evening News",
+   "published": "2026-12-17T05:00:00+00:00",
+   "summary": "Manchester United need to add to their squad in the January transfer window if they are to boost their chances of surviving in the Premier League",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35065256.ece/ALTERNATES/s98/0_GettyImages-2309733718.jpg",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "",
    "image": "https://e2.365dm.com/26/11/1920x1080/skysports-bruno-fernandes-man-utd_7418835.jpg?20261128165326",
    "kind": "live"
-  },
-  {
-   "title": "Man Utd trigger Fernandes' one-year contract extension",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-28T10:28:36+00:00",
-   "summary": "Manchester United activate an option on captain Bruno Fernandes' contract, extending it until 2028.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b71f/live/40130840-ea6d-11f1-a094-5fdc692f3e33.jpg",
-   "kind": "news"
   }
  ]
 }
