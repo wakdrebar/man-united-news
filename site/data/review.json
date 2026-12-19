@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T15:45:51.777948+00:00",
+ "generated": "2026-12-19T16:01:05.574942+00:00",
  "window_days": 7,
  "runs": 693,
- "since": "2026-12-12T16:01:03.700065+00:00",
- "last_run": "2026-12-19T15:45:51.657916+00:00",
+ "since": "2026-12-12T16:04:18.503895+00:00",
+ "last_run": "2026-12-19T16:01:05.426361+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
   "median": 15.0,
   "max": 15.7,
-  "runs_per_day": 99.1
+  "runs_per_day": 99.0
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 27.0,
+   "newest_article_hours": 27.3,
    "status": "ok"
   },
   {
@@ -27,7 +27,7 @@
    "ok_pct": 99.4,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 0.3,
+   "newest_article_hours": 0.5,
    "status": "ok"
   },
   {
@@ -36,8 +36,8 @@
    "ok_pct": 100.0,
    "avg_items": 1.7,
    "consecutive_failures": 0,
-   "newest_article_hours": 16.5,
-   "status": "ok"
+   "newest_article_hours": 16.7,
+   "status": "warn"
   },
   {
    "name": "The Guardian",
@@ -75,6 +75,10 @@
   }
  },
  "issues": [
+  {
+   "level": "warn",
+   "msg": "Sky Sports: fetched OK but returned 0 items in the last 5 runs (feed format change or filter too strict?)."
+  },
   {
    "level": "warn",
    "msg": "The Guardian: failing for the last 693 runs."
