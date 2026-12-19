@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-19T17:31:03.495706+00:00",
+ "updated": "2026-12-19T17:45:50.785030+00:00",
  "articles": [
+  {
+   "title": "Matheus Cunha makes 'I can't look you in the eye' admission with Man United update",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-matheus-cunha-arsenal-35079818",
+   "source": "Manchester Evening News",
+   "published": "2026-12-19T17:43:48+00:00",
+   "summary": "Matheus Cunha has given a brutally honest interview ahead of Manchester United's trip to Arsenal",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35079851.ece/ALTERNATES/s98/0_GettyImages-2303769655-1.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man United news LIVE: Sir Jim Ratcliffe breaks promise as Mauricio Pochettino in transfer vow",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-arsenal-news-live-35072705",
@@ -11,21 +20,21 @@
    "kind": "live"
   },
   {
-   "title": "Academy hope, Cunha role, Simakan deal - Manchester United questions answered",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/academy-hope-cunha-role-simakan-35076108",
-   "source": "Manchester Evening News",
-   "published": "2026-12-19T12:00:00+00:00",
-   "summary": "Man Utd face a crucial three games in their season ahead of the January transfer window opening and they could be bottom of the league on Christmas Day.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35076328.ece/ALTERNATES/s98/1_premium-canvas-1797608866205.png",
-   "kind": "news"
-  },
-  {
    "title": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-convinced-manchester-united-35076742",
    "source": "Manchester Evening News",
    "published": "2026-12-19T12:00:00+00:00",
    "summary": "Mauricio Pochettino has had his first free week as Man Utd head coach ahead of Sunday's Premier League trip to Arsenal.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35076751.ece/ALTERNATES/s98/1_GettyImages-2310496637.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Academy hope, Cunha role, Simakan deal - Manchester United questions answered",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/academy-hope-cunha-role-simakan-35076108",
+   "source": "Manchester Evening News",
+   "published": "2026-12-19T12:00:00+00:00",
+   "summary": "Man Utd face a crucial three games in their season ahead of the January transfer window opening and they could be bottom of the league on Christmas Day.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35076328.ece/ALTERNATES/s98/1_premium-canvas-1797608866205.png",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-28T17:49:50+00:00",
    "summary": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e04/live/15310b10-eb51-11f1-99a1-253766e7ad8b.jpg",
-   "kind": "video"
-  },
-  {
-   "title": "'Oh my goodness!' How Final Score reacted to Man Utd thrashing",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cwjd711krpero?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-28T17:48:07+00:00",
-   "summary": "Manchester United 0-4 Brentford: How Final Score reacted to Old Trafford thrashing",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9789/live/b582b0d0-eb53-11f1-a094-5fdc692f3e33.jpg",
    "kind": "video"
   }
  ]
