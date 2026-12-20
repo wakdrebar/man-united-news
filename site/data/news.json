@@ -1,14 +1,23 @@
 {
- "updated": "2026-12-20T15:01:04.927186+00:00",
+ "updated": "2026-12-20T15:15:51.880007+00:00",
  "articles": [
   {
-   "title": "Arsenal vs Manchester United LIVE team news as Reds try to avoid going bottom of Premier League",
+   "title": "Arsenal vs Manchester United LIVE team news as squad arrives with one star back",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/arsenal-vs-manchester-united-live-35073221",
    "source": "Manchester Evening News",
-   "published": "2026-12-20T14:51:52+00:00",
+   "published": "2026-12-20T15:05:11+00:00",
    "summary": "Man United face the daunting prospect of a trip to champions Arsenal this afternoon as they look to boost their Premier League survival chances.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35081638.ece/ALTERNATES/s98/0_Untitled.jpg",
    "kind": "live"
+  },
+  {
+   "title": "Marcus Rashford 'returns for Man United' as Mauricio Pochettino makes Arsenal changes",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/marcus-rashford-manchester-united-arsenal-35081922",
+   "source": "Manchester Evening News",
+   "published": "2026-12-20T14:39:26+00:00",
+   "summary": "Manchester United travel to Arsenal this afternoon aiming to avoid finishing the day bottom of the Premier League table",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35082023.ece/ALTERNATES/s98/0_GettyImages-2309803278.jpg",
+   "kind": "news"
   },
   {
    "title": "It's top vs bottom! Arsenal vs Man Utd team news LIVE!",
@@ -47,21 +56,21 @@
    "kind": "news"
   },
   {
-   "title": "How Manchester United should line up vs Arsenal as key man returns",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35072879",
-   "source": "Manchester Evening News",
-   "published": "2026-12-20T06:00:00+00:00",
-   "summary": "Man United play Arsenal in the Premier League today as they look to avoid being bottom of the table at Christmas.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35072885.ece/ALTERNATES/s98/0_GettyImages-2309723949.jpg",
-   "kind": "news"
-  },
-  {
    "title": "I joined Man United from Arsenal after they lied - but I do have one regret about transfer",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-arsenal-transfer-news-35077705",
    "source": "Manchester Evening News",
    "published": "2026-12-20T06:00:00+00:00",
    "summary": "Manchester United travel to north London to play Arsenal on Sunday, with one man who played for both clubs expected to have a close eye on the Premier League clash",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35077710.ece/ALTERNATES/s98/1_GettyImages-525991716.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "How Manchester United should line up vs Arsenal as key man returns",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35072879",
+   "source": "Manchester Evening News",
+   "published": "2026-12-20T06:00:00+00:00",
+   "summary": "Man United play Arsenal in the Premier League today as they look to avoid being bottom of the table at Christmas.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35072885.ece/ALTERNATES/s98/0_GettyImages-2309723949.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-11-29T06:00:00+00:00",
    "summary": "Youri Tielemans spoke after Man Utd's heavy defeat to Brentford in the Premier League on Saturday.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34981131.ece/ALTERNATES/s98/1_GettyImages-2306721931.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Manchester United have an unexpected problem with £18.2million signing",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-unexpected-problem-182million-34980296",
-   "source": "Manchester Evening News",
-   "published": "2026-11-29T05:00:00+00:00",
-   "summary": "Man Utd lost 4-0 to Brentford in the Premier League on Saturday, a result that extends Mauricio Pochettino's wait for a first win.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34980855.ece/ALTERNATES/s98/1_GettyImages-2307248575.jpg",
    "kind": "news"
   }
  ]
