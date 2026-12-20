@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-20T22:15:51.745451+00:00",
+ "generated": "2026-12-20T22:31:02.221846+00:00",
  "window_days": 7,
  "runs": 690,
- "since": "2026-12-13T22:30:58.895691+00:00",
- "last_run": "2026-12-20T22:15:51.622546+00:00",
+ "since": "2026-12-13T22:45:45.232905+00:00",
+ "last_run": "2026-12-20T22:31:02.099239+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
@@ -18,7 +18,7 @@
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 1.2,
+   "newest_article_hours": 1.4,
    "status": "ok"
   },
   {
@@ -27,7 +27,7 @@
    "ok_pct": 99.4,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 1.1,
+   "newest_article_hours": 0.4,
    "status": "ok"
   },
   {
@@ -36,7 +36,7 @@
    "ok_pct": 100.0,
    "avg_items": 1.9,
    "consecutive_failures": 0,
-   "newest_article_hours": 2.1,
+   "newest_article_hours": 2.4,
    "status": "ok"
   },
   {
@@ -50,7 +50,7 @@
   }
  ],
  "new_per_day": {
-  "2026-12-13": 7,
+  "2026-12-13": 4,
   "2026-12-14": 26,
   "2026-12-15": 17,
   "2026-12-16": 18,
@@ -62,10 +62,10 @@
  "articles": {
   "total": 500,
   "by_kind": {
+   "live": 30,
    "poll": 4,
    "news": 399,
    "video": 64,
-   "live": 30,
    "gallery": 3
   },
   "by_source": {
