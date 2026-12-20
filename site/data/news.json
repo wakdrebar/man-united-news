@@ -1,14 +1,32 @@
 {
- "updated": "2026-12-20T17:31:21.403391+00:00",
+ "updated": "2026-12-20T17:45:51.320814+00:00",
  "articles": [
   {
-   "title": "Arsenal vs Manchester United LIVE - Fernandes scores after Hincapie and Tzolis",
+   "title": "Roy Keane and Ian Wright in blistering row live on air during Arsenal vs Man United",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-arsenal-penalty-keane-35082463",
+   "source": "Manchester Evening News",
+   "published": "2026-12-20T17:37:41+00:00",
+   "summary": "The pair clashed in the Sky Sports studio",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35082446.ece/ALTERNATES/s98/0_keane1.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Arsenal vs Manchester United LIVE - Fernandes scores penalty after Hincapie and Tzolis goals",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/arsenal-vs-manchester-united-live-35073221",
    "source": "Manchester Evening News",
-   "published": "2026-12-20T17:19:17+00:00",
+   "published": "2026-12-20T17:27:19+00:00",
    "summary": "Man United are facing champions Arsenal and we'll have live updates from the Emirates.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35082401.ece/ALTERNATES/s98/0_GettyImages-2310871420.jpg",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35082430.ece/ALTERNATES/s98/0_GettyImages-2310185417.jpg",
    "kind": "live"
+  },
+  {
+   "title": "Fernandes pulls one back from the spot! But how soft was the pen?",
+   "url": "https://www.skysports.com/watch/video/13626216/goal-b-fernandes-pen-arsenal-2-1-manchester-utd",
+   "source": "Sky Sports",
+   "published": "2026-12-20T17:22:00+00:00",
+   "summary": "Bruno Fernandes pulls one back for Manchester United against Arsenal from the spot! But how soft was the penalty?",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-arsenal_7438637.jpg?20261220173130",
+   "kind": "video"
   },
   {
    "title": "Hincapie diving header puts Arsenal two up vs Man Utd",
@@ -56,7 +74,7 @@
    "kind": "news"
   },
   {
-   "title": "Fernandes' penalty gives Man Utd lifeline at Arsenal LIVE! & highlights",
+   "title": "Man Utd strike back again in five-goal thriller vs Arsenal LIVE! & highlights",
    "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/live/559594",
    "source": "Sky Sports",
    "published": "2026-12-20T14:30:00+00:00",
@@ -4481,24 +4499,6 @@
    "published": "2026-11-29T15:10:31+00:00",
    "summary": "The protest came as players were enjoying a day off",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34982942.ece/ALTERNATES/s98/1_JRP_MEN_291126_united_005JPG.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Police at Man Utd training ground over fan protest",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-29T14:59:24+00:00",
-   "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c7d/live/400cefd0-ec04-11f1-869f-09f725991889.png",
-   "kind": "news"
-  },
-  {
-   "title": "Unseen footage shows Man United stars reacting to Mauricio Pochettino's 'embarrassing' demand",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-brentford-34982696",
-   "source": "Manchester Evening News",
-   "published": "2026-11-29T13:50:30+00:00",
-   "summary": "Manchester United were on the receiving end of a 4-0 thrashing at the hands of Brentford on Saturday afternoon, with Mauricio Pochettino livid in the aftermath",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34982803.ece/ALTERNATES/s98/1_poche.jpg",
    "kind": "news"
   }
  ]
