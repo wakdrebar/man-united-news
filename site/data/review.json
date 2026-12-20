@@ -1,50 +1,50 @@
 {
- "generated": "2026-12-20T16:31:06.163317+00:00",
+ "generated": "2026-12-20T17:01:05.304209+00:00",
  "window_days": 7,
- "runs": 692,
- "since": "2026-12-13T16:45:55.188983+00:00",
- "last_run": "2026-12-20T16:31:06.004989+00:00",
+ "runs": 691,
+ "since": "2026-12-13T17:15:46.481756+00:00",
+ "last_run": "2026-12-20T17:01:05.185708+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
   "median": 15.0,
-  "max": 29.9,
-  "runs_per_day": 99.0
+  "max": 30.0,
+  "runs_per_day": 98.9
  },
  "sources": [
   {
    "name": "BBC Sport",
-   "runs": 692,
+   "runs": 691,
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 9.9,
+   "newest_article_hours": 10.4,
    "status": "ok"
   },
   {
    "name": "Manchester Evening News",
-   "runs": 692,
+   "runs": 691,
    "ok_pct": 99.4,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 0.1,
+   "newest_article_hours": 0.2,
    "status": "ok"
   },
   {
    "name": "Sky Sports",
-   "runs": 692,
+   "runs": 691,
    "ok_pct": 100.0,
    "avg_items": 1.8,
    "consecutive_failures": 0,
-   "newest_article_hours": 2.0,
+   "newest_article_hours": 0.3,
    "status": "ok"
   },
   {
    "name": "The Guardian",
-   "runs": 692,
+   "runs": 691,
    "ok_pct": 0.0,
    "avg_items": 0,
-   "consecutive_failures": 692,
+   "consecutive_failures": 691,
    "newest_article_hours": null,
    "status": "warn"
   }
@@ -57,27 +57,27 @@
   "2026-12-17": 17,
   "2026-12-18": 23,
   "2026-12-19": 9,
-  "2026-12-20": 11
+  "2026-12-20": 12
  },
  "articles": {
   "total": 500,
   "by_kind": {
    "live": 31,
-   "news": 405,
-   "video": 58,
+   "video": 59,
+   "news": 404,
    "poll": 3,
    "gallery": 3
   },
   "by_source": {
-   "Manchester Evening News": 322,
-   "Sky Sports": 87,
+   "Manchester Evening News": 321,
+   "Sky Sports": 88,
    "BBC Sport": 91
   }
  },
  "issues": [
   {
    "level": "warn",
-   "msg": "The Guardian: failing for the last 692 runs."
+   "msg": "The Guardian: failing for the last 691 runs."
   },
   {
    "level": "warn",
