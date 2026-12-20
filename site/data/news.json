@@ -1,23 +1,41 @@
 {
- "updated": "2026-12-20T17:45:51.320814+00:00",
+ "updated": "2026-12-20T18:01:01.244097+00:00",
  "articles": [
+  {
+   "title": "Arsenal vs Manchester United LIVE - Fernandes scores again after Havertz, Hincapie and Tzolis goals",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/arsenal-vs-manchester-united-live-35073221",
+   "source": "Manchester Evening News",
+   "published": "2026-12-20T17:55:33+00:00",
+   "summary": "Man United are facing champions Arsenal and we'll have live updates from the Emirates.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35082527.ece/ALTERNATES/s98/0_GettyImages-2310877730.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "Bruno silences the Emirates with his second goal of the game",
+   "url": "https://www.skysports.com/watch/video/13626229/goal-b-fernandes-52-arsenal-3-2-manchester-utd",
+   "source": "Sky Sports",
+   "published": "2026-12-20T17:47:00+00:00",
+   "summary": "Bruno Fernandes silences the Emirates with his second goal of the game in Arsenal vs Manchester United.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-bruno-man-utd_7438655.jpg?20261220174542",
+   "kind": "video"
+  },
+  {
+   "title": "Havertz finally scores against Man Utd in mad start to second half",
+   "url": "https://www.skysports.com/watch/video/13626225/goal-k-havertz-49-arsenal-3-1-manchester-utd",
+   "source": "Sky Sports",
+   "published": "2026-12-20T17:42:00+00:00",
+   "summary": "Kai Havertz finally gets his first goal against Manchester United.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-arsenal_7438654.jpg?20261220174444",
+   "kind": "video"
+  },
   {
    "title": "Roy Keane and Ian Wright in blistering row live on air during Arsenal vs Man United",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-arsenal-penalty-keane-35082463",
    "source": "Manchester Evening News",
    "published": "2026-12-20T17:37:41+00:00",
    "summary": "The pair clashed in the Sky Sports studio",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35082446.ece/ALTERNATES/s98/0_keane1.jpg",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35082446.ece/ALTERNATES/s98/1_keane1.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Arsenal vs Manchester United LIVE - Fernandes scores penalty after Hincapie and Tzolis goals",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/arsenal-vs-manchester-united-live-35073221",
-   "source": "Manchester Evening News",
-   "published": "2026-12-20T17:27:19+00:00",
-   "summary": "Man United are facing champions Arsenal and we'll have live updates from the Emirates.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35082430.ece/ALTERNATES/s98/0_GettyImages-2310185417.jpg",
-   "kind": "live"
   },
   {
    "title": "Fernandes pulls one back from the spot! But how soft was the pen?",
@@ -79,7 +97,7 @@
    "source": "Sky Sports",
    "published": "2026-12-20T14:30:00+00:00",
    "summary": "",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-piero-hincapie-arsenal_7438604.jpg?20261220171038",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7438661.jpg?20261220174841",
    "kind": "live"
   },
   {
@@ -4481,24 +4499,6 @@
    "published": "2026-11-30T06:00:00+00:00",
    "summary": "Manchester United will look to bounce back from defeat to Brentford with Mauricio Pochettino hoping for a better outing against Newcastle",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34983974.ece/ALTERNATES/s98/0_GettyImages-2307296112.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Manchester United incident RECAP as police at Carrington training centre after fans protest - updates",
-   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-incident-live-carrington-34982785",
-   "source": "Manchester Evening News",
-   "published": "2026-11-29T15:38:37+00:00",
-   "summary": "Officers have blocked the entrance",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34982885.ece/ALTERNATES/s98/0_WhatsApp-Image-2026-11-29-at-140806jpeg.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Police descend on Manchester United training ground as protest gathers outside Carrington complex",
-   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-manchester-united-training-34983037",
-   "source": "Manchester Evening News",
-   "published": "2026-11-29T15:10:31+00:00",
-   "summary": "The protest came as players were enjoying a day off",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34982942.ece/ALTERNATES/s98/1_JRP_MEN_291126_united_005JPG.jpg",
    "kind": "news"
   }
  ]
