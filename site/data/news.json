@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-20T21:01:04.850115+00:00",
+ "updated": "2026-12-20T21:15:51.588517+00:00",
  "articles": [
+  {
+   "title": "POLL: Do you agree with Bruno Fernandes that Manchester United definitely won't get relegated?",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-you-agree-bruno-fernandes-35082836",
+   "source": "Manchester Evening News",
+   "published": "2026-12-20T21:07:19+00:00",
+   "summary": "Man United suffered their latest defeat at Arsenal on Sunday and will be bottom of the Premier League table at Christmas",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35082827.ece/ALTERNATES/s98/0_GettyImages-2310889189.jpg",
+   "kind": "poll"
+  },
+  {
+   "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-20T21:04:39+00:00",
+   "summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
+   "kind": "news"
+  },
   {
    "title": "Mikel Arteta makes Manchester United prediction after defeat at Arsenal",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/mikel-arteta-makes-manchester-united-35081762",
@@ -353,21 +371,21 @@
    "kind": "news"
   },
   {
-   "title": "Transfer budget, new staff member and pre-season plans - Manchester United Notebook",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-budget-new-staff-member-35075701",
-   "source": "Manchester Evening News",
-   "published": "2026-12-19T05:00:00+00:00",
-   "summary": "Man Utd have three games left before the January transfer window and could find themselves bottom of the league on Christmas Day.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35075901.ece/ALTERNATES/s98/1_premium-canvas-1797606254366.png",
-   "kind": "news"
-  },
-  {
    "title": "Manchester United given 5 green lights for January transfer targets worth £159million",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-january-transfer-news-35070338",
    "source": "Manchester Evening News",
    "published": "2026-12-19T05:00:00+00:00",
    "summary": "Mauricio Pochettino looks set to have a hectic January, following a poor start to life as the head coach of Manchester United",
    "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35070688.ece/ALTERNATES/s98/0_Deportivo-Alaves-v-RCD-Espanyol-de-Barcelona-LaLiga-EA-Sports-202627.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Transfer budget, new staff member and pre-season plans - Manchester United Notebook",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-budget-new-staff-member-35075701",
+   "source": "Manchester Evening News",
+   "published": "2026-12-19T05:00:00+00:00",
+   "summary": "Man Utd have three games left before the January transfer window and could find themselves bottom of the league on Christmas Day.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35075901.ece/ALTERNATES/s98/1_premium-canvas-1797606254366.png",
    "kind": "news"
   },
   {
@@ -4482,24 +4500,6 @@
    "summary": "Manchester United boss Mauricio Pochettino has defended his decision to send his players on a lap around the pitch after their defeat against Brentford.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e89a/live/a62a89a0-ecd9-11f1-a094-5fdc692f3e33.jpg",
    "kind": "video"
-  },
-  {
-   "title": "Noussair Mazraoui truth after swift Manchester United exit",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/noussair-mazraoui-truth-after-swift-34986505",
-   "source": "Manchester Evening News",
-   "published": "2026-11-30T16:00:00+00:00",
-   "summary": "Noussair Mazraoui left Old Trafford during the second half on Saturday as Man Utd crashed to a 4-0 defeat against Brentford.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34987359.ece/ALTERNATES/s98/0_GettyImages-2306183958.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Every word Mauricio Pochettino said in press conference ahead of Man United vs Newcastle",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-press-conference-live-34986700",
-   "source": "Manchester Evening News",
-   "published": "2026-11-30T15:53:05+00:00",
-   "summary": "Mauricio Pochettino spoke to the media ahead of Man Utd's game against Newcastle in the Premier League.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article34986733.ece/ALTERNATES/s98/2_GettyImages-2307134179.jpg",
-   "kind": "live"
   }
  ]
 }
