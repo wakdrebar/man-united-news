@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-21T18:45:52.175478+00:00",
+ "generated": "2026-12-21T19:01:22.757787+00:00",
  "window_days": 7,
  "runs": 690,
- "since": "2026-12-14T19:01:15.405382+00:00",
- "last_run": "2026-12-21T18:45:52.072238+00:00",
+ "since": "2026-12-14T19:16:02.868301+00:00",
+ "last_run": "2026-12-21T19:01:22.599460+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
@@ -18,7 +18,7 @@
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 0.9,
+   "newest_article_hours": 1.1,
    "status": "ok"
   },
   {
@@ -27,7 +27,7 @@
    "ok_pct": 99.4,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 3.2,
+   "newest_article_hours": 0.1,
    "status": "ok"
   },
   {
@@ -36,7 +36,7 @@
    "ok_pct": 100.0,
    "avg_items": 1.8,
    "consecutive_failures": 0,
-   "newest_article_hours": 4.8,
+   "newest_article_hours": 5.0,
    "status": "ok"
   },
   {
@@ -57,20 +57,20 @@
   "2026-12-18": 23,
   "2026-12-19": 9,
   "2026-12-20": 37,
-  "2026-12-21": 21
+  "2026-12-21": 22
  },
  "articles": {
   "total": 500,
   "by_kind": {
+   "news": 391,
    "video": 71,
    "live": 31,
-   "news": 391,
    "poll": 4,
    "gallery": 3
   },
   "by_source": {
-   "BBC Sport": 97,
-   "Manchester Evening News": 311,
+   "Manchester Evening News": 312,
+   "BBC Sport": 96,
    "Sky Sports": 92
   }
  },
