@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-21T15:31:00.252335+00:00",
+ "updated": "2026-12-21T15:46:14.802361+00:00",
  "articles": [
+  {
+   "title": "Man United transfer news LIVE: Watkins latest, Thiago 'contact made', trio put up for sale",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-transfers-pochettino-35083216",
+   "source": "Manchester Evening News",
+   "published": "2026-12-21T15:36:01+00:00",
+   "summary": "All the latest Manchester United news",
+   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35083235.ece/ALTERNATES/s98/0_Arsenal-v-Manchester-United-Football-Premier-League-Emirates-Stadium-London-UK-20-Dec-2026.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "History shows what Man United should do to save their season - it's not what you might expect",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/history-shows-what-man-united-35085125",
+   "source": "Manchester Evening News",
+   "published": "2026-12-21T15:31:50+00:00",
+   "summary": "Manchester United will be bottom of the Premier League at Christmas and seeking to become just the fifth team to stay up from that position.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35086129.ece/ALTERNATES/s98/0_GettyImages-1252171374.jpg",
+   "kind": "news"
+  },
   {
    "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
@@ -9,15 +27,6 @@
    "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Man United transfer news LIVE: Watkins latest, Thiago 'contact made', 3 put up for sale",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-transfers-pochettino-35083216",
-   "source": "Manchester Evening News",
-   "published": "2026-12-21T14:06:39+00:00",
-   "summary": "All the latest Manchester United news",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35083235.ece/ALTERNATES/s98/0_Arsenal-v-Manchester-United-Football-Premier-League-Emirates-Stadium-London-UK-20-Dec-2026.jpg",
-   "kind": "live"
   },
   {
    "title": "Man Utd's most significant transfer window ever - but can they spend?",
@@ -461,21 +470,21 @@
    "kind": "news"
   },
   {
-   "title": "I joined Man United from Arsenal after they lied - but I do have one regret about transfer",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-arsenal-transfer-news-35077705",
-   "source": "Manchester Evening News",
-   "published": "2026-12-20T06:00:00+00:00",
-   "summary": "Manchester United travel to north London to play Arsenal on Sunday, with one man who played for both clubs expected to have a close eye on the Premier League clash",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35077710.ece/ALTERNATES/s98/1_GettyImages-525991716.jpg",
-   "kind": "news"
-  },
-  {
    "title": "How Manchester United should line up vs Arsenal as key man returns",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35072879",
    "source": "Manchester Evening News",
    "published": "2026-12-20T06:00:00+00:00",
    "summary": "Man United play Arsenal in the Premier League today as they look to avoid being bottom of the table at Christmas.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35072885.ece/ALTERNATES/s98/0_GettyImages-2309723949.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "I joined Man United from Arsenal after they lied - but I do have one regret about transfer",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-arsenal-transfer-news-35077705",
+   "source": "Manchester Evening News",
+   "published": "2026-12-20T06:00:00+00:00",
+   "summary": "Manchester United travel to north London to play Arsenal on Sunday, with one man who played for both clubs expected to have a close eye on the Premier League clash",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35077710.ece/ALTERNATES/s98/1_GettyImages-525991716.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-12-01T15:55:59+00:00",
    "summary": "Director of football Jason Wilcox has left his role at Man Utd as part of a wider review into performance at the club.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34992003.ece/ALTERNATES/s98/1_GettyImages-2231621205.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Jason Wilcox was overpromoted and underqualified for Manchester United job",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/jason-wilcox-overpromoted-underqualified-manchester-34991431",
-   "source": "Manchester Evening News",
-   "published": "2026-12-01T15:09:23+00:00",
-   "summary": "Director of football Jason Wilcox has left Man Utd as a disastrous stint in charge of affairs at Old Trafford.",
-   "image": "https://i2-prod.football.london/incoming/article34865283.ece/ALTERNATES/s98/0_SOCCER_Man_Utd_12551350JPG.jpg",
    "kind": "news"
   }
  ]
