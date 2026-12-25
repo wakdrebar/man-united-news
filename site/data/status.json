@@ -1,5 +1,5 @@
 {
- "run": "2026-12-25T17:46:02.892326+00:00",
+ "run": "2026-12-25T18:01:06.266091+00:00",
  "new": 0,
  "sources": [
   {
@@ -14,8 +14,8 @@
   },
   {
    "source": "Manchester Evening News",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.manchestereveningnews.co.uk/all-about/manchester-united-fc?service=rss"
+   "ok": true,
+   "items": 25
   },
   {
    "source": "Sky Sports",
