@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-25T10:31:00.949476+00:00",
+ "generated": "2026-12-25T10:45:50.040281+00:00",
  "window_days": 7,
  "runs": 695,
- "since": "2026-12-18T10:31:02.043958+00:00",
- "last_run": "2026-12-25T10:31:00.825517+00:00",
+ "since": "2026-12-18T10:45:52.338770+00:00",
+ "last_run": "2026-12-25T10:45:49.901310+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
@@ -18,7 +18,7 @@
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 20.6,
+   "newest_article_hours": 20.8,
    "status": "ok"
   },
   {
@@ -27,7 +27,7 @@
    "ok_pct": 99.7,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 0.5,
+   "newest_article_hours": 0.8,
    "status": "ok"
   },
   {
@@ -36,7 +36,7 @@
    "ok_pct": 100.0,
    "avg_items": 1.8,
    "consecutive_failures": 0,
-   "newest_article_hours": 21.0,
+   "newest_article_hours": 21.3,
    "status": "warn"
   },
   {
@@ -77,7 +77,7 @@
  "issues": [
   {
    "level": "warn",
-   "msg": "Sky Sports: fetched OK but returned 0 items in the last 11 runs (feed format change or filter too strict?)."
+   "msg": "Sky Sports: fetched OK but returned 0 items in the last 12 runs (feed format change or filter too strict?)."
   },
   {
    "level": "warn",
