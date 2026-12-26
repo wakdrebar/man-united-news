@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-26T14:01:01.524446+00:00",
+ "updated": "2026-12-26T14:16:04.619260+00:00",
  "articles": [
+  {
+   "title": "Manchester United suffer double injury blow as update issued on five players",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-suffer-double-injury-35105585",
+   "source": "Manchester Evening News",
+   "published": "2026-12-26T14:09:00+00:00",
+   "summary": "Man Utd face Nottingham Forest at Old Trafford on Sunday in a game that is absolutely vital to their attempt to climb out of the Premier League relegation zone.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35106589.ece/ALTERNATES/s98/1_GettyImages-2307039443.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man United get new transfer green light as Jean-Philippe Mateta defies manager",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-jean-philippe-mateta-35106507",
@@ -38,21 +47,21 @@
    "kind": "news"
   },
   {
-   "title": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-dodged-transfer-bullet-35099851",
-   "source": "Manchester Evening News",
-   "published": "2026-12-26T06:00:00+00:00",
-   "summary": "Nottingham Forest's striker could haunt Man United when they visit Old Trafford for their first festive fixture this evening.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35103417.ece/ALTERNATES/s98/0_GettyImages-2303541118.jpg",
-   "kind": "news"
-  },
-  {
    "title": "The 9 players set to miss Man United vs Nottingham Forest as Pochettino sweats on two stars",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-forest-35094686",
    "source": "Manchester Evening News",
    "published": "2026-12-26T06:00:00+00:00",
    "summary": "Manchester United will be looking for a crucial victory against Nottingham Forest on Sunday. Mauricio Pochettino's side will be looking to build on a much improved performance in the 3-2 defeat at leaders Arsenal, which warranted at least a point.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35094630.ece/ALTERNATES/s98/0_GettyImages-2309731083.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-dodged-transfer-bullet-35099851",
+   "source": "Manchester Evening News",
+   "published": "2026-12-26T06:00:00+00:00",
+   "summary": "Nottingham Forest's striker could haunt Man United when they visit Old Trafford for their first festive fixture this evening.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35103417.ece/ALTERNATES/s98/0_GettyImages-2303541118.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-12-04T08:25:07+00:00",
    "summary": "Manchester United are weighing up various options following the departure of Jason Wilcox",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35008181.ece/ALTERNATES/s98/0_GettyImages-2166080734.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "The big transfer dilemmas facing 'desperate' Man Utd in January window",
-   "url": "https://www.skysports.com/football/news/12040/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle",
-   "source": "Sky Sports",
-   "published": "2026-12-04T08:00:00+00:00",
-   "summary": "Manchester United are facing a number of big dilemmas in the January transfer window, with Opta's supercomputer now rating their chances of Premier League relegation at 39.4 per cent.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7423526.jpg?20261203161937",
    "kind": "news"
   }
  ]
