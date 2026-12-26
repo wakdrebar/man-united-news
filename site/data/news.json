@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-26T19:45:54.532897+00:00",
+ "updated": "2026-12-26T20:01:07.958181+00:00",
  "articles": [
+  {
+   "title": "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rashford-bayern-transfer-35107697",
+   "source": "Manchester Evening News",
+   "published": "2026-12-26T19:55:04+00:00",
+   "summary": "Bayern Munich will dip into the January transfer window for a striker given Harry Kane is expected to be sidelined until March with an ankle injury",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/football-news/article35107696.ece/ALTERNATES/s98/1_Arsenal-FC-v-Manchester-United-Premier-League-202627.jpg",
+   "kind": "news"
+  },
   {
    "title": "Pochettino wants Man Utd players to ignore transfer rumours",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
@@ -110,21 +119,21 @@
    "kind": "news"
   },
   {
-   "title": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-dodged-transfer-bullet-35099851",
-   "source": "Manchester Evening News",
-   "published": "2026-12-26T06:00:00+00:00",
-   "summary": "Nottingham Forest's striker could haunt Man United when they visit Old Trafford for their first festive fixture this evening.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35103417.ece/ALTERNATES/s98/0_GettyImages-2303541118.jpg",
-   "kind": "news"
-  },
-  {
    "title": "The 9 players set to miss Man United vs Nottingham Forest as Pochettino sweats on two stars",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-forest-35094686",
    "source": "Manchester Evening News",
    "published": "2026-12-26T06:00:00+00:00",
    "summary": "Manchester United will be looking for a crucial victory against Nottingham Forest on Sunday. Mauricio Pochettino's side will be looking to build on a much improved performance in the 3-2 defeat at leaders Arsenal, which warranted at least a point.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35094630.ece/ALTERNATES/s98/0_GettyImages-2309731083.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-dodged-transfer-bullet-35099851",
+   "source": "Manchester Evening News",
+   "published": "2026-12-26T06:00:00+00:00",
+   "summary": "Nottingham Forest's striker could haunt Man United when they visit Old Trafford for their first festive fixture this evening.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35103417.ece/ALTERNATES/s98/0_GettyImages-2303541118.jpg",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d607/live/d955d820-efef-11f1-99b6-a35a62fa4264.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Pochettino defends Fernandes' outbursts",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ck1wrzvnwgy8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-04T15:13:41+00:00",
-   "summary": "Manchester United head coach Mauricio Pochettino defends the 'emotional' behaviour of captain Bruno Fernandes after criticism of his behaviour towards match officials.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f77/live/5ae40e30-eff4-11f1-99a1-253766e7ad8b.jpg",
-   "kind": "video"
   }
  ]
 }
