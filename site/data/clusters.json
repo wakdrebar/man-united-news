@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T19:01:04.762309+00:00",
+ "generated": "2026-12-27T19:15:50.280916+00:00",
  "min_sources": 3,
  "clusters": [
   {
@@ -9,9 +9,9 @@
     "Manchester Evening News",
     "Sky Sports"
    ],
-   "size": 6,
+   "size": 4,
    "first": "2026-12-27T14:55:00+00:00",
-   "last": "2026-12-27T18:40:41+00:00",
+   "last": "2026-12-27T18:24:04+00:00",
    "articles": [
     {
      "title": "Man Utd out of bottom three after beating Forest LIVE!",
@@ -43,22 +43,6 @@
      "source": "BBC Sport",
      "published": "2026-12-27T18:24:04+00:00",
      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-     "kind": "news"
-    },
-    {
-     "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
-     "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
-     "source": "Sky Sports",
-     "published": "2026-12-27T18:30:00+00:00",
-     "summary": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
-     "kind": "news"
-    },
-    {
-     "title": "Manchester United's first transfer window decision is their easiest after Nottingham Forest win",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-first-transfer-window-35109530",
-     "source": "Manchester Evening News",
-     "published": "2026-12-27T18:40:41+00:00",
-     "summary": "Man Utd moved out of the Premier League relegation zone after Marcus Rashford inspired a 2-0 win against Nottingham Forest.",
      "kind": "news"
     }
    ]
