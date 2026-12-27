@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-27T21:30:58.242089+00:00",
+ "updated": "2026-12-27T21:45:47.356319+00:00",
  "articles": [
+  {
+   "title": "Rashford scores stunner as Man Utd beat Forest",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-27T21:32:23+00:00",
+   "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
+   "kind": "video"
+  },
   {
    "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
@@ -4491,15 +4500,6 @@
    "summary": "Protestors in balaclavas remain at the scene",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35014953.ece/ALTERNATES/s98/0_0a85bbe9-385d-4e3c-8056-f2655a823b4c.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Man Utd thrashing Coventry as Fernandes adds third LIVE!",
-   "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
-   "source": "Sky Sports",
-   "published": "2026-12-05T13:00:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes_7425378.jpg?20261205171726",
-   "kind": "live"
   }
  ]
 }
