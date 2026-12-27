@@ -1,14 +1,32 @@
 {
- "updated": "2026-12-27T18:15:50.462278+00:00",
+ "updated": "2026-12-27T18:30:58.801226+00:00",
  "articles": [
   {
-   "title": "Manchester United v Nottingham Forest LIVE goal updates as Rashford and Tielemans score",
+   "title": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-27T18:24:04+00:00",
+   "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2fc/live/88fbd7e0-021d-11f2-b462-6bbda1ac84cb.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Manchester United vs Nottingham Forest highlights and reaction from vital win",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-forest-live-protest-35084030",
    "source": "Manchester Evening News",
-   "published": "2026-12-27T17:42:48+00:00",
-   "summary": "Man United are facing Nottingham Forest in the Premier League as they look to boost their chances of survival at Old Trafford.",
+   "published": "2026-12-27T18:23:30+00:00",
+   "summary": "Man United beat Nottingham Forest 2-0 at Old Trafford on Sunday thanks to goals from Youri Tielemans and Marcus Rashford.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35109875.ece/ALTERNATES/s98/0_GettyImages-2310906459.jpg",
-   "kind": "live"
+   "kind": "news"
+  },
+  {
+   "title": "Manchester United player ratings vs Nottingham Forest as Marcus Rashford one of three to get 8/10",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35109565",
+   "source": "Manchester Evening News",
+   "published": "2026-12-27T18:23:27+00:00",
+   "summary": "Man Utd beat Nottingham Forest 2-0 at Old Trafford to move off the bottom of the Premier League table and out of the bottom three.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35109910.ece/ALTERNATES/s98/0_GettyImages-2311909570.jpg",
+   "kind": "news"
   },
   {
    "title": "Old Trafford turns green and gold as Manchester United fans protest against owners",
@@ -29,7 +47,7 @@
    "kind": "video"
   },
   {
-   "title": "Man Utd score two quick-fire goals to lead Forest LIVE!",
+   "title": "Man Utd out of bottom three after beating Forest LIVE!",
    "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
    "source": "Sky Sports",
    "published": "2026-12-27T14:55:00+00:00",
@@ -4482,24 +4500,6 @@
    "summary": "Manchester United's search for a new director of football rolls on as Mauricio Pochettino desperately looks to reverse fortunes at Old Trafford",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34798646.ece/ALTERNATES/s98/1_GettyImages-2301337423.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Man-management is harder without full control of your club - Pulis",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T07:12:34+00:00",
-   "summary": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4493/live/2ec0d4a0-eefa-11f1-99b6-a35a62fa4264.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "We need time to change foundational damage - Pochettino",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6evrnvme74no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T06:28:12+00:00",
-   "summary": "Manchester United boss Mauricio Pochettino needs time to change \"foundational damage\" at the Premier League club.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60c6/live/2d2de8d0-f01c-11f1-99b6-a35a62fa4264.jpg",
-   "kind": "video"
   }
  ]
 }
