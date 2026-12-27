@@ -1,14 +1,23 @@
 {
- "updated": "2026-12-27T17:31:08.884884+00:00",
+ "updated": "2026-12-27T17:45:47.699767+00:00",
  "articles": [
   {
-   "title": "Manchester United v Nottingham Forest LIVE score updates as Mason Mount goal ruled out",
+   "title": "Manchester United v Nottingham Forest LIVE goal updates as Rashford and Tielemans score",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-forest-live-protest-35084030",
    "source": "Manchester Evening News",
-   "published": "2026-12-27T17:22:18+00:00",
+   "published": "2026-12-27T17:39:45+00:00",
    "summary": "Man United are facing Nottingham Forest in the Premier League as they look to boost their chances of survival at Old Trafford.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35109768.ece/ALTERNATES/s98/0_GettyImages-2311902514.jpg",
    "kind": "live"
+  },
+  {
+   "title": "Old Trafford turns green and gold as Manchester United fans protest against owners",
+   "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/old-trafford-turns-green-gold-35109831",
+   "source": "Manchester Evening News",
+   "published": "2026-12-27T17:30:52+00:00",
+   "summary": "Fans displayed the flyers at today's Premier League match",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35109835.ece/ALTERNATES/s98/0_united.png",
+   "kind": "news"
   },
   {
    "title": "'Enough is enough' - Man Utd fans stage another protest",
@@ -25,7 +34,7 @@
    "source": "Sky Sports",
    "published": "2026-12-27T14:55:00+00:00",
    "summary": "",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7442568.jpg?20261227171154",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-marcus-rashford-premier-league_7442576.jpg?20261227174331",
    "kind": "live"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Manchester United boss Mauricio Pochettino needs time to change \"foundational damage\" at the Premier League club.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60c6/live/2d2de8d0-f01c-11f1-99b6-a35a62fa4264.jpg",
    "kind": "video"
-  },
-  {
-   "title": "Football director search, Onana's aim and Chido nightmare - Manchester United Notebook",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-director-search-onanas-aim-35008221",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T06:00:00+00:00",
-   "summary": "This week's Man Utd Notebook covers the search for a new director of football, Andre Onana's loan at Trabzonspor and a Dutch disaster for Chido Obi.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35008282.ece/ALTERNATES/s98/0_premium-canvas-1796374108926.png",
-   "kind": "news"
   }
  ]
 }
