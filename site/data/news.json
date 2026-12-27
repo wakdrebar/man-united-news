@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-27T20:01:04.489588+00:00",
+ "updated": "2026-12-27T20:04:45.806264+00:00",
  "articles": [
+  {
+   "title": "Mauricio Pochettino stance on Marcus Rashford transfer from Man United amid Bayern Munich interest",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-stance-marcus-rashford-35109939",
+   "source": "Manchester Evening News",
+   "published": "2026-12-27T19:55:21+00:00",
+   "summary": "Marcus Rashford was on the scoresheet for Manchester United for the first time in more than two years as Mauricio Pochettino's side beat Nottingham Forest.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35110008.ece/ALTERNATES/s98/2_GettyImages-2310913415.jpg",
+   "kind": "news"
+  },
   {
    "title": "Pochettino 'so happy' with win over Forest",
    "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
@@ -43,7 +52,7 @@
    "source": "BBC Sport",
    "published": "2026-12-27T18:24:04+00:00",
    "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f3f/live/33c08580-0224-11f2-857b-116d6e26972c.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
    "kind": "news"
   },
   {
@@ -281,21 +290,21 @@
    "kind": "news"
   },
   {
-   "title": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-dodged-transfer-bullet-35099851",
-   "source": "Manchester Evening News",
-   "published": "2026-12-26T06:00:00+00:00",
-   "summary": "Nottingham Forest's striker could haunt Man United when they visit Old Trafford for their first festive fixture this evening.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35103417.ece/ALTERNATES/s98/0_GettyImages-2303541118.jpg",
-   "kind": "news"
-  },
-  {
    "title": "The 9 players set to miss Man United vs Nottingham Forest as Pochettino sweats on two stars",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-forest-35094686",
    "source": "Manchester Evening News",
    "published": "2026-12-26T06:00:00+00:00",
    "summary": "Manchester United will be looking for a crucial victory against Nottingham Forest on Sunday. Mauricio Pochettino's side will be looking to build on a much improved performance in the 3-2 defeat at leaders Arsenal, which warranted at least a point.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35094630.ece/ALTERNATES/s98/0_GettyImages-2309731083.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-dodged-transfer-bullet-35099851",
+   "source": "Manchester Evening News",
+   "published": "2026-12-26T06:00:00+00:00",
+   "summary": "Nottingham Forest's striker could haunt Man United when they visit Old Trafford for their first festive fixture this evening.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35103417.ece/ALTERNATES/s98/0_GettyImages-2303541118.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-12-05T12:45:00+00:00",
    "summary": "A group of protesters have gathered outside the club's Carrington training ground in an attempt to prevent a bus from leaving ahead of Saturday's Premier League match against Coventry.",
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-protestors-man-utd_7424936.jpg?20261205134835",
-   "kind": "video"
-  },
-  {
-   "title": "Protesters attempt to stop team bus from leaving Carrington",
-   "url": "https://www.skysports.com/watch/video/13620237/protesters-attempt-to-stop-man-utd-team-bus-from-leaving-carrington",
-   "source": "Sky Sports",
-   "published": "2026-12-05T12:45:00+00:00",
-   "summary": "A group of protesters have gathered outside the club's Carrington training ground in an attempt to prevent a bus from leaving ahead of Saturday's Premier League match against Coventry.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-man-utd-football_7424874.jpg?20261205124701",
    "kind": "video"
   }
  ]
