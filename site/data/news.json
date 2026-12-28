@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-28T12:01:11.966903+00:00",
+ "updated": "2026-12-28T12:14:15.788727+00:00",
  "articles": [
+  {
+   "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-28T12:02:20+00:00",
+   "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Youri Tielemans names the Manchester United player who will be 'massive for us' after vital moment",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/youri-tielemans-names-manchester-united-35110363",
+   "source": "Manchester Evening News",
+   "published": "2026-12-28T12:00:00+00:00",
+   "summary": "Man Utd midfielder Youri Tielemans got the opening goal against Nottingham Forest as the club finally moved out of the relegation zone.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35110414.ece/ALTERNATES/s98/0_GettyImages-2310972258.jpg",
+   "kind": "news"
+  },
   {
    "title": "Manchester United make January transfer decision as player Mauricio Pochettino loves forces rethink",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-make-january-transfer-35110540",
@@ -4482,24 +4500,6 @@
    "summary": "Manchester United captain Bruno Fernandes has broken his silence after his side's match against Coventry City was delayed following fan protests",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35015809.ece/ALTERNATES/s98/0_Screenshot-2026-12-05-155924.png",
    "kind": "news"
-  },
-  {
-   "title": "Manchester United vs Coventry goes ahead with new kickoff time after stunning protest",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-match-vs-coventry-35014975",
-   "source": "Manchester Evening News",
-   "published": "2026-12-05T15:54:16+00:00",
-   "summary": "Man Utd's clash against Coventry in the Premier League on Saturday was thrown into doubt due to a supporter protest.",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35015776.ece/ALTERNATES/s98/0_GettyImages-2307747625.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Coventry latest: Club poke fun at Man Utd protests with new discount code",
-   "url": "https://www.skysports.com/football/live-blog/12040/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "source": "Sky Sports",
-   "published": "2026-12-05T15:40:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-coventry-club-blog_7326694.jpg?20260820165142",
-   "kind": "live"
   }
  ]
 }
