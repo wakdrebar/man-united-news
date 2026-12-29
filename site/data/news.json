@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-29T11:31:11.270223+00:00",
+ "updated": "2026-12-29T11:45:50.099575+00:00",
  "articles": [
+  {
+   "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-29T11:39:58+00:00",
+   "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg",
+   "kind": "news"
+  },
   {
    "title": "Marcus Rashford swap transfer mooted as Man United star 'doesn't want to be at club'",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-marcus-rashford-swap-35113230",
@@ -4490,15 +4499,6 @@
    "published": "2026-12-05T19:44:36+00:00",
    "summary": "Coventry manager Frank Lampard reacted after his side's 3-1 defeat to Man Utd in the Premier League.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35016641.ece/ALTERNATES/s98/2_GettyImages-2307763728.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T19:27:35+00:00",
-   "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9c9/live/089ff630-f0d4-11f1-9105-71ad8febac3b.jpg",
    "kind": "news"
   }
  ]
