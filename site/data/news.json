@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-29T16:01:14.236574+00:00",
+ "updated": "2026-12-29T16:15:50.798138+00:00",
  "articles": [
+  {
+   "title": "The 14 players set to miss Man United vs Sunderland as Mauricio Pochettino handed double boost",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-injury-news-sunderland-35115481",
+   "source": "Manchester Evening News",
+   "published": "2026-12-29T16:00:18+00:00",
+   "summary": "Manchester United welcome Sunderland to Old Trafford tomorrow night hoping to capitalise on Sunday's 2-0 win over Nottingham Forest",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35115797.ece/ALTERNATES/s98/0_GettyImages-2311932284.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man United transfer news LIVE: 'Talks begin' with £70m striker as Mauricio Pochettino steps in",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-live-35110190",
@@ -4491,15 +4500,6 @@
    "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Man Utd claim first win under Pochettino against Coventry",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T22:31:04+00:00",
-   "summary": "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan protest.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9446/live/57490d40-f0dd-11f1-99a1-253766e7ad8b.jpg",
-   "kind": "video"
   }
  ]
 }
