@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-31T12:01:07.180995+00:00",
+ "updated": "2026-12-31T12:15:49.884991+00:00",
  "articles": [
+  {
+   "title": "Man Utd have clicked under Pochettino - Mainoo",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-31T12:00:37+00:00",
+   "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cb3/live/a972b8f0-0505-11f2-857b-116d6e26972c.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Kobbie Mainoo opens up about Manchester United training change",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-kobbie-mainoo-training-35120837",
+   "source": "Manchester Evening News",
+   "published": "2026-12-31T12:00:00+00:00",
+   "summary": "Man Utd midfielder Kobbie Mainoo spoke to the media after the Reds' win against Sunderland on Wednesday.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35120867.ece/ALTERNATES/s98/2_GettyImages-2312316906.jpg",
+   "kind": "news"
+  },
   {
    "title": "Mauricio Pochettino might have to change his winning formula at Manchester United",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-might-change-winning-35121432",
@@ -74,21 +92,21 @@
    "kind": "news"
   },
   {
-   "title": "Mauricio Pochettino has something to thank Michael Carrick for at Manchester United",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-something-thank-michael-35120221",
-   "source": "Manchester Evening News",
-   "published": "2026-12-31T05:00:00+00:00",
-   "summary": "Marcus Rashford scored and assisted as Man United won 2-0 against Sunderland in the Premier League on Wednesday.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35120812.ece/ALTERNATES/s98/0_GettyImages-2311449989-1.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Man United striker target with 30 goals this season makes huge decision over January transfer",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-striker-target-30-35120900",
    "source": "Manchester Evening News",
    "published": "2026-12-31T05:00:00+00:00",
    "summary": "Manchester United want to improve Mauricio Pochettino's options up front and one striker target has made a decision over their future",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35120881.ece/ALTERNATES/s98/0_GettyImages-2307124953.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Mauricio Pochettino has something to thank Michael Carrick for at Manchester United",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-something-thank-michael-35120221",
+   "source": "Manchester Evening News",
+   "published": "2026-12-31T05:00:00+00:00",
+   "summary": "Marcus Rashford scored and assisted as Man United won 2-0 against Sunderland in the Premier League on Wednesday.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35120812.ece/ALTERNATES/s98/0_GettyImages-2311449989-1.jpg",
    "kind": "news"
   },
   {
@@ -4482,24 +4500,6 @@
    "summary": "",
    "image": "https://e2.365dm.com/26/10/1920x1080/skysports-fa-cup-trophy-general_7380918.jpg?20261019171703",
    "kind": "live"
-  },
-  {
-   "title": "Man United's Champions League punishment and cost to Glazers if protests hit RB Leipzig clash",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-champions-league-leipzig-35023195",
-   "source": "Manchester Evening News",
-   "published": "2026-12-07T17:40:24+00:00",
-   "summary": "Manchester United will hope to avoid a similar scene at the weekend when they host RB Leipzig, with some big repercussions on the line",
-   "image": "https://i2-prod.birminghammail.co.uk/incoming/article35023687.ece/ALTERNATES/s98/0_GettyImages-2307368539.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Pochettino 'so disappointed' with Premier League decision",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmx20ee59njpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-07T17:26:08+00:00",
-   "summary": "Manchester United boss Mauricio Pochettino says he is \"so disappointed\" with the Premier League regarding his team's preparation time for Saturday's delayed match against Coventry.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b75f/live/551fc150-f261-11f1-99b6-a35a62fa4264.jpg",
-   "kind": "video"
   }
  ]
 }
