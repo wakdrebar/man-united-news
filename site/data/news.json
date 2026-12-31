@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-31T10:01:05.517923+00:00",
+ "updated": "2026-12-31T10:15:53.601685+00:00",
  "articles": [
+  {
+   "title": "Will Marcus Rashford stay at Man Utd?",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cxg55q1gmjg8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-31T10:05:55+00:00",
+   "summary": "Manchester United head coach Mauricio Pochettino was asked about Marcus Rashford's future at the club after the forward scored and assisted in their win over Sunderland.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffc8/live/788c9f40-04ff-11f2-83aa-1be806eb3ef7.jpg",
+   "kind": "video"
+  },
+  {
+   "title": "Maguire penalty award at Arsenal was incorrect - panel",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-31T10:02:13+00:00",
+   "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c51c/live/6bc40eb0-0437-11f2-867a-3f6d23f2a099.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Manchester United stance on director of football job ahead of January transfer window",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-stance-director-football-35121565",
+   "source": "Manchester Evening News",
+   "published": "2026-12-31T09:51:36+00:00",
+   "summary": "Man Utd have been searching for a new director of football ever since Jason Wilcox was sacked.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35121573.ece/ALTERNATES/s98/0_GettyImages-2275327745.jpg",
+   "kind": "news"
+  },
   {
    "title": "Man Utd fan hails 'rejuvenated' Rashford",
    "url": "https://www.bbc.co.uk/sport/football/videos/ckvgg8qpegqgo?at_medium=RSS&at_campaign=rss",
@@ -38,21 +65,21 @@
    "kind": "news"
   },
   {
-   "title": "Mauricio Pochettino has something to thank Michael Carrick for at Manchester United",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-something-thank-michael-35120221",
-   "source": "Manchester Evening News",
-   "published": "2026-12-31T05:00:00+00:00",
-   "summary": "Marcus Rashford scored and assisted as Man United won 2-0 against Sunderland in the Premier League on Wednesday.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35120812.ece/ALTERNATES/s98/0_GettyImages-2311449989-1.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Man United striker target with 30 goals this season makes huge decision over January transfer",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-striker-target-30-35120900",
    "source": "Manchester Evening News",
    "published": "2026-12-31T05:00:00+00:00",
    "summary": "Manchester United want to improve Mauricio Pochettino's options up front and one striker target has made a decision over their future",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35120881.ece/ALTERNATES/s98/0_GettyImages-2307124953.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Mauricio Pochettino has something to thank Michael Carrick for at Manchester United",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-something-thank-michael-35120221",
+   "source": "Manchester Evening News",
+   "published": "2026-12-31T05:00:00+00:00",
+   "summary": "Marcus Rashford scored and assisted as Man United won 2-0 against Sunderland in the Premier League on Wednesday.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35120812.ece/ALTERNATES/s98/0_GettyImages-2311449989-1.jpg",
    "kind": "news"
   },
   {
@@ -227,21 +254,21 @@
    "kind": "news"
   },
   {
-   "title": "How Manchester United should line up vs Sunderland as injury crisis continues to bite",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35115101",
-   "source": "Manchester Evening News",
-   "published": "2026-12-30T06:00:00+00:00",
-   "summary": "Man United play Sunderland tonight as they look to make it back-to-back Premier League wins for the first time this season.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35115357.ece/ALTERNATES/s98/0_MixCollage-29-Dec-2026-02-55-PM-3553.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Cristiano Ronaldo clearly outlined his Man United takeover plans - 'Mark my words'",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/cristiano-ronaldo-man-united-owners-35116442",
    "source": "Manchester Evening News",
    "published": "2026-12-30T06:00:00+00:00",
    "summary": "Cristiano Ronaldo has ambitions to become the owner of a football club at the end of his career and speculation has been rife over a potential Manchester United takeover",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35116441.ece/ALTERNATES/s98/0_GettyImages-2150927315.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "How Manchester United should line up vs Sunderland as injury crisis continues to bite",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35115101",
+   "source": "Manchester Evening News",
+   "published": "2026-12-30T06:00:00+00:00",
+   "summary": "Man United play Sunderland tonight as they look to make it back-to-back Premier League wins for the first time this season.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35115357.ece/ALTERNATES/s98/0_MixCollage-29-Dec-2026-02-55-PM-3553.jpg",
    "kind": "news"
   },
   {
@@ -4472,33 +4499,6 @@
    "published": "2026-12-07T17:20:50+00:00",
    "summary": "It comes following a protest outside Manchester United's Carrington training complex",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s98/0_mufc.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "'Tell the truth!' - Pochettino interrupts Cunha answer",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cjg460g6yd1no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-07T17:01:33+00:00",
-   "summary": "Manchester United head coach Mauricio Pochettino jokingly interrupts forward Matheus Cunha's press conference answer on his playing time.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7110/live/f03ea570-f257-11f1-99b6-a35a62fa4264.jpg",
-   "kind": "video"
-  },
-  {
-   "title": "What happened at Manchester United meeting that pleased Mauricio Pochettino",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/what-happened-manchester-united-meeting-35021996",
-   "source": "Manchester Evening News",
-   "published": "2026-12-07T16:03:11+00:00",
-   "summary": "Man Utd landed their first win under new boss Mauricio Pochettino on Saturday and the Argentine can already sense a shift in mood.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35022683.ece/ALTERNATES/s98/1_GettyImages-2308664025.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Pochettino criticises Premier League over Yoro injury",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-07T15:56:57+00:00",
-   "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg",
    "kind": "news"
   }
  ]
