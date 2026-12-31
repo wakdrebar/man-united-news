@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:31:03.766461+00:00",
+ "updated": "2026-12-31T12:45:45.627870+00:00",
  "articles": [
   {
    "title": "Man Utd have clicked under Pochettino - Mainoo",
@@ -17,6 +17,15 @@
    "published": "2026-12-31T12:00:00+00:00",
    "summary": "Man Utd midfielder Kobbie Mainoo spoke to the media after the Reds' win against Sunderland on Wednesday.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35120867.ece/ALTERNATES/s98/2_GettyImages-2312316906.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "How Pochettino has reawakened Man Utd's difference-makers",
+   "url": "https://www.skysports.com/football/news/12040/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
+   "source": "Sky Sports",
+   "published": "2026-12-31T12:00:00+00:00",
+   "summary": "Manchester United lurching from one extreme to the other was a rather fitting end to a troubled 2026. Rock bottom on Christmas Day. Two wins and two clean sheets later, such a sudden rise up the standings is arguably just as confounding.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Manchester United have been drawn against Chelsea in the FA Cup third round.",
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-chelsea-manchester-united_7427338.jpg?20261207191118",
    "kind": "news"
-  },
-  {
-   "title": "Chelsea to host Man Utd in FA Cup third round LIVE!",
-   "url": "https://www.skysports.com/football/live-blog/12040/13621105/fa-cup-third-round-draw-live-fixtures-dates-and-ball-numbers-as-premier-league-and-championship-teams-enter-competition",
-   "source": "Sky Sports",
-   "published": "2026-12-07T18:12:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-fa-cup-trophy-general_7380918.jpg?20261019171703",
-   "kind": "live"
   }
  ]
 }
