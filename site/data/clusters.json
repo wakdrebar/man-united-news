@@ -1,5 +1,43 @@
 {
- "generated": "2026-12-31T16:45:54.904782+00:00",
+ "generated": "2026-12-31T17:01:07.514371+00:00",
  "min_sources": 3,
- "clusters": []
+ "clusters": [
+  {
+   "id": "ec18fb222e",
+   "sources": [
+    "BBC Sport",
+    "Manchester Evening News",
+    "Sky Sports"
+   ],
+   "size": 3,
+   "first": "2026-12-31T16:14:00+00:00",
+   "last": "2026-12-31T16:56:37+00:00",
+   "articles": [
+    {
+     "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+     "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+     "source": "Sky Sports",
+     "published": "2026-12-31T16:14:00+00:00",
+     "summary": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
+     "kind": "news"
+    },
+    {
+     "title": "Real Madrid agree to sign Gabriel on three-year deal",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-31T16:28:02+00:00",
+     "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+     "kind": "news"
+    },
+    {
+     "title": "Man United transfer news LIVE: JJ Gabriel deal agreed as £42m target arrives at Old Trafford",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-live-35121080",
+     "source": "Manchester Evening News",
+     "published": "2026-12-31T16:56:37+00:00",
+     "summary": "Manchester United are preparing for a busy January transfer window",
+     "kind": "live"
+    }
+   ]
+  }
+ ]
 }
