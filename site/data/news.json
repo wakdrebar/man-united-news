@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31T15:31:11.489336+00:00",
+ "updated": "2026-12-31T15:45:43.646591+00:00",
  "articles": [
+  {
+   "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-31T15:32:45+00:00",
+   "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png",
+   "kind": "news"
+  },
   {
    "title": "Man Utd have clicked under Pochettino - Mainoo",
    "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
@@ -4490,15 +4499,6 @@
    "published": "2026-12-07T19:13:05+00:00",
    "summary": "Manchester United and Manchester City have discovered their opponents in the 3rd round of the FA Cup",
    "image": "https://i2-prod.birminghammail.co.uk/incoming/article35023829.ece/ALTERNATES/s98/0_7434571a-418f-46c1-8599-fb67597046be.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Man Utd face trip to Chelsea in FA Cup third round",
-   "url": "https://www.skysports.com/football/news/12040/13621093/fa-cup-third-round-draw-man-utd-face-chelsea-liverpool-go-to-nottingham-forest-and-non-league-barrow-get-premier-league-opponents",
-   "source": "Sky Sports",
-   "published": "2026-12-07T19:10:00+00:00",
-   "summary": "Manchester United have been drawn against Chelsea in the FA Cup third round.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-chelsea-manchester-united_7427338.jpg?20261207191118",
    "kind": "news"
   }
  ]
