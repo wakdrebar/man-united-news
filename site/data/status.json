@@ -1,6 +1,6 @@
 {
- "run": "2026-12-31T16:15:53.181806+00:00",
- "new": 0,
+ "run": "2026-12-31T16:30:58.997324+00:00",
+ "new": 2,
  "sources": [
   {
    "source": "BBC Sport",
@@ -20,7 +20,7 @@
   {
    "source": "Sky Sports",
    "ok": true,
-   "items": 1
+   "items": 2
   }
  ]
 }
