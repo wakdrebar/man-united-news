@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31T04:31:02.313571+00:00",
+ "updated": "2026-12-31T04:45:49.289380+00:00",
  "articles": [
+  {
+   "title": "Sunderland boss pays huge compliment to Manchester United - 'They kill you'",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/sunderland-boss-pays-huge-compliment-35120232",
+   "source": "Manchester Evening News",
+   "published": "2026-12-31T04:30:00+00:00",
+   "summary": "Man Utd enjoyed another straightforward night at Old Trafford by beating Sunderland 2-0 in the Premier League.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35120906.ece/ALTERNATES/s98/1_GettyImages-2311484194.jpg",
+   "kind": "news"
+  },
   {
    "title": "Mauricio Pochettino names Manchester United player who can be the best in the world",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-names-manchester-united-35120787",
@@ -155,21 +164,21 @@
    "kind": "news"
   },
   {
-   "title": "Cristiano Ronaldo clearly outlined his Man United takeover plans - 'Mark my words'",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/cristiano-ronaldo-man-united-owners-35116442",
-   "source": "Manchester Evening News",
-   "published": "2026-12-30T06:00:00+00:00",
-   "summary": "Cristiano Ronaldo has ambitions to become the owner of a football club at the end of his career and speculation has been rife over a potential Manchester United takeover",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35116441.ece/ALTERNATES/s98/0_GettyImages-2150927315.jpg",
-   "kind": "news"
-  },
-  {
    "title": "How Manchester United should line up vs Sunderland as injury crisis continues to bite",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35115101",
    "source": "Manchester Evening News",
    "published": "2026-12-30T06:00:00+00:00",
    "summary": "Man United play Sunderland tonight as they look to make it back-to-back Premier League wins for the first time this season.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35115357.ece/ALTERNATES/s98/0_MixCollage-29-Dec-2026-02-55-PM-3553.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Cristiano Ronaldo clearly outlined his Man United takeover plans - 'Mark my words'",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/cristiano-ronaldo-man-united-owners-35116442",
+   "source": "Manchester Evening News",
+   "published": "2026-12-30T06:00:00+00:00",
+   "summary": "Cristiano Ronaldo has ambitions to become the owner of a football club at the end of his career and speculation has been rife over a potential Manchester United takeover",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35116441.ece/ALTERNATES/s98/0_GettyImages-2150927315.jpg",
    "kind": "news"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Manchester United defender Leny Yoro is out for several weeks after picking up the first muscle injury of his career against Coventry.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35022581.ece/ALTERNATES/s98/1_GettyImages-2307850564.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Eric Cantona: 'Being at Man United, it's something very special'",
-   "url": "https://www.bbc.co.uk/news/videos/cq772mkz8mkyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-07T14:18:52+00:00",
-   "summary": "Eric Cantona speaks about his time at Manchester United.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ad0/live/78b61f30-f246-11f1-99b6-a35a62fa4264.jpg",
-   "kind": "video"
   }
  ]
 }
