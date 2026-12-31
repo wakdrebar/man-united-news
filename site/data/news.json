@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-30T23:45:54.057585+00:00",
+ "updated": "2026-12-31T00:01:08.557570+00:00",
  "articles": [
+  {
+   "title": "Man Utd starting to play like a Pochettino team - Hart",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-30T23:56:18+00:00",
+   "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg",
+   "kind": "video"
+  },
   {
    "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
    "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
@@ -188,6 +197,15 @@
    "published": "2026-12-29T23:39:00+00:00",
    "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
    "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+   "kind": "news"
+  },
+  {
+   "title": "Hits and misses: Rashford emerges as Poch's main man",
+   "url": "https://www.skysports.com/football/news/12040/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
+   "source": "Sky Sports",
+   "published": "2026-12-29T23:00:00+00:00",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-marcus-rashford-manchester-united_7444537.jpg?20261230193644",
    "kind": "news"
   },
   {
@@ -4481,24 +4499,6 @@
    "published": "2026-12-07T13:31:28+00:00",
    "summary": "Manchester United owners the Glazer family and Sir Jim Ratcliffe's Ineos have been subjected to protests against their leadership this season, culminating in fans blocking their team bus on Saturday",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35021959.ece/ALTERNATES/s98/0_GettyImages-2301826781.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Manchester United complain to Premier League after Leny Yoro injury diagnosis",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-complain-premier-league-35021537",
-   "source": "Manchester Evening News",
-   "published": "2026-12-07T12:50:43+00:00",
-   "summary": "Man Utd centre-back Leny Yoro is set for a spell on the sidelines after picking up a hamstring injury during the win against Coventry.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35021563.ece/ALTERNATES/s98/1_GettyImages-2308410709.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Manchester United training squad vs RB Leipzig confirmed as key men absent",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-27-man-training-35020068",
-   "source": "Manchester Evening News",
-   "published": "2026-12-07T12:06:02+00:00",
-   "summary": "Man Utd have trained at Carrington ahead of Mauricio Pochettino's first Champions League game at Old Trafford against RB Leipzig.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35021279.ece/ALTERNATES/s98/0_GettyImages-2306668962.jpg",
    "kind": "news"
   }
  ]
