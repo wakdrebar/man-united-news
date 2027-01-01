@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01T14:30:54.716519+00:00",
+ "updated": "2027-01-01T14:45:47.567418+00:00",
  "articles": [
+  {
+   "title": "Cunha, Martinez, Sesko, Mount - Man United injury news and return dates vs Brighton",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/cunha-martinez-sesko-mount-man-35125452",
+   "source": "Manchester Evening News",
+   "published": "2027-01-01T14:30:00+00:00",
+   "summary": "Manchester United will look to kick off 2027 in style by making it three wins in a row in the Premier League when they face Brighton tomorrow.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35125574.ece/ALTERNATES/s98/0_MixCollage-01-Jan-2027-11-03-AM-5585.jpg",
+   "kind": "news"
+  },
   {
    "title": "'I cannot share' - Pochettino on Cunha injury",
    "url": "https://www.bbc.co.uk/sport/football/videos/c5399jwrmpjxo?at_medium=RSS&at_campaign=rss",
@@ -254,21 +263,21 @@
    "kind": "news"
   },
   {
-   "title": "Man United striker target with 30 goals this season makes huge decision over January transfer",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-striker-target-30-35120900",
-   "source": "Manchester Evening News",
-   "published": "2026-12-31T05:00:00+00:00",
-   "summary": "Manchester United want to improve Mauricio Pochettino's options up front and one striker target has made a decision over their future",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35120881.ece/ALTERNATES/s98/0_GettyImages-2307124953.jpg",
-   "kind": "news"
-  },
-  {
    "title": "Mauricio Pochettino has something to thank Michael Carrick for at Manchester United",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-something-thank-michael-35120221",
    "source": "Manchester Evening News",
    "published": "2026-12-31T05:00:00+00:00",
    "summary": "Marcus Rashford scored and assisted as Man United won 2-0 against Sunderland in the Premier League on Wednesday.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35120812.ece/ALTERNATES/s98/0_GettyImages-2311449989-1.jpg",
+   "kind": "news"
+  },
+  {
+   "title": "Man United striker target with 30 goals this season makes huge decision over January transfer",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-striker-target-30-35120900",
+   "source": "Manchester Evening News",
+   "published": "2026-12-31T05:00:00+00:00",
+   "summary": "Manchester United want to improve Mauricio Pochettino's options up front and one striker target has made a decision over their future",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35120881.ece/ALTERNATES/s98/0_GettyImages-2307124953.jpg",
    "kind": "news"
   },
   {
@@ -4490,15 +4499,6 @@
    "published": "2026-12-08T10:58:46+00:00",
    "summary": "Manchester United are set to play RB Leipzig tonight",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35025151.ece/ALTERNATES/s98/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Manchester United alert staff to Carrington protest possibility ahead of RB Leipzig game",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-alert-staff-carrington-35024998",
-   "source": "Manchester Evening News",
-   "published": "2026-12-08T10:18:16+00:00",
-   "summary": "An e-mail has been sent to all Man Utd staff alerting them to the possibility of more protests ahead of the game against RB Leipzig.",
-   "image": "https://i2-prod.liverpool.com/liverpool-fc-news/features/article35017461.ece/ALTERNATES/s98/2_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
    "kind": "news"
   }
  ]
