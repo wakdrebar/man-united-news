@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01T14:15:47.377335+00:00",
+ "updated": "2027-01-01T14:30:54.716519+00:00",
  "articles": [
+  {
+   "title": "'I cannot share' - Pochettino on Cunha injury",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c5399jwrmpjxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2027-01-01T14:21:31+00:00",
+   "summary": "Manchester United head coach Mauricio Pochettino gets into a light-hearted exchange with a reporter asking about Matheus Cunha's recent absence.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b5d/live/ee27fcb0-052a-11f2-83aa-1be806eb3ef7.jpg",
+   "kind": "video"
+  },
   {
    "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
@@ -4490,15 +4499,6 @@
    "published": "2026-12-08T10:18:16+00:00",
    "summary": "An e-mail has been sent to all Man Utd staff alerting them to the possibility of more protests ahead of the game against RB Leipzig.",
    "image": "https://i2-prod.liverpool.com/liverpool-fc-news/features/article35017461.ece/ALTERNATES/s98/2_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
-   "kind": "news"
-  },
-  {
-   "title": "Eric Cantona's return to Manchester was a lesson on why he was a cultural phenomenon and remains the king",
-   "url": "https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/eric-cantonas-return-manchester-lesson-35024959",
-   "source": "Manchester Evening News",
-   "published": "2026-12-08T10:16:54+00:00",
-   "summary": "The former French footballer was back in Manchester for a screening of his new documentary",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35024975.ece/ALTERNATES/s98/1_Cantona-Flower-of-Evil.jpg",
    "kind": "news"
   }
  ]
