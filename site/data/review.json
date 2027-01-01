@@ -1,9 +1,9 @@
 {
- "generated": "2027-01-01T22:15:45.897401+00:00",
+ "generated": "2027-01-01T22:30:55.141066+00:00",
  "window_days": 7,
  "runs": 697,
- "since": "2026-12-25T22:15:54.439957+00:00",
- "last_run": "2027-01-01T22:15:45.748285+00:00",
+ "since": "2026-12-25T22:30:59.580395+00:00",
+ "last_run": "2027-01-01T22:30:54.989994+00:00",
  "span_days": 7.0,
  "complete": true,
  "cadence_min": {
@@ -18,7 +18,7 @@
    "ok_pct": 100.0,
    "avg_items": 24,
    "consecutive_failures": 0,
-   "newest_article_hours": 6.5,
+   "newest_article_hours": 6.8,
    "status": "ok"
   },
   {
@@ -27,7 +27,7 @@
    "ok_pct": 99.4,
    "avg_items": 25,
    "consecutive_failures": 0,
-   "newest_article_hours": 2.7,
+   "newest_article_hours": 3.0,
    "status": "ok"
   },
   {
@@ -36,8 +36,8 @@
    "ok_pct": 100.0,
    "avg_items": 1.0,
    "consecutive_failures": 0,
-   "newest_article_hours": 30.0,
-   "status": "warn"
+   "newest_article_hours": 0.3,
+   "status": "ok"
   },
   {
    "name": "The Guardian",
@@ -57,27 +57,23 @@
   "2026-12-29": 16,
   "2026-12-30": 20,
   "2026-12-31": 23,
-  "2027-01-01": 16
+  "2027-01-01": 17
  },
  "articles": {
   "total": 500,
   "by_kind": {
-   "news": 405,
-   "live": 26,
+   "news": 406,
+   "live": 25,
    "video": 65,
    "poll": 4
   },
   "by_source": {
-   "Manchester Evening News": 324,
-   "BBC Sport": 99,
-   "Sky Sports": 77
+   "Sky Sports": 78,
+   "Manchester Evening News": 323,
+   "BBC Sport": 99
   }
  },
  "issues": [
-  {
-   "level": "warn",
-   "msg": "Sky Sports: fetched OK but returned 0 items in the last 21 runs (feed format change or filter too strict?)."
-  },
   {
    "level": "warn",
    "msg": "The Guardian: failing for the last 697 runs."
