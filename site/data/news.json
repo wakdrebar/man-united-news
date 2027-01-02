@@ -1,13 +1,22 @@
 {
- "updated": "2027-01-02T11:15:49.444871+00:00",
+ "updated": "2027-01-02T11:30:57.457581+00:00",
  "articles": [
   {
-   "title": "Brighton vs Manchester United LIVE team news plus injury latest and how to watch",
+   "title": "Brighton vs Manchester United LIVE team news as Luke Shaw misses out but Lisandro Martinez starts",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/brighton-vs-manchester-united-live-35084192",
    "source": "Manchester Evening News",
-   "published": "2027-01-02T10:53:41+00:00",
+   "published": "2027-01-02T11:19:59+00:00",
    "summary": "Man United can kick off 2027 in style today as they look to make it three wins in a row against Brighton in the Premier League.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35126546.ece/ALTERNATES/s98/0_Untitled.jpg",
+   "kind": "live"
+  },
+  {
+   "title": "Martinez and Dalot return to Man Utd XI at Brighton LIVE!",
+   "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627",
+   "source": "Sky Sports",
+   "published": "2027-01-02T11:00:00+00:00",
+   "summary": "",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-lisandro-martinez_7396066.jpg?20261103194141",
    "kind": "live"
   },
   {
@@ -4491,15 +4500,6 @@
    "summary": "Manchester United supporters adopted green and gold scarves back in 2010 as part of their protests against the Glazer family.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/675d/live/8315e3c0-f327-11f1-99a1-253766e7ad8b.jpg",
    "kind": "video"
-  },
-  {
-   "title": "Mauricio Pochettino opens up on Sir Alex Ferguson chat about Man United transfers",
-   "url": "https://www.manchestereveningnews.co.uk/sport/football/what-sir-alex-ferguson-told-35028869",
-   "source": "Manchester Evening News",
-   "published": "2026-12-08T19:34:07+00:00",
-   "summary": "Pochettino is looking to make it two wins in a row today as Manchester United host RB Leipzig in the Champions League and he opened up on a recent chat with Sir Alex Ferguson ahead of kick-off.",
-   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35028981.ece/ALTERNATES/s98/0_GettyImages-2295730038-1.jpg",
-   "kind": "news"
   }
  ]
 }
