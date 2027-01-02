@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-02T09:01:00.211580+00:00",
+ "updated": "2027-01-02T09:15:44.808047+00:00",
  "articles": [
+  {
+   "title": "Brighton vs Manchester United LIVE early team news plus injury latest and how to watch",
+   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/brighton-vs-manchester-united-live-35084192",
+   "source": "Manchester Evening News",
+   "published": "2027-01-02T09:00:00+00:00",
+   "summary": "Man United can kick off 2027 in style today as they look to make it three wins in a row against Brighton in the Premier League.",
+   "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35126546.ece/ALTERNATES/s98/0_Untitled.jpg",
+   "kind": "live"
+  },
   {
    "title": "Man United lose top target to replace Jason Wilcox as immediate agreement reached",
    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-director-of-football-35127864",
@@ -4491,15 +4500,6 @@
    "summary": "Manchester United face RB Leipzig in the Champions League on Tuesday evening as Mauricio Pochettino's side return to Old Trafford.",
    "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35024242.ece/ALTERNATES/s98/0_GettyImages-2307850272.jpg",
    "kind": "news"
-  },
-  {
-   "title": "Reaction after Man Utd's draw with Leipzig LIVE!",
-   "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/live/577691",
-   "source": "Sky Sports",
-   "published": "2026-12-08T17:00:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-rb-leipzig-man-utd_7428248.jpg?20261208213157",
-   "kind": "live"
   }
  ]
 }
