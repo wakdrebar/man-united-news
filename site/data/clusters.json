@@ -1,5 +1,91 @@
 {
- "generated": "2027-01-02T11:30:57.521303+00:00",
+ "generated": "2027-01-02T11:45:46.916830+00:00",
  "min_sources": 3,
- "clusters": []
+ "clusters": [
+  {
+   "id": "004e74cbc8",
+   "sources": [
+    "BBC Sport",
+    "Manchester Evening News",
+    "Sky Sports"
+   ],
+   "size": 9,
+   "first": "2026-12-27T04:00:00+00:00",
+   "last": "2027-01-02T11:36:04+00:00",
+   "articles": [
+    {
+     "title": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/baleba-yoro-sesko-de-ligt-35097555",
+     "source": "Manchester Evening News",
+     "published": "2026-12-27T04:00:00+00:00",
+     "summary": "Man United face Nottingham Forest today knowing they need a win to boost their Premier League survival chances.",
+     "kind": "news"
+    },
+    {
+     "title": "Cunha, Dorgu, Baleba, Sesko - Man United injury news and return dates before Sunderland",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/cunha-dorgu-baleba-sesko-man-35111242",
+     "source": "Manchester Evening News",
+     "published": "2026-12-28T13:28:17+00:00",
+     "summary": "Manchester United recorded just their second win under Mauricio Pochettino on Sunday as they beat Nottingham Forest 2-0.",
+     "kind": "news"
+    },
+    {
+     "title": "Cunha, Sesko, Dorgu, Mount - Man United injury news and return dates vs Sunderland",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/cunha-sesko-dorgu-mount-man-35113231",
+     "source": "Manchester Evening News",
+     "published": "2026-12-30T05:00:00+00:00",
+     "summary": "Manchester United can make it back-to-back Premier League wins for the first time this season when they face Sunderland this evening.",
+     "kind": "news"
+    },
+    {
+     "title": "Cunha, Martinez, Sesko, Mount - Man United injury news and return dates vs Brighton",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/cunha-martinez-sesko-mount-man-35125452",
+     "source": "Manchester Evening News",
+     "published": "2027-01-01T14:30:00+00:00",
+     "summary": "Manchester United will look to kick off 2027 in style by making it three wins in a row in the Premier League when they face Brighton tomorrow.",
+     "kind": "news"
+    },
+    {
+     "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2027-01-01T15:44:39+00:00",
+     "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+     "kind": "news"
+    },
+    {
+     "title": "Mauricio Pochettino drops Luke Shaw transfer hint ahead of Manchester United contract talks",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-drops-luke-shaw-35123459",
+     "source": "Manchester Evening News",
+     "published": "2027-01-01T16:00:00+00:00",
+     "summary": "Luke Shaw has been reunited with Mauricio Pochettino at Man Utd and the head coach remains a fan of the left-back.",
+     "kind": "news"
+    },
+    {
+     "title": "Martinez and Dalot return to Man Utd XI at Brighton LIVE!",
+     "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627",
+     "source": "Sky Sports",
+     "published": "2027-01-02T11:00:00+00:00",
+     "summary": "",
+     "kind": "live"
+    },
+    {
+     "title": "Why Luke Shaw is missing from Manchester United squad vs Brighton",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/luke-shaw-missing-manchester-united-35128255",
+     "source": "Manchester Evening News",
+     "published": "2027-01-02T11:30:58+00:00",
+     "summary": "Man Utd play Brighton in the Premier League on Saturday afternoon and Luke Shaw is missing from the squad.",
+     "kind": "news"
+    },
+    {
+     "title": "Brighton vs Manchester United LIVE team news as Luke Shaw absence explained and Lisandro Martinez starts",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/brighton-vs-manchester-united-live-35084192",
+     "source": "Manchester Evening News",
+     "published": "2027-01-02T11:36:04+00:00",
+     "summary": "Man United can kick off 2027 in style today as they look to make it three wins in a row against Brighton in the Premier League.",
+     "kind": "live"
+    }
+   ]
+  }
+ ]
 }
